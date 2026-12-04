@@ -2,22 +2,27 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Quellenbeschreibung</title>
+                <title>Quellenübersicht</title>
             </titleStmt>
         </fileDesc>
     </teiHeader>
     <text>
         <body>
-            <head>
-                Quellenüberschrift
-            </head>
+            <head>Quellenübersicht</head>
             <div>
-                <p>
-                    Hier steht eine Quellenbeschreibung.
-                </p>
-                <p>
-                    Die offensichtlich nach Abschluß des gesamten Werkes, also frühestens im Herbst 1815, angefertigte eigenhändige Abschrift des Werkes war vermutlich als Reinschrift für Webers Kompositions-Archiv bestimmt. In der Handschrift finden sich nur wenige Korrekturen und sie ist im Hinblick auf Dynamik, Phrasierung und Artikulation sehr spärlich bezeichnet, ähnelt darin also den übrigen „Archivexemplaren“, die sich in Webers Nachlaß finden. Einige wenige Stellen deuten auf Korrekturen im Abschreibprozeß, so daß davon auszugehen ist, daß Weber die Reinschrift nach einem Arbeitsmanuskript oder Entwurf anfertigte.
-                </p>
+                <p>Das Lied „Trüber Abschied“ von Ludwig Baumann ist in dieser Beispieledition durch zwei Quellen
+                    vertreten:</p>
+                <list>
+                    <item><ref target="xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml">Autograph (Ms)</ref>,
+                        Badische Landesbibliothek Karlsruhe, Mus. Hs. 1295b</item>
+                    <item><ref target="xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml">Erstdruck (Pr)</ref>,
+                        Offenbach a. M.: Johann André, [um 1915], Badische Landesbibliothek Karlsruhe, M 313</item>
+                </list>
+                <p>[Platzhalter: Überblick über die Quellenlage, z. B. Verhältnis der Quellen zueinander und Wahl
+                    der Hauptquelle.]</p>
+                <p>Die ausführliche Beschreibung jeder Quelle finden Sie im Quellenfenster: Öffnen Sie die Quelle
+                    über einen der Links oben oder über den Navigator und wählen Sie unter <hi rend="italic">Ansicht</hi>
+                    den Eintrag <hi rend="italic">Quellenbeschreibung</hi>.</p>
             </div>
         </body>
     </text>

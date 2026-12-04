@@ -42,6 +42,7 @@
             </titleStmt>
                <pubStmt/>
                <notesStmt>
+                  <annot type="descLink" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-erstdruck.xml"/>
                   <annot plist="#overlay_1_1" type="overlay" xml:id="overlay_1">
                   <title>sample SVG overlay</title>
                </annot>

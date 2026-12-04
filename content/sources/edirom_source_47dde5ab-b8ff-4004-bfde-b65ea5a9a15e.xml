@@ -28,7 +28,9 @@
                <title>Autograph</title>
             </titleStmt>
             <pubStmt/>
-            <notesStmt></notesStmt>
+            <notesStmt>
+               <annot type="descLink" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-autograph.xml"/>
+            </notesStmt>
             <relationList>
                <relation rel="isEmbodimentOf"
                          target="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9.xml#edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9_exp1"
