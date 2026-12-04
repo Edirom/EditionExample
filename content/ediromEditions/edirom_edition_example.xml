@@ -91,6 +91,12 @@
                             <name xml:lang="en">New edition (Ed)</name>
                         </names>
                     </navigatorItem>
+                    <navigatorItem xml:id="navItem-3-2" sortNo="2" targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/text-facsimile-test.xml">
+                        <names>
+                            <name xml:lang="de">Libretto-Edition (TEI mit Faksimile)</name>
+                            <name xml:lang="en">Libretto edition (TEI with facsimile)</name>
+                        </names>
+                    </navigatorItem>
                 </navigatorCategory>
                 <navigatorCategory xml:id="navCategory-4" sortNo="3">
                     <names>
