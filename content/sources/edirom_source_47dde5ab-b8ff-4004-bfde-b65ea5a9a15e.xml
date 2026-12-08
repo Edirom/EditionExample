@@ -9,7 +9,6 @@
       <fileDesc>
          <titleStmt>
             <title type="uniform" xml:lang="de">Trüber Abschied (Manuskript)</title>
-            <keywords>music edition, manuscript</keywords>
          </titleStmt>
          <editionStmt>
             <edition>
@@ -34,6 +33,9 @@
                <identifier>CC-BY-4.0</identifier>
             </availability>
          </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, manuscript</annot>
+            </notesStmt>
       </fileDesc>
       <encodingDesc>
          <appInfo>

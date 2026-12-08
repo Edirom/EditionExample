@@ -9,7 +9,6 @@
         <fileDesc>       
             <titleStmt>
                 <title xml:lang="de">Werkdatei zu Trüber Abschied</title>
-                <keywords>music edition, work</keywords>
             </titleStmt>            
             <editionStmt>
                 <edition>
@@ -34,6 +33,9 @@
                 <identifier>CC-BY-4.0</identifier>
                 </availability>
             </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, work</annot>
+            </notesStmt>
         </fileDesc>
         <encodingDesc>
             <classDecls>

@@ -6,7 +6,6 @@
             <titleStmt>
                 <title xml:lang="en">Collection of Chord Samples</title>
                 <title xml:lang="de">Sammlung von Akkordbeispielen</title>
-                <keywords>music edition, recording</keywords>
             </titleStmt>          
             <editionStmt>
                 <edition>
@@ -31,6 +30,9 @@
                     <identifier>CC-BY-4.0</identifier>
                 </availability>
             </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, recording</annot>
+            </notesStmt>
             <sourceDesc>
                 <source>
                     <titleStmt>
