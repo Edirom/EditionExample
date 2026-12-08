@@ -209,10 +209,10 @@
                     </names>
                     <navigatorItem xml:id="navItem-sample-2-1"
                               sortNo="1"
-                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d.xml[width:900]">
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/editions/open_faust_edition_score_no1.xml">
                         <names>
-                            <name xml:lang="de">Kritischer Bericht (Beispiel 2)</name>
-                            <name xml:lang="en">Critical remarks (Sample 2)</name>
+                            <name xml:lang="de">No. 1 Chor der Engel, Chor der Weiber und Chor der Jünger [Melodram] (I,3)</name>
+                            <name xml:lang="en">No. 1 Chor der Engel, Chor der Weiber und Chor der Jünger [Melodram] (I,3)</name>
                         </names>
                     </navigatorItem>
                 </navigatorCategory>
