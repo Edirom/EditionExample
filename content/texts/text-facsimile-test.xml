@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Trüber Abschied (Erstdruck) – Text mit Faksimile</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>Test file for the text-facsimile split view of Edirom Online.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>Ludwig Baumann: Trüber Abschied. Lied für eine Singstimme und Klavierbegleitung. Offenbach a. M.: Johann André, [um 1915], Verlags-Nr. 17229. Badische Landesbibliothek Karlsruhe, M 313. Digitalisat: <ref target="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295250">BLB</ref>.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Diplomatic transcription of the texts on the title page and of the song text (without the syllable division of the music). Each page break points to the facsimile of the page via <att>facs</att> (with <att>rend</att>="none", so that the page break is not rendered as an image in the text); the images are the same IIIF images as in the MEI file of the Erstdruck.</p>
+        </encodingDesc>
+    </teiHeader>
+    <facsimile>
+        <surface xml:id="tft_surface_1" n="1" ulx="0" uly="0" lrx="3266" lry="4089">
+            <graphic url="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295250" width="3266px" height="4089px"/>
+        </surface>
+        <surface xml:id="tft_surface_2" n="2" ulx="0" uly="0" lrx="3266" lry="4089">
+            <graphic url="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295251" width="3266px" height="4089px"/>
+        </surface>
+        <surface xml:id="tft_surface_3" n="3" ulx="0" uly="0" lrx="3266" lry="4089">
+            <graphic url="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295252" width="3266px" height="4089px"/>
+        </surface>
+        <surface xml:id="tft_surface_4" n="4" ulx="0" uly="0" lrx="3266" lry="4089">
+            <graphic url="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295253" width="3266px" height="4089px"/>
+        </surface>
+    </facsimile>
+    <text>
+        <front>
+            <pb n="1" facs="#tft_surface_1" rend="none"/>
+            <titlePage>
+                <docTitle>
+                    <titlePart type="main">Trüber Abschied</titlePart>
+                    <titlePart type="desc">Lied für eine Singstimme &amp; Klavierbegleitung</titlePart>
+                </docTitle>
+                <byline>komponiert von <docAuthor>Ludwig Baumann</docAuthor></byline>
+                <p>Verlags No. 17229</p>
+                <p>Preis Mk. 1.–</p>
+                <docImprint>Verlag und Eigentum für alle Länder von <publisher>Johann André, Offenbach a. M.</publisher></docImprint>
+            </titlePage>
+        </front>
+        <body>
+            <pb n="2" facs="#tft_surface_2" rend="none"/>
+            <div type="song">
+                <head>Trüber Abschied.</head>
+                <p rend="right">Ludwig Baumann. (Karlsruhe i. B.)</p>
+                <p>Aufführungsrecht vorbehalten.</p>
+                <p>Andante.</p>
+                <lg type="stanza" n="1">
+                    <l>Das Posthorn bläst eine traurige Weis’, ade!</l>
+                    <l>Die Wälder starren in Schnee und Eis, ade!</l>
+                    <l>Nun muß ich hinaus in die weite Fern’,</l>
+                    <l>holdseliges Mädchen, bei dir wär’ ich gern.</l>
+                    <l>Ade! ade, ade nun, mein Schatz, ade.</l>
+                </lg>
+                <lg type="stanza" n="2">
+                    <l>Wie waren die Menschen so falsch zu mir, ade!</l>
+                    <l>Herzliebe Maid, Gott sei mit dir, ade!</l>
+                    <l>Wie trüb’ doch die Sonne herunterscheint,</l>
+                    <l>mein armes Herze zuckt und weint.</l>
+                    <l>Ade! ade, ade nun, mein Schatz, ade.</l>
+                </lg>
+                <pb n="3" facs="#tft_surface_3" rend="none"/>
+                <p>Etwas langsamer.</p>
+                <lg type="stanza" n="3">
+                    <l>Und zieht bald der Frühling in’s Land herein, ade.</l>
+                    <l>Dann wird meine Wallfahrt zu Ende wohl sein, ade.</l>
+                    <l>Dann tragen die Lüfte von meinem Grab</l>
+                    <l>einen Gruß noch zu ihr, die so lieb ich hab’,</l>
+                    <l>ade! ade! ade nun, mein Schatz, ade!</l>
+                </lg>
+            </div>
+            <pb n="4" facs="#tft_surface_4" rend="none"/>
+            <div type="cover">
+                <p>Rückseite des Umschlags (ohne Text; Bibliotheksstempel und Barcode).</p>
+            </div>
+        </body>
+    </text>
+</TEI>

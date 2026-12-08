@@ -37,8 +37,8 @@
                     </navigatorItem>
                     <navigatorItem xml:id="navItem-0-4" sortNo="4" targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-in-tei.xml">
                         <names>
-                            <name xml:lang="de">TEI Quellenbeschreibung</name>
-                            <name xml:lang="en">TEI source description</name>
+                            <name xml:lang="de">Quellenübersicht</name>
+                            <name xml:lang="en">Overview of sources</name>
                         </names>
                     </navigatorItem>
                 </navigatorCategory>
@@ -91,6 +91,12 @@
                             <name xml:lang="en">New edition (Ed)</name>
                         </names>
                     </navigatorItem>
+                    <navigatorItem xml:id="navItem-3-2" sortNo="2" targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/text-facsimile-test.xml">
+                        <names>
+                            <name xml:lang="de">Libretto-Edition (TEI mit Faksimile)</name>
+                            <name xml:lang="en">Libretto edition (TEI with facsimile)</name>
+                        </names>
+                    </navigatorItem>
                 </navigatorCategory>
                 <navigatorCategory xml:id="navCategory-4" sortNo="3">
                     <names>
@@ -103,6 +109,28 @@
                         <names>
                             <name xml:lang="de">Akkord Beispiele</name>
                             <name xml:lang="en">Chord Samples</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
+                <navigatorCategory xml:id="navCategory-5" sortNo="6">
+                    <names>
+                        <name xml:lang="de">3D Dateien</name>
+                        <name xml:lang="en">3D Files</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-5-1"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/3d-files/p1-actors-all_opt.x3d">
+                        <names>
+                            <name xml:lang="de">p1-actors-all_opt</name>
+                            <name xml:lang="en">p1-actors-all_opt</name>
+                        </names>
+                    </navigatorItem>
+                    <navigatorItem xml:id="navItem-5-2"
+                              sortNo="2"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/3d-files/ExportAnimationTest_opt.x3d">
+                        <names>
+                            <name xml:lang="de">ExportAnimationTest_opt</name>
+                            <name xml:lang="en">ExportAnimationTest_opt</name>
                         </names>
                     </navigatorItem>
                 </navigatorCategory>
