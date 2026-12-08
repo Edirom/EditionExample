@@ -6,7 +6,7 @@
 
     <!-- define more properties -->
     <property name="project.version" value="${package(version)}"/>
-    <property name="project.name" value="${package(name)}"/>
+    <property name="project.name" value="${package(abbrev)}"/>
     <property name="build.dir" value="dist"/>
     
     <!-- define tasks -->
