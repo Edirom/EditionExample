@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Faust – Libretto (Auszug: Erster Aufzug, Szenen 2 und 3 mit No. 1)</title>
+                <author role="textAuthor">Johann Wolfgang von Goethe</author>
+                <author role="textArranger">Karl Seydelmann</author>
+                <author role="composer">Peter Joseph von Lindpaintner</author>
+            </titleStmt>
+            <publicationStmt>
+                <p>Test file for libretto content in Edirom Online (acts and scenes, musical numbers, speakers, stage directions, verse lines, link to the score).</p>
+                <availability>
+                    <licence target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>Excerpt from the text edition of <title>Peter Joseph von Lindpaintner: Ouverture, Entreacte, Chöre und Lieder zu Goethes Faust nach der szenischen Einrichtung von Carl Seydelmann</title>, edited by Andreas Münzmay and the OPEN Edirom project in cooperation with OPERA (Paderborn/Detmold, 2024), file <ref target="https://git.uni-paderborn.de/kio/open-faust/-/blob/main/content/edition/edition_text.xml">content/edition/edition_text.xml</ref>, licensed under CC BY 4.0. Online: <ref target="https://open-faust.zenmem.de/">Open Faust</ref>.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>The excerpt keeps the markup of the source.</p>
+            <p>Changes for testing purposes:</p>
+            <list>
+                <item>Scene 2 is complete; scene 3 is shortened (omissions marked by XML comments).</item>
+                <item>The links to the score of No. 1 (<gi>ref</gi>/<att>target</att> in the heading and <gi>milestone</gi>/<att>corresp</att>) point to <code>content/editions/open_faust_edition_score_no1.xml</code> of this edition (the second work) instead of the Open Faust edition.</item>
+                <item>Test: line numbering – <att>rend</att>="linenumber" added to the spoken part of scene 3.</item>
+                <item>Test: inline stage direction – <att>rend</att>="inline" added to the stage direction „allein.“ (scene 3), so that it is rendered next to the speaker.</item>
+                <item>Test: annotation in the libretto – the annotation <code>edirom_annotation_w2_00001</code> in the second work points to the empty <gi>note</gi> <code>note_l-320</code> after „Christ ist erstanden!“.</item>
+            </list>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <milestone n="Act I" unit="act" xml:id="milestone_l_1b"/>
+            <div type="act" n="I">
+                <head type="act" xml:id="act-01-01">Erster Aufzug</head>
+                <milestone n="Nacht" unit="tableau" xml:id="milestone_l_1c"/>
+                <div type="tableau">
+                    <head type="tableau" xml:id="tableau_l_1a">Nacht</head>
+                    <stage type="setting" xml:id="stage_l_1a">Ein hochgewölbtes, enges, gothisches Zimmer.</stage>
+                    <milestone n="Sc. I,2" unit="scene" xml:id="milestone_l-129"/>
+                    <div type="scene" n="2" xml:id="sceneI_2">
+                        <head type="scene" xml:id="head_l-129">Scene 2</head>
+                        <div type="spoken">
+                            <sp>
+                                <speaker xml:id="speaker_l-129-I">Geist</speaker>
+                                <l xml:id="line-129-I" part="I">Wer ruft mir?</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-129_F">Faust</speaker>
+                                <stage type="delivery" xml:id="stage_l-129">abgewendet.</stage>
+                                <l xml:id="line-129-F" part="F"><supplied reason="tab">Wer ruft mir? </supplied>Schreckliches Gesicht!</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-130">Geist</speaker>
+                                <l xml:id="line-130" n="130">Du hast mich mächtig angezogen,</l>
+                                <l xml:id="line-131">An meiner Sphäre lang’ gesogen,</l>
+                                <l xml:id="line-132-I" part="I">Und nun – </l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-132">Faust</speaker>
+                                <l xml:id="line-132-F" part="F"><supplied reason="tab">Und nun – </supplied>Weh! ich ertrag’ dich nicht!</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-133">Geist</speaker>
+                                <l xml:id="line-133">Du flehst erathmend mich zu schauen,</l>
+                                <l xml:id="line-134">Meine Stimme zu hören, mein Antlitz zu sehn;</l>
+                                <l xml:id="line-135" n="135">Mich neigt dein mächtig Seelenflehn,</l>
+                                <l xml:id="line-136">Da bin ich! – Welch erbärmlich Grauen</l>
+                                <l xml:id="line-137">Faßt Übermenschen dich! Wo ist der Seele Ruf?</l>
+                                <l xml:id="line-138">Wo ist die Brust, die eine Welt in sich erschuf,</l>
+                                <l xml:id="line-139">Und trug und hegte, die mit Freudebeben</l>
+                                <l xml:id="line-140" n="140">Erschwoll, sich uns, den Geistern, gleich zu heben?</l>
+                                <l xml:id="line-141">Wo bist du, Faust, deß Stimme mir erklang,</l>
+                                <l xml:id="line-142">Der sich an mich mit allen Kräften drang?</l>
+                                <l xml:id="line-143">Bist<hi rend="spaced"> Du</hi> es? der, von meinem Hauch umwittert,</l>
+                                <l xml:id="line-144">In allen Lebenstiefen zittert,</l>
+                                <l xml:id="line-145" n="145">Ein furchtsam weggekrümmter Wurm!</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-146">Faust</speaker>
+                                <l xml:id="line-146">Soll ich dir, Flammenbildung, weichen?</l>
+                                <l xml:id="line-147">Ich bin’s, bin Faust, bin deines gleichen!</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-148">Geist</speaker>
+                                <l xml:id="line-148">In Lebensfluthen, im Thatensturm</l>
+                                <l xml:id="line-149">Wall’ ich auf und ab,</l>
+                                <l xml:id="line-150" n="150">Wehe hin und her!</l>
+                                <l xml:id="line-151">Geburt und Grab,</l>
+                                <l xml:id="line-152">Ein ewiges Meer,</l>
+                                <l xml:id="line-153">Ein wechselnd Weben,</l>
+                                <l xml:id="line-154">Ein glühend Leben,</l>
+                                <l xml:id="line-155" n="155">So schaff’ ich am sausenden Webstuhl der Zeit,</l>
+                                <l xml:id="line-156">Und wirke der Gottheit lebe<supplied reason="editorial">n</supplied>diges Kleid.</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-157">Faust</speaker>
+                                <l xml:id="line-157">Der du die weite Welt umschweifst,</l>
+                                <l xml:id="line-158">Geschäftiger Geist, wie nah fühl’ ich mich dir!</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-159">Geist</speaker>
+                                <l xml:id="line-159">Du gleichst dem Geist den du begreifst,</l>
+                                <l xml:id="line-160" n="160">Nicht mir!</l>
+                                <stage type="exit" xml:id="stage_l-160">Verschwindet.</stage>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-161">Faust</speaker>
+                                <stage type="business" xml:id="stage_l-161">zusammenstürzend.</stage>
+                                <l xml:id="line-161">Nicht dir?</l>
+                                <l xml:id="line-162">Wem denn?</l>
+                                <l xml:id="line-163">Ich Ebenbild der Gottheit!</l>
+                                <l xml:id="line-164">Und nicht einmal dir!</l>
+                                <stage type="business" xml:id="stage_l-164">Es klopft.</stage>
+                                <l xml:id="line-165" n="165">O Tod! ich kenn’s – das ist mein Famulus –</l>
+                                <l xml:id="line-166">Es wird mein schönstes Glück zu nichte!</l>
+                                <l xml:id="line-167">Daß diese Fülle der Gesichte</l>
+                                <l xml:id="line-168">Der trockne Schleicher stören muß!</l>
+                            </sp>
+                        </div>
+                    </div>
+                    <milestone n="Sc. I,3" unit="scene" xml:id="milestone_l-169"/>
+                    <div type="scene" n="3" xml:id="sceneI_3">
+                        <head type="scene" xml:id="head_l-169">Scene 3</head>
+                        <div type="spoken" rend="linenumber">
+                            <stage type="cast" xml:id="stage_l-169"><roleName>Wagner</roleName>, eine Lampe in der Hand. Faust wendet sich unwillig.</stage>
+                            <sp>
+                                <speaker xml:id="speaker_l-169">Wagner</speaker>
+                                <l xml:id="line-169">Verzeiht! ich hör’ euch declamiren;</l>
+                                <l xml:id="line-170" n="170">Ihr las’t gewiß ein griechisch Trauerspiel?</l>
+                                <l xml:id="line-171">In dieser Kunst möcht’ ich ’was profitiren,</l>
+                                <l xml:id="line-172">Denn heut zu Tage wirkt das viel.</l>
+                                <l xml:id="line-173">Ach! wenn man so in sein Museum gebannt ist,</l>
+                                <l xml:id="line-174">Und sieht die Welt kaum einen Feyertag,</l>
+                                <l xml:id="line-175" n="175">Kaum durch ein Fernglas, nur von weiten,</l>
+                                <l xml:id="line-176">Wie soll man sie durch Überredung leiten?</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-177">Faust</speaker>
+                                <l xml:id="line-177">Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,</l>
+                                <l xml:id="line-178">Wenn es nicht aus der Seele dringt,</l>
+                                <l xml:id="line-179">Und mit urkräftigem Behagen</l>
+                                <l xml:id="line-180" n="180">Die Herzen aller Hörer zwingt.</l>
+                                <l xml:id="line-181">Sitzt ihr nur immer! Leimt zusammen,</l>
+                                <l xml:id="line-182">Braut ein Ragout von andrer Schmaus,</l>
+                                <l xml:id="line-183">Und blas’t die kümmerlichen Flammen</l>
+                                <l xml:id="line-184">Aus eurem Aschenhäufchen ’raus!</l>
+                                <l xml:id="line-185" n="185">Bewund’rung von Kindern und Affen,</l>
+                                <l xml:id="line-186">Wenn euch darnach der Gaumen steht;</l>
+                                <l xml:id="line-187">Doch werdet ihr nie Herz zu Herzen schaffen,</l>
+                                <l xml:id="line-188">Wenn es euch nicht von Herzen geht.</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-189">Wagner</speaker>
+                                <l xml:id="line-189">Allein der Vortrag macht des Redners Glück;</l>
+                                <l xml:id="line-190" n="190">Ich fühl’ es wohl noch bin ich weit zurück.</l>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-191">Faust</speaker>
+                                <l xml:id="line-191">Such’ Er den redlichen Gewinn!</l>
+                                <l xml:id="line-192">Sey Er kein schellenlauter Thor!</l>
+                                <l xml:id="line-193">Es trägt Verstand und rechter Sinn</l>
+                                <l xml:id="line-194">Mit wenig Kunst sich selber vor;</l>
+                                <l xml:id="line-195" n="195">Und wenn’s euch Ernst ist was zu sagen,</l>
+                                <l xml:id="line-196">Ist’s nöthig Worten nachzujagen?</l>
+                                <l xml:id="line-197">Ja, eure Reden, die so blinkend sind,</l>
+                                <l xml:id="line-198">In denen ihr der Menschheit Schnitzel kräuselt,</l>
+                                <l xml:id="line-199">Sind unerquicklich wie der Nebelwind,</l>
+                                <l xml:id="line-200" n="200">Der herbstlich durch die dürren Blätter säuselt!</l>
+                            </sp>
+                            <!-- Excerpt: Open Faust lines 201–234 omitted -->
+                            <sp>
+                                <speaker xml:id="speaker_l-235">Wagner</speaker>
+                                <l xml:id="line-235" n="235">Ich hätte gern nur immer fortgewacht,</l>
+                                <l xml:id="line-236">Um so gelehrt mit euch mich zu besprechen.</l>
+                                <l xml:id="line-237">Doch morgen, als am ersten Ostertage,</l>
+                                <l xml:id="line-238">Erlaubt mir ein’ und andre Frage.</l>
+                                <l xml:id="line-239">Mit Eifer hab’ ich mich der Studien beflissen;</l>
+                                <l xml:id="line-240" n="240">Zwar weiß ich viel, doch möcht’ ich alles wissen.</l>
+                                <stage xml:id="stage_l-240" type="exit">Ab.</stage>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-241">Faust</speaker>
+                                <stage type="delivery" rend="inline" xml:id="stage_l-241">allein.</stage>
+                                <lg type="paragraph">
+                                    <l xml:id="line-241">Wie nur dem Kopf nicht alle Hoffnung schwindet,</l>
+                                    <l xml:id="line-242">Der immerfort an schalem Zeuge klebt,</l>
+                                    <l xml:id="line-243">Mit gier’ger Hand nach Schätzen gräbt,</l>
+                                    <l xml:id="line-244">Und froh ist wenn er Regenwürmer findet!</l>
+                                </lg>
+                                <!-- Excerpt: Open Faust lines 245–306 omitted -->
+                                <lg type="paragraph">
+                                    <l xml:id="line-307">Nun komm herab, krystallne reine Schale!</l>
+                                    <l xml:id="line-308">Hervor aus deinem alten Futterale,</l>
+                                    <l xml:id="line-309">An die ich viele Jahre nicht gedacht.</l>
+                                    <l xml:id="line-310" n="310">Du glänztest bei der Väter Freudenfeste,</l>
+                                    <l xml:id="line-311">Erheitertest die ernsten Gäste,</l>
+                                    <l xml:id="line-312">Wenn einer dich dem andern zugebracht.</l>
+                                    <l xml:id="line-313">Ich werde jetzt dich keinem Nachbar reichen,</l>
+                                    <l xml:id="line-314">Ich werde meinen Witz an deiner Kunst nicht zeigen;</l>
+                                    <l xml:id="line-315" n="315">Hier ist ein Saft, der eilig trunken macht.</l>
+                                    <l xml:id="line-316">Mit brauner Fluth erfüllt er deine Höhle.</l>
+                                    <l xml:id="line-317">Den ich bereitet, den ich wähle,</l>
+                                    <l xml:id="line-318">Der letzte Trunk sey nun, mit ganzer Seele,</l>
+                                    <l xml:id="line-319">Als festlich hoher Gruß, dem Morgen zugebracht!</l>
+                                    <stage type="business" xml:id="stage_l-319a">Er setzt die Schale an den Mund.</stage>
+                                </lg>
+                            </sp>
+                        </div>
+                        <milestone n="No. 1" unit="number" xml:id="milestone_l-320" corresp="xmldb:exist:///db/apps/edirom/edition-example/content/editions/open_faust_edition_score_no1.xml"/>
+                        <div type="sung">
+                            <head type="musNr" xml:id="head_l-320">
+                                <ref target="xmldb:exist:///db/apps/edirom/edition-example/content/editions/open_faust_edition_score_no1.xml"><supplied reason="editorial">No. 1</supplied> Chor der Engel, Chor der Weiber und Chor der Jünger <supplied reason="editorial">Melodram</supplied></ref>
+                            </head>
+                            <stage type="setting" xml:id="stage_l-320b">Glockenklang<supplied reason="editorial">,</supplied> Orgel und Chorgesang in der Ferne.</stage>
+                            <sp>
+                                <speaker xml:id="speaker_l-320">Chor der Engel</speaker>
+                                <lg type="stanza">
+                                    <l xml:id="line-320_part-0101-1.r8" synch="I" n="320">Christ ist erstanden!</l>
+                                    <note xml:id="note_l-320"/>
+                                    <l xml:id="line-321_part-0101-9.r2" synch="M">Freude dem Sterblichen,</l>
+                                    <l xml:id="line-322_part-0101-11.r2" synch="M">Den die verderblichen,</l>
+                                    <l xml:id="line-323_part-0101-13.r2" synch="M">Schleichenden, erblichen</l>
+                                    <l xml:id="line-324_part-0101-15.r3" synch="M">Mängel umwanden.</l>
+                                    <note xml:id="note_l-324"/>
+                                </lg>
+                            </sp>
+                        </div>
+                        <div type="melodramaticSpeech">
+                            <sp>
+                                <speaker xml:id="speaker_l-325">Faust</speaker>
+                                <l xml:id="line-325_part-0101-1.r113" synch="M" n="325">Welch tiefes Summen, welch ein heller Ton,</l>
+                                <l xml:id="line-326_part-0101-1.r113" synch="M">Zieht mit Gewalt das Glas von meinem Munde?</l>
+                                <l xml:id="line-327_part-0101-1.r113" synch="M">Verkündiget ihr dumpfen Glocken schon</l>
+                                <l xml:id="line-328_part-0101-1.r113" synch="M">Des Osterfestes erste Feyerstunde?</l>
+                                <l xml:id="line-329_part-0101-1.r113" synch="M">Ihr Chöre singt ihr schon den tröstlichen Gesang</l>
+                                <l xml:id="line-330_part-0101-1.r113" synch="M" n="330">Der einst, um Grabes Nacht, von Engelslippen klang,</l>
+                                <l xml:id="line-331_part-0101-1.r113" synch="M">Gewißheit einem neuen Bunde?</l>
+                            </sp>
+                        </div>
+                        <div type="sung">
+                            <sp>
+                                <speaker xml:id="speaker_l-332">Chor der Weiber</speaker>
+                                <lg type="stanza">
+                                    <l xml:id="line-332_part-0101-19.r2" synch="M">Mit Spezereyen</l>
+                                    <l xml:id="line-333_part-0101-21.r2" synch="M">Hatten wir ihn gepflegt,</l>
+                                    <note xml:id="note_l-333"/>
+                                    <l xml:id="line-334_part-0101-23.r2" synch="M">Wir seine Treuen</l>
+                                    <l xml:id="line-335_part-0101-25.r2" synch="M" n="335">Hatten ihn hingelegt;</l>
+                                    <note xml:id="note_l-335"/>
+                                    <l xml:id="line-336_part-0101-27.r2" synch="M">Tücher und Binden</l>
+                                    <l xml:id="line-337_part-0101-29.r2" synch="M">Reinlich umwanden wir,</l>
+                                    <l xml:id="line-338_part-0101-31.r2" synch="M">Ach! und wir finden</l>
+                                    <l xml:id="line-339_part-0101-33.r2" synch="M">Christ nicht mehr hier.</l>
+                                    <note xml:id="note_l-339a"/>
+                                    <note xml:id="note_l-339b"/>
+                                </lg>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-340">Chor der Engel</speaker>
+                                <lg type="stanza">
+                                    <l xml:id="line-340_part-0101-38.r3" synch="M" n="340">Christ ist erstanden!</l>
+                                    <note xml:id="note_l-340"/>
+                                    <l xml:id="line-341_part-0101-41.r2" synch="M">Selig der Liebende,</l>
+                                    <l xml:id="line-342_part-0101-43.r2" synch="M">Der die Betrübende,</l>
+                                    <note xml:id="note_l-342"/>
+                                    <l xml:id="line-343_part-0101-45.r2" synch="M">Heilsam’ und übende</l>
+                                    <l xml:id="line-344_part-0101-47.r3" synch="M">Prüfung bestanden.</l>
+                                </lg>
+                            </sp>
+                        </div>
+                        <div type="melodramaticSpeech">
+                            <sp>
+                                <speaker xml:id="speaker_l-345">Faust</speaker>
+                                <l xml:id="line-345_part-0101-1.r113" synch="M" n="345">Was sucht ihr, mächtig und gelind,</l>
+                                <l xml:id="line-346_part-0101-1.r113" synch="M">Ihr Himmelstöne, mich am Staube?</l>
+                                <l xml:id="line-347_part-0101-1.r113" synch="M">Klingt dort umher, wo weiche Menschen sind.</l>
+                                <l xml:id="line-348_part-0101-1.r113" synch="M">Zu jenen Sphären wag’ ich nicht zu streben,</l>
+                                <l xml:id="line-349_part-0101-1.r113" synch="M">Woher die holde Nachricht tönt;</l>
+                                <l xml:id="line-350_part-0101-1.r113" synch="M" n="350">Und doch, an diesen Klang von Jugend auf gewöhnt,</l>
+                                <l xml:id="line-351_part-0101-1.r113" synch="M">Ruft er auch jetzt zurück mich in das Leben.</l>
+                                <l xml:id="line-352_part-0101-1.r113" synch="M">Sonst stürzte sich der Himmels-Liebe Kuß</l>
+                                <l xml:id="line-353_part-0101-1.r113" synch="M">Auf mich herab, in ernster Sabathstille;</l>
+                                <l xml:id="line-354_part-0101-1.r113" synch="M">Da klang so ahnungsvoll des Glockentones Fülle,</l>
+                                <l xml:id="line-355_part-0101-1.r113" synch="M" n="355">Und ein Gebet war brünstiger Genuß;</l>
+                                <l xml:id="line-356_part-0101-1.r113" synch="M">Ein unbegreiflich holdes Sehnen</l>
+                                <l xml:id="line-357_part-0101-1.r113" synch="M">Trieb mich durch Wald und Wiesen hinzugehn,</l>
+                                <l xml:id="line-358_part-0101-1.r113" synch="M">Und unter tausend heißen Thränen,</l>
+                                <l xml:id="line-359_part-0101-1.r113" synch="M">Fühlt’ ich mir eine Welt entstehn.</l>
+                                <l xml:id="line-360_part-0101-1.r113" synch="M" n="360">Dieß Lied verkündete der Jugend muntre Spiele,</l>
+                                <l xml:id="line-361_part-0101-1.r113" synch="M">Der Frühlingsfeyer freies Glück;</l>
+                                <l xml:id="line-362_part-0101-1.r113" synch="M">Erinnrung hält mich nun, mit kindlichem Gefühle,</l>
+                                <l xml:id="line-363_part-0101-1.r113" synch="M">Vom letzten, ernsten Schritt zurück.</l>
+                                <l xml:id="line-364_part-0101-1.r113" synch="M">O tönet fort ihr süßen Himmelslieder!</l>
+                                <l xml:id="line-365_part-0101-1.r113" synch="F" n="365">Die Thräne quillt, die Erde hat mich wieder!</l>
+                                <stage type="setting" xml:id="stage_l-365">Der Vorhang fällt.</stage>
+                            </sp>
+                        </div>
+                        <div type="sung">
+                            <sp>
+                                <speaker xml:id="speaker_l-366">Chor der Jünger</speaker>
+                                <lg type="stanza">
+                                    <l xml:id="line-366_part-0101-51.r2">Hat der Begrabene</l>
+                                    <note xml:id="note_l-366"/>
+                                    <l xml:id="line-367_part-0101-53.r2">Schon sich nach oben,</l>
+                                    <l xml:id="line-368_part-0101-55.r2">Lebend Erhabene,</l>
+                                    <l xml:id="line-369_part-0101-57.r2">Herrlich erhoben;</l>
+                                    <l xml:id="line-370_part-0101-59.r2" n="370">Ist er in Werdelust</l>
+                                    <l xml:id="line-371_part-0101-61.r2">Schaffender Freude nah;</l>
+                                    <l xml:id="line-372_part-0101-63.r2">Ach! an der Erde Brust,</l>
+                                    <l xml:id="line-373_part-0101-65.r2">Sind wir zum Leide da.</l>
+                                    <l xml:id="line-374_part-0101-67.r2">Ließ er die Seinen</l>
+                                    <l xml:id="line-375_part-0101-69.r2" n="375">Schmachtend uns hier zurück;</l>
+                                    <note xml:id="note_l-375"/>
+                                    <l xml:id="line-376_part-0101-71.r2">Ach! wir beweinen</l>
+                                    <l xml:id="line-377_part-0101-73.r2">Meister dein Glück!</l>
+                                </lg>
+                            </sp>
+                            <sp>
+                                <speaker xml:id="speaker_l-378">Chor der Engel</speaker>
+                                <lg type="stanza">
+                                    <l xml:id="line-378_part-0101-76.r3">Christ ist erstanden,</l>
+                                    <note xml:id="note_l-378"/>
+                                    <l xml:id="line-379_part-0101-79.r3">Aus der Verwesung Schoos.</l>
+                                    <note xml:id="note_l-379"/>
+                                    <l xml:id="line-380_part-0101-82.r2" n="380">Reißet von Banden</l>
+                                    <l xml:id="line-381_part-0101-84.r2">Freudig euch los!</l>
+                                    <note xml:id="note_l-381"/>
+                                    <l xml:id="line-382_part-0101-86.r2">Thätig ihn preisenden,</l>
+                                    <l xml:id="line-383_part-0101-88.r2">Liebe beweisenden,</l>
+                                    <l xml:id="line-384_part-0101-90.r2">Brüderlich speisenden,</l>
+                                    <l xml:id="line-385_part-0101-92.r2" n="385">Predigend reisenden,</l>
+                                    <l xml:id="line-386_part-0101-94.r2">Wonne verheißenden</l>
+                                    <l xml:id="line-387_part-0101-96.r3">Euch ist der Meister nah’,</l>
+                                    <l xml:id="line-388_part-0101-100.r3">Euch ist er da!</l>
+                                </lg>
+                            </sp>
+                            <stage type="setting" xml:id="stage_l-388">Nach diesem Gesange eine kurze Pause; darauf beginnt eine heitere Musik im Orchester, den Spaziergang vorbereitend.</stage>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

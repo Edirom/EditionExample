@@ -134,7 +134,16 @@
                         <perfRes count="1">Orgel</perfRes>
                     </perfResList>
                 </perfMedium>
-                <notesStmt/>
+                <notesStmt>
+                    <annot type="criticalCommentary">
+                        <annot class="#ediromAnnotPrio2 #annotation.category.liedtext" type="editorialComment" xml:id="edirom_annotation_w2_00001" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/libretto-test.xml#note_l-320">
+                            <title xml:lang="de">Testbeispiel: Anmerkung im Libretto</title>
+                            <title xml:lang="en">Test example: annotation in the libretto</title>
+                            <p xml:lang="de">Ich bin eine Testanmerkung im zweiten Werk. Ich verweise auf eine leere &lt;tei:note&gt; im Libretto (nach „Christ ist erstanden!“) und sollte dort als Anmerkungs-Icon erscheinen.</p>
+                            <p xml:lang="en">I am a test annotation in the second work. I point to an empty &lt;tei:note&gt; in the libretto (after “Christ ist erstanden!”) and should be displayed there as an annotation icon.</p>
+                        </annot>
+                    </annot>
+                </notesStmt>
                 <expressionList>
                     <expression label="Faust: No. 1" xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d_exp1"><title/></expression>
                 </expressionList>
