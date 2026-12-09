@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<langFile>
+    <lang>de</lang>
+    <entries>
+        <entry key="customAnnotation" value="Eigene Klassifikation"/>
+        <entry key="customAnnotation_multiple" value="Eigene Klassifikationen"/>
+    </entries>
+</langFile>
