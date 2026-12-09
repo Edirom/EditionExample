@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" 
+    xmlns:xlink="http://www.w3.org/1999/xlink" 
+    xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d" 
+    meiversion="5.0">
+    <meiHead>
+        <fileDesc>       
+            <titleStmt>
+                <title>Werkdatei zu Faust, No. 1</title>
+            </titleStmt>
+            <editionStmt>
+                <edition>Test-Edition mit Edirom</edition>
+            </editionStmt>
+            <pubStmt>
+                <unpub/>
+            </pubStmt>
+        </fileDesc>
+        <encodingDesc>
+            <classDecls>
+               <taxonomy>
+                   <category xml:id="customAnnotation"/>
+                   <category xml:id="ediromPriority"/>
+                   <category xml:id="ediromCategory"/>
+                   <taxonomy>
+                       <category class="#customAnnotation" xml:id="annotation.customAnnotation.example">
+                           <label xml:lang="de">Beispiel</label>
+                           <label xml:lang="en">example</label>
+                       </category>
+                   </taxonomy>
+                   <taxonomy>
+                       <category class="#ediromCategory" xml:id="annotation.category.notentext">
+                           <label xml:lang="de">Notentext</label>
+                           <label xml:lang="en">musical text</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.halsungBalkung">
+                           <label xml:lang="de">Halsung/Balkung</label>
+                           <label xml:lang="en">stem/beam</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.taktartMetrum">
+                           <label xml:lang="de">Taktart/Metrum</label>
+                           <label xml:lang="en">time signature/metre</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.pausensetzung">
+                           <label xml:lang="de">Pausensetzung</label>
+                           <label xml:lang="en">rests</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.tondauer">
+                           <label xml:lang="de">Tondauer</label>
+                           <label xml:lang="en">sound duration</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.vortragsanweisung">
+                           <label xml:lang="de">Vortragsanweisung</label>
+                           <label xml:lang="en">expression mark</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.artikulation">
+                           <label xml:lang="de">Artikulation</label>
+                           <label xml:lang="en">articulation</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.dynamik">
+                           <label xml:lang="de">Dynamik</label>
+                           <label xml:lang="en">dynamics</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.pedalsetzung">
+                           <label xml:lang="de">Pedalsetzung</label>
+                           <label xml:lang="en">pedal</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.bogensetzung">
+                           <label xml:lang="de">Bogensetzung</label>
+                           <label xml:lang="en">slurs</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.beschreibung">
+                           <label xml:lang="de">Beschreibung</label>
+                           <label xml:lang="en">description</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.hinzufügung">
+                           <label xml:lang="de">Hinzufügung</label>
+                           <label xml:lang="en">addition</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.rasurTektur">
+                           <label xml:lang="de">Rasur/Tektur</label>
+                           <label xml:lang="en">rasure/pasting</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.streichung">
+                           <label xml:lang="de">Streichung</label>
+                           <label xml:lang="en">deletion</label>
+                       </category>
+                       <category class="#ediromCategory" xml:id="annotation.category.liedtext">
+                           <label xml:lang="de">Liedtext</label>
+                           <label xml:lang="en">song text</label>
+                       </category>
+                   </taxonomy>
+                   <taxonomy>
+                       <category class="#ediromPriority" xml:id="ediromAnnotPrio1">
+                           <label xml:lang="de">1</label>
+                           <label xml:lang="en">1</label>
+                       </category>
+                       <category class="#ediromPriority" xml:id="ediromAnnotPrio2">
+                           <label xml:lang="de">2</label>
+                           <label xml:lang="en">2</label>
+                       </category>
+                       <category class="#ediromPriority" xml:id="ediromAnnotPrio3">
+                           <label xml:lang="de">3</label>
+                           <label xml:lang="en">3</label>
+                       </category>
+                   </taxonomy>
+               </taxonomy>
+            </classDecls>
+        </encodingDesc>
+        <workList>
+            <work>
+                <title type="uniform" xml:lang="de">Faust: No. 1 Chor der Engel, Chor der Weiber und Chor der Jünger [Melodram]</title>
+                <title type="uniform" xml:lang="en">Faust: No. 1 Chorus of Angels, Chorus of Women and Chorus of Disciples [Melodrama]</title>
+                <composer>
+                    <persName auth="gnd" auth.uri="https://d-nb.info/gnd/" codedval="119133911">Peter Joseph von Lindpaintner</persName>
+                </composer>
+                <key pname="e" accid="f" mode="major"/>
+                <meter count="3" unit="4"/>
+                <tempo>Andante religioso</tempo>
+                <incip/>
+                <creation/>
+                <history/>
+                <langUsage>
+                    <head>In der Quelle verwendete Sprache(n)</head>
+                    <language auth="de"/>
+                </langUsage>
+                <perfMedium>
+                    <perfResList>
+                        <perfRes count="1">Sprecher (Faust)</perfRes>
+                        <perfRes count="4">Sopran solo (Chor der Engel)</perfRes>
+                        <perfRes count="1">Chor der Weiber (Sopran, Alt)</perfRes>
+                        <perfRes count="1">Chor der Jünger (Tenor I, II, Bass I, II)</perfRes>
+                        <perfRes count="1">Orgel</perfRes>
+                    </perfResList>
+                </perfMedium>
+                <notesStmt/>
+                <expressionList>
+                    <expression label="Faust: No. 1" xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d_exp1"><title/></expression>
+                </expressionList>
+            </work>
+        </workList>
+        <manifestationList>
+            <manifestation>
+                <titleStmt>
+                    <title>Werkdatei zu Faust, No. 1</title>
+                </titleStmt>
+                <pubStmt/>
+                <notesStmt></notesStmt>
+            </manifestation>
+        </manifestationList>
+    </meiHead>
+    <music/>
+</mei>

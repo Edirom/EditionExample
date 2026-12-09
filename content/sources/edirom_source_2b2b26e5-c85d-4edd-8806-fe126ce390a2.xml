@@ -10,8 +10,33 @@
       <fileDesc>
          <titleStmt>
             <title type="uniform" xml:lang="de">Trüber Abschied (Erstdruck)</title>
-         </titleStmt>
-         <pubStmt/>
+         </titleStmt>          
+         <editionStmt>
+            <edition>
+               <title>Edition Example</title>
+                    <repository>https://github.com/Edirom/EditionExample</repository>
+               <editor>
+                   <persName>Benjamin W. Bohl</persName>
+                   <persName>Daniel Jettka</persName>
+                   <persName>Daniel Röwenstrunk</persName>
+                   <persName>Kristin Herold</persName>
+                   <persName>Peter Stadler</persName>
+                   <persName>Tobias Bachmann</persName>
+               </editor>
+            </edition>
+         </editionStmt>
+         <pubStmt>
+            <publisher>
+               <name>Virtueller Forschungsverbund Edirom (ViFE)</name>
+            </publisher>
+            <date>2026-04-22</date>
+            <availability>
+               <identifier>CC-BY-4.0</identifier>
+            </availability>
+          </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, manuscript</annot>
+            </notesStmt>
       </fileDesc>
       <encodingDesc>
          <appInfo>
@@ -42,6 +67,7 @@
             </titleStmt>
                <pubStmt/>
                <notesStmt>
+                  <annot type="descLink" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-erstdruck.xml"/>
                   <annot plist="#overlay_1_1" type="overlay" xml:id="overlay_1">
                   <title>sample SVG overlay</title>
                </annot>

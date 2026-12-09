@@ -51,6 +51,7 @@
   <text>
       <body>
          <p>Dies ist eine Beispieledition, die zu Demonstrationszwecken geschaffen wurde. Da die Funktionalitäten der Edirom Online im Fokus stehen sollen, wurde hier bewusst ein kurzes musikalisches Werk ausgewählt, das eine Edition mit überschaubarem Kritischen Bericht ermöglichte.</p>
+         <p>Quellen öffnen sich in einem eigenen Fenster. Über das Menü <hi rend="italic">Ansicht</hi> lässt sich zwischen verschiedenen Darstellungen einer Quelle wechseln, etwa <hi rend="italic">Faksimile</hi>, <hi rend="italic">Metadaten</hi>, <hi rend="italic">XML-Ansicht</hi> und <hi rend="italic">Quellenbeschreibung</hi>. Einen Überblick über alle Quellen gibt die <hi rend="italic">Quellenübersicht</hi> im Navigator.</p>
       </body>
   </text>
 </TEI>
