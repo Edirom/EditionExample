@@ -110,13 +110,14 @@
         </encodingDesc>
         <workList>
             <work>
-                <title type="uniform" xml:lang="en">Example of a second work</title>
+                <title type="uniform" xml:lang="de">Faust: No. 1 Chor der Engel, Chor der Weiber und Chor der Jünger [Melodram]</title>
+                <title type="uniform" xml:lang="en">Faust: No. 1 Chorus of Angels, Chorus of Women and Chorus of Disciples [Melodrama]</title>
                 <composer>
-                    <persName auth="gnd" auth.uri="https://d-nb.info/gnd/" codedval="117758817">Ludwig Baumann</persName>
+                    <persName auth="gnd" auth.uri="https://d-nb.info/gnd/" codedval="119133911">Peter Joseph von Lindpaintner</persName>
                 </composer>
-                <key pname="a" mode="minor"/>
-                <meter count="4" unit="4"/>
-                <tempo>Andante</tempo>
+                <key pname="e" accid="f" mode="major"/>
+                <meter count="3" unit="4"/>
+                <tempo>Andante religioso</tempo>
                 <incip/>
                 <creation/>
                 <history/>
@@ -126,13 +127,16 @@
                 </langUsage>
                 <perfMedium>
                     <perfResList>
-                        <perfRes count="1">Singstimme</perfRes>
-                        <perfRes count="1">Klavier</perfRes>
+                        <perfRes count="1">Sprecher (Faust)</perfRes>
+                        <perfRes count="4">Sopran solo (Chor der Engel)</perfRes>
+                        <perfRes count="1">Chor der Weiber (Sopran, Alt)</perfRes>
+                        <perfRes count="1">Chor der Jünger (Tenor I, II, Bass I, II)</perfRes>
+                        <perfRes count="1">Orgel</perfRes>
                     </perfResList>
                 </perfMedium>
                 <notesStmt/>
                 <expressionList>
-                    <expression label="Example of a second work" xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d_exp1"><title/></expression>
+                    <expression label="Faust: No. 1" xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d_exp1"><title/></expression>
                 </expressionList>
             </work>
         </workList>
