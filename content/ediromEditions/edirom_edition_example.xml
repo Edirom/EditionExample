@@ -293,5 +293,30 @@
             <searchWindowConfig/>
             <concordances/>
         </work>
+        <!-- Third work (EditionExample #25): a source consisting of parts only, taken from the digital
+             edition of Weber's Clarinet Quintet op. 34 (data CC BY 4.0). The facsimiles are loaded via IIIF
+             from the image server of the Weber-Gesamtausgabe and are not part of this repository. -->
+        <work xml:id="edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d"
+            sortNo="3"
+            xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d.xml">
+            <navigatorDefinition>
+                <navigatorCategory xml:id="navCategory-sample-3-sources" sortNo="1">
+                    <names>
+                        <name xml:lang="de">Quellen</name>
+                        <name xml:lang="en">Sources</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-sample-3-1"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_b724dcbf-ec60-46b5-a8cd-1f88dcc8d7f1.xml">
+                        <names>
+                            <name xml:lang="de">Erstdruck I, Stimmen (ED₁)</name>
+                            <name xml:lang="en">First edition I, parts (ED₁)</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
+            </navigatorDefinition>
+            <searchWindowConfig/>
+            <concordances/>
+        </work>
     </works>
 </edition>
