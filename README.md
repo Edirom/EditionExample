@@ -6,6 +6,8 @@ This example edition is to build a sample edition data set that can be installed
   - explore the steps necessary to provide a certain feature in the context of your edition's data
 2. A user or content based perspective illustrating the capabilities of _Edirom-Online_ in an annotated manner
 
+**What's inside:** [FEATURES.md](FEATURES.md) gives an overview of all samples – what they show, where to find them in the data and in Edirom Online, and which markup makes them work.
+
 
 # Starting in Edirom Online
 
