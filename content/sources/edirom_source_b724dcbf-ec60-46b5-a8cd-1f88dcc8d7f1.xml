@@ -33,6 +33,13 @@
                <identifier>CC-BY-4.0</identifier>
             </availability>
          </pubStmt>
+         <notesStmt>
+            <annot type="note" xml:lang="en">Excerpt (second movement, Fantasia, all five parts) taken from the digital edition of
+               Weber's Clarinet Quintet op. 34 (https://klarinettenquintett.weber-gesamtausgabe.de), whose data is released under
+               CC BY 4.0. Only the Fantasia measures and their zones were kept; IDs are unchanged. The facsimiles are not part of
+               this repository: they are loaded via IIIF from the image server of the Carl-Maria-von-Weber-Gesamtausgabe, with kind
+               permission. Pages 2v of the string parts also show the beginning of the Menuetto, which is not encoded here.</annot>
+         </notesStmt>
          <sourceDesc>
             <source>
                <bibl>
@@ -41,13 +48,6 @@
                </bibl>
             </source>
          </sourceDesc>
-         <notesStmt>
-            <annot type="note" xml:lang="en">Excerpt (second movement, Fantasia, all five parts) taken from the digital edition of
-               Weber's Clarinet Quintet op. 34 (https://klarinettenquintett.weber-gesamtausgabe.de), whose data is released under
-               CC BY 4.0. Only the Fantasia measures and their zones were kept; IDs are unchanged. The facsimiles are not part of
-               this repository: they are loaded via IIIF from the image server of the Carl-Maria-von-Weber-Gesamtausgabe, with kind
-               permission. Pages 2v of the string parts also show the beginning of the Menuetto, which is not encoded here.</annot>
-         </notesStmt>
       </fileDesc>
       <encodingDesc>
          <appInfo>
