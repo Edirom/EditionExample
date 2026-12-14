@@ -2,7 +2,6 @@
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei"
-     xmlns:svg="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
      meiversion="5.0"
      xml:id="edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2">
@@ -68,9 +67,6 @@
                <pubStmt/>
                <notesStmt>
                   <annot type="descLink" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-erstdruck.xml"/>
-                  <annot plist="#overlay_1_1" type="overlay" xml:id="overlay_1">
-                  <title>sample SVG overlay</title>
-               </annot>
             </notesStmt>
             <relationList>
                <relation label="edirom"
@@ -286,18 +282,6 @@
                   xml:id="edirom_zone_835664c5-77b5-4cb7-adea-fb8c918c99e1"/>
             <zone xml:id="edirom_zone_835664c5-77b5-4cb7-adea-fb8c918c99e1_singstimme" type="measure" ulx="2506" uly="2892" lrx="2772" lry="3057"/>
             <zone xml:id="edirom_zone_835664c5-77b5-4cb7-adea-fb8c918c99e1_klavier" type="measure" ulx="2506" uly="3057" lrx="2772" lry="3544"/>
-            <svg:svg height="100%" id="overlay_1_1" width="100%">
-               <svg:desc>sample svg rect</svg:desc>
-               <svg:g alignment-baseline="baseline">
-                  <svg:rect fill="none"
-                            height="100"
-                            stroke="red"
-                            stroke-width="3px"
-                            width="100"
-                            x="100"
-                            y="100"/>
-               </svg:g>
-            </svg:svg>
          </surface>
          <surface label="3"
                   lrx="3266"
