@@ -197,6 +197,56 @@
                         </group>
                     </groups>
                 </concordance>
+                <!-- Language-dependent concordance (EditionExample #69): a fictitious printed song book
+                     with QR codes. The German and the English edition break the pages at different
+                     measures, so each language has its own group; xml:lang filters by the language of
+                     Edirom Online, and sameAs gives a page the same ID in both languages. Page 4 exists
+                     only in the German edition and is modelled with an empty plist in English.
+                     See docs/data-creation-workflow.md in Edirom-Online ("Language-dependent concordances"). -->
+                <concordance>
+                    <names>
+                        <name xml:lang="de">Bandkonkordanz</name>
+                        <name xml:lang="en">Book concordance</name>
+                    </names>
+                    <groups>
+                        <names>
+                            <name xml:lang="de">Ausgabe</name>
+                            <name xml:lang="en">Edition</name>
+                        </names>
+                        <group xml:lang="de">
+                            <names>
+                                <name xml:lang="de">Deutsche Ausgabe</name>
+                                <name xml:lang="en">German edition</name>
+                            </names>
+                            <connections>
+                                <names>
+                                    <name xml:lang="de">Seite</name>
+                                    <name xml:lang="en">Page</name>
+                                </names>
+                                <connection xml:id="edirom_book_page_1" name="1" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_fa0d68e6-2a1f-41a3-9178-c86d1db3e6af xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_6314cf44-469e-4307-b0aa-4cf0ab84afd5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_0"/>
+                                <connection xml:id="edirom_book_page_2" name="2" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_4b136713-d304-44bc-895f-37ed6c0184ef xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_0b7c65b9-b17e-41da-84fc-1d7cf4521a7e xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_10"/>
+                                <connection xml:id="edirom_book_page_3" name="3" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_882cf379-a7bc-456f-be01-63678ac45941 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_eeba3976-5e63-4fda-9676-eb46228c13f4 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_20"/>
+                                <connection xml:id="edirom_book_page_4" name="4" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_000cbdd9-25cb-4699-9d5a-26585e05f57a xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_ca09bcda-57c8-4752-acf4-f69722a8b6b5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_30"/>
+                            </connections>
+                        </group>
+                        <group xml:lang="en">
+                            <names>
+                                <name xml:lang="de">Englische Ausgabe</name>
+                                <name xml:lang="en">English edition</name>
+                            </names>
+                            <connections>
+                                <names>
+                                    <name xml:lang="de">Seite</name>
+                                    <name xml:lang="en">Page</name>
+                                </names>
+                                <connection sameAs="#edirom_book_page_1" name="1" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_fa0d68e6-2a1f-41a3-9178-c86d1db3e6af xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_6314cf44-469e-4307-b0aa-4cf0ab84afd5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_0"/>
+                                <connection sameAs="#edirom_book_page_2" name="2" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_4b0af564-915b-449b-adab-74e59227a662 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_9b9b3b42-3ab6-4e20-8248-39331a0b5fa0 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_12"/>
+                                <connection sameAs="#edirom_book_page_3" name="3" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_d2b64709-5e5a-4432-92bb-91a54a9e173b xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_07e65504-616c-4fb9-a763-f58976905785 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#measure_edirom_mdiv_0b0226bb-cf19-49a0-9587-1317fe1bfbd8_24"/>
+                                <connection sameAs="#edirom_book_page_4" name="4" plist=""/>
+                            </connections>
+                        </group>
+                    </groups>
+                </concordance>
             </concordances>
         </work>
         <work xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d"
