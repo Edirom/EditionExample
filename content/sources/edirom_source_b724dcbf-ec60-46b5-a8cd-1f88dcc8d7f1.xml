@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="5.0"
+     xml:id="edirom_source_b724dcbf-ec60-46b5-a8cd-1f88dcc8d7f1">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title type="uniform" xml:lang="de">Klarinettenquintett op. 34 (Erstdruck I, Stimmen)</title>
+         </titleStmt>
+         <editionStmt>
+            <edition>
+               <title>Edition Example</title>
+               <repository>https://github.com/Edirom/EditionExample</repository>
+               <editor>
+                  <persName>Benjamin W. Bohl</persName>
+                  <persName>Daniel Jettka</persName>
+                  <persName>Daniel Röwenstrunk</persName>
+                  <persName>Kristin Herold</persName>
+                  <persName>Peter Stadler</persName>
+                  <persName>Tobias Bachmann</persName>
+               </editor>
+            </edition>
+         </editionStmt>
+         <pubStmt>
+            <publisher>
+               <name>Virtueller Forschungsverbund Edirom (ViFE)</name>
+            </publisher>
+            <date>2026-12-14</date>
+            <availability>
+               <identifier>CC-BY-4.0</identifier>
+            </availability>
+         </pubStmt>
+         <notesStmt>
+            <annot type="note" xml:lang="en">Excerpt (second movement, Fantasia, all five parts) taken from the digital edition of
+               Weber's Clarinet Quintet op. 34 (https://klarinettenquintett.weber-gesamtausgabe.de), whose data is released under
+               CC BY 4.0. Only the Fantasia measures and their zones were kept; IDs are unchanged. The facsimiles are not part of
+               this repository: they are loaded via IIIF from the image server of the Carl-Maria-von-Weber-Gesamtausgabe, with kind
+               permission. Pages 2v of the string parts also show the beginning of the Menuetto, which is not encoded here.</annot>
+         </notesStmt>
+         <sourceDesc>
+            <source>
+               <bibl>
+                  <title>Carl Maria von Weber: Klarinettenquintett op. 34. Digitale Edition (Edirom), source-2.xml (Erstdruck I)</title>
+                  <ref target="https://git.uni-paderborn.de/wega/klarinettenquintett-edirom/-/blob/dev/edition/sources/source-2.xml">git.uni-paderborn.de/wega/klarinettenquintett-edirom</ref>
+               </bibl>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application xml:id="extractFantasia">
+               <name>Python script extracting the Fantasia from source-2.xml (MEI 4.0.1) as MEI 5.0</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <workList>
+         <work>
+            <title>Klarinettenquintett op. 34</title>
+            <composer>Carl Maria von Weber</composer>
+            <perfMedium>
+               <perfResList>
+                  <perfRes label="Klarinette" codedval="wcl" auth="ifla" auth.uri="http://iflastandards.info/ns/unimarc/terms/mop/" xml:id="perfRes-voice-1"/>
+                  <perfRes label="Violine 1" codedval="svl" auth="ifla" auth.uri="http://iflastandards.info/ns/unimarc/terms/mop/" xml:id="perfRes-voice-2"/>
+                  <perfRes label="Violine 2" codedval="svl" auth="ifla" auth.uri="http://iflastandards.info/ns/unimarc/terms/mop/" xml:id="perfRes-voice-3"/>
+                  <perfRes label="Viola" codedval="sva" auth="ifla" auth.uri="http://iflastandards.info/ns/unimarc/terms/mop/" xml:id="perfRes-voice-4"/>
+                  <perfRes label="Violoncello" codedval="svc" auth="ifla" auth.uri="http://iflastandards.info/ns/unimarc/terms/mop/" xml:id="perfRes-voice-5"/>
+               </perfResList>
+            </perfMedium>
+         </work>
+      </workList>
+      <manifestationList>
+         <manifestation>
+            <identifier type="siglum">ED₁</identifier>
+            <titleStmt>
+               <title>Erstdruck I (Stimmen)</title>
+            </titleStmt>
+            <pubStmt>
+               <pubPlace>Berlin</pubPlace>
+               <publisher>
+                  <name>Schlesinger</name>
+               </publisher>
+               <date isodate="1816-04">April 1816</date>
+            </pubStmt>
+            <physDesc>
+               <plateNum>183</plateNum>
+            </physDesc>
+            <notesStmt>
+               <annot type="usedCopies" xml:lang="de">Benutzte Exemplare: a) D-Bim, Inv. 2318, b) D-DT, Musikwiss. Seminar, Q Weber 402</annot>
+            </notesStmt>
+            <relationList>
+               <relation label="edirom"
+                         rel="isEmbodimentOf"
+                         target="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d.xml#edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d_exp1"/>
+            </relationList>
+         </manifestation>
+      </manifestationList>
+   </meiHead>
+   <music>
+      <facsimile>
+         <surface xml:id="facsimile-3716" n="6" label="Klarinette (B) – 3v" ulx="0" uly="0" lrx="3168" lry="3871">
+            <graphic xml:id="facsimile-3716_graphic" type="facsimile" target="https://klarinettenquintett.weber-gesamtausgabe.de/Scaler/IIIF/Erstdruck1%2F34_ED-st_I_006_Cl(B)_3v" width="3168" height="3871"/>
+            <zone xml:id="zone_barGroup-1278" type="measure" ulx="416" uly="462" lrx="1160" lry="722"/>
+            <zone xml:id="zone_bar-1279" type="measure" ulx="1112" uly="424" lrx="1394" lry="724"/>
+            <zone xml:id="zone_bar-1280" type="measure" ulx="1350" uly="468" lrx="1620" lry="718"/>
+            <zone xml:id="zone_bar-1281" type="measure" ulx="1572" uly="458" lrx="1882" lry="728"/>
+            <zone xml:id="zone_bar-1282" type="measure" ulx="1840" uly="470" lrx="2034" lry="732"/>
+            <zone xml:id="zone_bar-1283" type="measure" ulx="1982" uly="482" lrx="2160" lry="720"/>
+            <zone xml:id="zone_bar-1284" type="measure" ulx="2124" uly="456" lrx="2362" lry="738"/>
+            <zone xml:id="zone_bar-1285" type="measure" ulx="2304" uly="486" lrx="2538" lry="726"/>
+            <zone xml:id="zone_bar-1286" type="measure" ulx="2504" uly="484" lrx="2804" lry="724"/>
+            <zone xml:id="zone_bar-1287" type="measure" ulx="422" uly="728" lrx="830" lry="988"/>
+            <zone xml:id="zone_bar-1288" type="measure" ulx="786" uly="752" lrx="986" lry="976"/>
+            <zone xml:id="zone_bar-1289" type="measure" ulx="954" uly="718" lrx="1574" lry="982"/>
+            <zone xml:id="zone_bar-1290" type="measure" ulx="1524" uly="734" lrx="1734" lry="958"/>
+            <zone xml:id="zone_bar-1291" type="measure" ulx="1702" uly="716" lrx="1946" lry="1004"/>
+            <zone xml:id="zone_bar-1292" type="measure" ulx="1904" uly="698" lrx="2072" lry="996"/>
+            <zone xml:id="zone_bar-1293" type="measure" ulx="2042" uly="706" lrx="2276" lry="970"/>
+            <zone xml:id="zone_bar-1294" type="measure" ulx="2240" uly="738" lrx="2806" lry="960"/>
+            <zone xml:id="zone_bar-1295" type="measure" ulx="408" uly="990" lrx="934" lry="1292"/>
+            <zone xml:id="zone_bar-1296" type="measure" ulx="884" uly="990" lrx="1074" lry="1268"/>
+            <zone xml:id="zone_barGroup-1297" type="measure" ulx="1036" uly="986" lrx="1228" lry="1234"/>
+            <zone xml:id="zone_bar-1298" type="measure" ulx="1156" uly="1014" lrx="1468" lry="1222"/>
+            <zone xml:id="zone_bar-1299" type="measure" ulx="1418" uly="1016" lrx="1894" lry="1242"/>
+            <zone xml:id="zone_bar-1300" type="measure" ulx="1858" uly="970" lrx="2792" lry="1250"/>
+            <zone xml:id="zone_bar-1301" type="measure" ulx="408" uly="1202" lrx="1452" lry="1490"/>
+            <zone xml:id="zone_bar-1302" type="measure" ulx="1392" uly="1232" lrx="1760" lry="1506"/>
+            <zone xml:id="zone_bar-1303" type="measure" ulx="1732" uly="1238" lrx="2154" lry="1482"/>
+            <zone xml:id="zone_bar-1304" type="measure" ulx="2126" uly="1242" lrx="2792" lry="1502"/>
+            <zone xml:id="zone_bar-1305" type="measure" ulx="382" uly="1464" lrx="1178" lry="1756"/>
+            <zone xml:id="zone_bar-1306" type="measure" ulx="1144" uly="1490" lrx="1400" lry="1738"/>
+            <zone xml:id="zone_bar-1307" type="measure" ulx="1346" uly="1470" lrx="1624" lry="1736"/>
+            <zone xml:id="zone_bar-1308" type="measure" ulx="1584" uly="1448" lrx="1796" lry="1788"/>
+            <zone xml:id="zone_bar-1309" type="measure" ulx="1752" uly="1450" lrx="2366" lry="1772"/>
+            <zone xml:id="zone_bar-1310" type="measure" ulx="2318" uly="1466" lrx="2828" lry="1742"/>
+            <zone xml:id="zone_bar-1311" type="measure" ulx="420" uly="1692" lrx="2820" lry="2066"/>
+            <zone xml:id="zone_bar-1312" type="measure" ulx="380" uly="1938" lrx="2854" lry="2312"/>
+            <zone xml:id="zone_bar-1313" type="measure" ulx="438" uly="2236" lrx="692" lry="2480"/>
+            <zone xml:id="zone_bar-1314" type="measure" ulx="642" uly="2258" lrx="1076" lry="2486"/>
+            <zone xml:id="zone_bar-1315" type="measure" ulx="1040" uly="2248" lrx="1364" lry="2492"/>
+            <zone xml:id="zone_bar-1316" type="measure" ulx="1302" uly="2242" lrx="1708" lry="2476"/>
+            <zone xml:id="zone_bar-1317" type="measure" ulx="1652" uly="2240" lrx="1936" lry="2492"/>
+            <zone xml:id="zone_bar-1318" type="measure" ulx="1880" uly="2196" lrx="2176" lry="2484"/>
+            <zone xml:id="zone_bar-1319" type="measure" ulx="2128" uly="2206" lrx="2326" lry="2520"/>
+            <zone xml:id="zone_bar-1320" type="measure" ulx="2266" uly="2212" lrx="2622" lry="2500"/>
+            <zone xml:id="zone_barGroup-1321" type="measure" ulx="2568" uly="2230" lrx="2846" lry="2466"/>
+            <zone xml:id="zone_bar-1325" type="measure" ulx="454" uly="2492" lrx="766" lry="2740"/>
+            <zone xml:id="zone_bar-1326" type="measure" ulx="688" uly="2478" lrx="938" lry="2756"/>
+            <zone xml:id="zone_bar-1327" type="measure" ulx="900" uly="2488" lrx="1358" lry="2770"/>
+            <zone xml:id="zone_bar-1328" type="measure" ulx="1316" uly="2486" lrx="1790" lry="2738"/>
+            <zone xml:id="zone_bar-1329" type="measure" ulx="1770" uly="2448" lrx="2296" lry="2766"/>
+            <zone xml:id="zone_bar-1330" type="measure" ulx="2236" uly="2414" lrx="2832" lry="2788"/>
+            <zone xml:id="zone_bar-1331" type="measure" ulx="460" uly="2674" lrx="2854" lry="3088"/>
+            <zone xml:id="zone_bar-1332" type="measure" ulx="448" uly="2960" lrx="2876" lry="3308"/>
+            <zone xml:id="zone_bar-1333" type="measure" ulx="464" uly="3276" lrx="842" lry="3486"/>
+            <zone xml:id="zone_bar-1334" type="measure" ulx="784" uly="3262" lrx="1154" lry="3514"/>
+            <zone xml:id="zone_bar-1335" type="measure" ulx="1080" uly="3248" lrx="1438" lry="3498"/>
+            <zone xml:id="zone_bar-1336" type="measure" ulx="1386" uly="3256" lrx="1650" lry="3490"/>
+         </surface>
+         <surface xml:id="facsimile-37114" n="14" label="Violine I – 2v" ulx="0" uly="0" lrx="3276" lry="3801">
+            <graphic xml:id="facsimile-37114_graphic" type="facsimile" target="https://klarinettenquintett.weber-gesamtausgabe.de/Scaler/IIIF/Erstdruck1%2F34_ED-st_I_014_Vl1_2v" width="3276" height="3801"/>
+            <zone xml:id="zone_bar-1780" type="measure" ulx="1068" uly="544" lrx="1384" lry="818"/>
+            <zone xml:id="zone_bar-1781" type="measure" ulx="1342" uly="532" lrx="1738" lry="832"/>
+            <zone xml:id="zone_bar-1782" type="measure" ulx="1696" uly="590" lrx="1858" lry="816"/>
+            <zone xml:id="zone_bar-1783" type="measure" ulx="1828" uly="536" lrx="1956" lry="820"/>
+            <zone xml:id="zone_bar-1784" type="measure" ulx="1912" uly="568" lrx="2018" lry="792"/>
+            <zone xml:id="zone_bar-1785" type="measure" ulx="1996" uly="564" lrx="2138" lry="812"/>
+            <zone xml:id="zone_bar-1786" type="measure" ulx="2106" uly="566" lrx="2220" lry="816"/>
+            <zone xml:id="zone_bar-1787" type="measure" ulx="2196" uly="566" lrx="2308" lry="820"/>
+            <zone xml:id="zone_bar-1788" type="measure" ulx="2284" uly="574" lrx="2464" lry="826"/>
+            <zone xml:id="zone_bar-1789" type="measure" ulx="2428" uly="562" lrx="2682" lry="818"/>
+            <zone xml:id="zone_bar-1790" type="measure" ulx="2650" uly="564" lrx="2794" lry="818"/>
+            <zone xml:id="zone_bar-1791" type="measure" ulx="2764" uly="558" lrx="2930" lry="818"/>
+            <zone xml:id="zone_bar-1792" type="measure" ulx="576" uly="836" lrx="822" lry="1058"/>
+            <zone xml:id="zone_bar-1793" type="measure" ulx="796" uly="824" lrx="958" lry="1036"/>
+            <zone xml:id="zone_bar-1794" type="measure" ulx="922" uly="826" lrx="1344" lry="1068"/>
+            <zone xml:id="zone_bar-1795" type="measure" ulx="1310" uly="816" lrx="1628" lry="1076"/>
+            <zone xml:id="zone_bar-1796" type="measure" ulx="1610" uly="818" lrx="2052" lry="1076"/>
+            <zone xml:id="zone_bar-1797" type="measure" ulx="2004" uly="814" lrx="2490" lry="1052"/>
+            <zone xml:id="zone_bar-1798" type="measure" ulx="2458" uly="814" lrx="2964" lry="1056"/>
+            <zone xml:id="zone_bar-1799" type="measure" ulx="552" uly="1056" lrx="1136" lry="1286"/>
+            <zone xml:id="zone_bar-1800" type="measure" ulx="1102" uly="1068" lrx="1382" lry="1300"/>
+            <zone xml:id="zone_bar-1801" type="measure" ulx="1350" uly="1048" lrx="1516" lry="1288"/>
+            <zone xml:id="zone_bar-1802" type="measure" ulx="1488" uly="1036" lrx="1606" lry="1236"/>
+            <zone xml:id="zone_bar-1803" type="measure" ulx="1578" uly="1030" lrx="1736" lry="1252"/>
+            <zone xml:id="zone_bar-1804" type="measure" ulx="1716" uly="1056" lrx="1878" lry="1278"/>
+            <zone xml:id="zone_bar-1805" type="measure" ulx="1822" uly="1046" lrx="1960" lry="1274"/>
+            <zone xml:id="zone_bar-1806" type="measure" ulx="1913" uly="1057" lrx="2030" lry="1290"/>
+            <zone xml:id="zone_bar-1807" type="measure" ulx="1998" uly="1045" lrx="2115" lry="1305"/>
+            <zone xml:id="zone_bar-1808" type="measure" ulx="2083" uly="1048" lrx="2216" lry="1310"/>
+            <zone xml:id="zone_bar-1809" type="measure" ulx="2170" uly="1052" lrx="2285" lry="1302"/>
+            <zone xml:id="zone_bar-1810" type="measure" ulx="2262" uly="1058" lrx="2370" lry="1301"/>
+            <zone xml:id="zone_bar-1811" type="measure" ulx="2342" uly="1055" lrx="2452" lry="1282"/>
+            <zone xml:id="zone_bar-1812" type="measure" ulx="2427" uly="1053" lrx="2537" lry="1273"/>
+            <zone xml:id="zone_bar-1813" type="measure" ulx="2503" uly="1053" lrx="2611" lry="1281"/>
+            <zone xml:id="zone_bar-1814" type="measure" ulx="2585" uly="1052" lrx="2698" lry="1280"/>
+            <zone xml:id="zone_bar-1815" type="measure" ulx="2672" uly="1057" lrx="2959" lry="1297"/>
+            <zone xml:id="zone_bar-1816" type="measure" ulx="503" uly="1282" lrx="1135" lry="1522"/>
+            <zone xml:id="zone_bar-1817" type="measure" ulx="1095" uly="1292" lrx="1510" lry="1532"/>
+            <zone xml:id="zone_bar-1818" type="measure" ulx="1478" uly="1295" lrx="1720" lry="1522"/>
+            <zone xml:id="zone_bar-1819" type="measure" ulx="1695" uly="1273" lrx="1853" lry="1506"/>
+            <zone xml:id="zone_bar-1820" type="measure" ulx="1807" uly="1280" lrx="2015" lry="1522"/>
+            <zone xml:id="zone_bar-1821" type="measure" ulx="1987" uly="1293" lrx="2122" lry="1528"/>
+            <zone xml:id="zone_bar-1822" type="measure" ulx="2090" uly="1290" lrx="2260" lry="1510"/>
+            <zone xml:id="zone_bar-1823" type="measure" ulx="2222" uly="1293" lrx="2360" lry="1493"/>
+            <zone xml:id="zone_bar-1824" type="measure" ulx="2325" uly="1302" lrx="2498" lry="1500"/>
+            <zone xml:id="zone_bar-1825" type="measure" ulx="2460" uly="1297" lrx="2773" lry="1494"/>
+            <zone xml:id="zone_bar-1826" type="measure" ulx="2757" uly="1307" lrx="2925" lry="1520"/>
+            <zone xml:id="zone_bar-1827" type="measure" ulx="535" uly="1515" lrx="977" lry="1743"/>
+            <zone xml:id="zone_bar-1828" type="measure" ulx="948" uly="1520" lrx="1181" lry="1760"/>
+            <zone xml:id="zone_bar-1829" type="measure" ulx="1145" uly="1503" lrx="1487" lry="1760"/>
+            <zone xml:id="zone_bar-1830" type="measure" ulx="1452" uly="1523" lrx="1775" lry="1770"/>
+            <zone xml:id="zone_bar-1831" type="measure" ulx="1748" uly="1528" lrx="2016" lry="1763"/>
+            <zone xml:id="zone_bar-1832" type="measure" ulx="1982" uly="1527" lrx="2184" lry="1720"/>
+            <zone xml:id="zone_bar-1833" type="measure" ulx="2145" uly="1525" lrx="2350" lry="1730"/>
+            <zone xml:id="zone_bar-1834" type="measure" ulx="2308" uly="1525" lrx="2656" lry="1733"/>
+            <zone xml:id="zone_bar-1835" type="measure" ulx="2622" uly="1503" lrx="2947" lry="1760"/>
+            <zone xml:id="zone_bar-1836" type="measure" ulx="557" uly="1737" lrx="932" lry="1992"/>
+            <zone xml:id="zone_bar-1837" type="measure" ulx="867" uly="1730" lrx="1134" lry="1977"/>
+            <zone xml:id="zone_bar-1838" type="measure" ulx="1092" uly="1747" lrx="1265" lry="1974"/>
+            <zone xml:id="zone_bar-1839" type="measure" ulx="1228" uly="1750" lrx="1528" lry="1972"/>
+            <zone xml:id="zone_barGroup-1843" type="measure" ulx="1488" uly="1745" lrx="1646" lry="1975"/>
+            <zone xml:id="zone_bar-1844" type="measure" ulx="1620" uly="1743" lrx="1823" lry="2018"/>
+         </surface>
+         <surface xml:id="facsimile-37122" n="22" label="Violine II – 2v" ulx="0" uly="0" lrx="3414" lry="3978">
+            <graphic xml:id="facsimile-37122_graphic" type="facsimile" target="https://klarinettenquintett.weber-gesamtausgabe.de/Scaler/IIIF/Erstdruck1%2F34_ED-st_I_022_Vl2_2v" width="3414" height="3978"/>
+            <zone xml:id="zone_bar-3531" type="measure" ulx="1162" uly="478" lrx="1454" lry="754"/>
+            <zone xml:id="zone_bar-3532" type="measure" ulx="1432" uly="498" lrx="1538" lry="774"/>
+            <zone xml:id="zone_bar-3533" type="measure" ulx="1516" uly="520" lrx="1774" lry="782"/>
+            <zone xml:id="zone_bar-3534" type="measure" ulx="1760" uly="516" lrx="1948" lry="764"/>
+            <zone xml:id="zone_bar-3535" type="measure" ulx="1914" uly="518" lrx="2294" lry="798"/>
+            <zone xml:id="zone_bar-3536" type="measure" ulx="2272" uly="518" lrx="2630" lry="786"/>
+            <zone xml:id="zone_bar-3537" type="measure" ulx="2606" uly="516" lrx="3044" lry="776"/>
+            <zone xml:id="zone_bar-3538" type="measure" ulx="640" uly="724" lrx="914" lry="1000"/>
+            <zone xml:id="zone_bar-3539" type="measure" ulx="886" uly="720" lrx="1266" lry="980"/>
+            <zone xml:id="zone_bar-3540" type="measure" ulx="1248" uly="730" lrx="1662" lry="980"/>
+            <zone xml:id="zone_bar-3541" type="measure" ulx="1640" uly="756" lrx="2040" lry="994"/>
+            <zone xml:id="zone_bar-3542" type="measure" ulx="2006" uly="774" lrx="2426" lry="998"/>
+            <zone xml:id="zone_bar-3543" type="measure" ulx="2392" uly="786" lrx="2570" lry="1002"/>
+            <zone xml:id="zone_bar-3544" type="measure" ulx="2550" uly="788" lrx="3048" lry="998"/>
+            <zone xml:id="zone_bar-3545" type="measure" ulx="640" uly="980" lrx="942" lry="1200"/>
+            <zone xml:id="zone_bar-3546" type="measure" ulx="914" uly="962" lrx="1344" lry="1196"/>
+            <zone xml:id="zone_bar-3547" type="measure" ulx="1318" uly="974" lrx="1822" lry="1224"/>
+            <zone xml:id="zone_bar-3548" type="measure" ulx="1768" uly="966" lrx="2204" lry="1226"/>
+            <zone xml:id="zone_bar-3549" type="measure" ulx="2182" uly="962" lrx="2630" lry="1234"/>
+            <zone xml:id="zone_bar-3550" type="measure" ulx="2588" uly="968" lrx="2752" lry="1198"/>
+            <zone xml:id="zone_bar-3551" type="measure" ulx="2716" uly="962" lrx="2884" lry="1246"/>
+            <zone xml:id="zone_bar-3552" type="measure" ulx="2846" uly="968" lrx="3060" lry="1242"/>
+            <zone xml:id="zone_bar-3553" type="measure" ulx="652" uly="1190" lrx="892" lry="1398"/>
+            <zone xml:id="zone_bar-3554" type="measure" ulx="856" uly="1182" lrx="1140" lry="1408"/>
+            <zone xml:id="zone_bar-3555" type="measure" ulx="1116" uly="1182" lrx="1308" lry="1432"/>
+            <zone xml:id="zone_bar-3556" type="measure" ulx="1284" uly="1190" lrx="1598" lry="1432"/>
+            <zone xml:id="zone_bar-3557" type="measure" ulx="1558" uly="1188" lrx="1702" lry="1432"/>
+            <zone xml:id="zone_bar-3558" type="measure" ulx="1670" uly="1190" lrx="1776" lry="1416"/>
+            <zone xml:id="zone_bar-3559" type="measure" ulx="1756" uly="1188" lrx="1852" lry="1418"/>
+            <zone xml:id="zone_bar-3560" type="measure" ulx="1830" uly="1194" lrx="1920" lry="1428"/>
+            <zone xml:id="zone_bar-3561" type="measure" ulx="1896" uly="1206" lrx="1994" lry="1432"/>
+            <zone xml:id="zone_bar-3562" type="measure" ulx="1974" uly="1186" lrx="2074" lry="1434"/>
+            <zone xml:id="zone_bar-3563" type="measure" ulx="2050" uly="1194" lrx="2164" lry="1432"/>
+            <zone xml:id="zone_bar-3564" type="measure" ulx="2132" uly="1188" lrx="2232" lry="1444"/>
+            <zone xml:id="zone_bar-3565" type="measure" ulx="2210" uly="1174" lrx="2372" lry="1458"/>
+            <zone xml:id="zone_bar-3566" type="measure" ulx="2342" uly="1188" lrx="2486" lry="1466"/>
+            <zone xml:id="zone_bar-3567" type="measure" ulx="2458" uly="1204" lrx="2840" lry="1464"/>
+            <zone xml:id="zone_bar-3568" type="measure" ulx="2798" uly="1184" lrx="3052" lry="1450"/>
+            <zone xml:id="zone_bar-3569" type="measure" ulx="638" uly="1388" lrx="972" lry="1626"/>
+            <zone xml:id="zone_bar-3570" type="measure" ulx="934" uly="1366" lrx="1080" lry="1620"/>
+            <zone xml:id="zone_bar-3571" type="measure" ulx="1036" uly="1396" lrx="1244" lry="1630"/>
+            <zone xml:id="zone_bar-3572" type="measure" ulx="1214" uly="1392" lrx="1352" lry="1644"/>
+            <zone xml:id="zone_bar-3573" type="measure" ulx="1322" uly="1394" lrx="1516" lry="1650"/>
+            <zone xml:id="zone_bar-3574" type="measure" ulx="1484" uly="1412" lrx="1620" lry="1640"/>
+            <zone xml:id="zone_bar-3575" type="measure" ulx="1590" uly="1426" lrx="1708" lry="1638"/>
+            <zone xml:id="zone_bar-3576" type="measure" ulx="1682" uly="1424" lrx="2132" lry="1668"/>
+            <zone xml:id="zone_bar-3577" type="measure" ulx="2098" uly="1412" lrx="2254" lry="1646"/>
+            <zone xml:id="zone_bar-3578" type="measure" ulx="2236" uly="1424" lrx="2454" lry="1622"/>
+            <zone xml:id="zone_bar-3579" type="measure" ulx="2416" uly="1426" lrx="2610" lry="1674"/>
+            <zone xml:id="zone_bar-3580" type="measure" ulx="2572" uly="1430" lrx="2790" lry="1642"/>
+            <zone xml:id="zone_bar-3581" type="measure" ulx="2758" uly="1438" lrx="3030" lry="1686"/>
+            <zone xml:id="zone_bar-3582" type="measure" ulx="628" uly="1614" lrx="1238" lry="1848"/>
+            <zone xml:id="zone_bar-3583" type="measure" ulx="1212" uly="1632" lrx="1724" lry="1852"/>
+            <zone xml:id="zone_bar-3584" type="measure" ulx="1698" uly="1616" lrx="2164" lry="1864"/>
+            <zone xml:id="zone_bar-3585" type="measure" ulx="2116" uly="1626" lrx="2604" lry="1888"/>
+            <zone xml:id="zone_bar-3586" type="measure" ulx="2540" uly="1644" lrx="3058" lry="1870"/>
+            <zone xml:id="zone_bar-3587" type="measure" ulx="646" uly="1820" lrx="948" lry="2064"/>
+            <zone xml:id="zone_bar-3588" type="measure" ulx="916" uly="1834" lrx="1166" lry="2046"/>
+            <zone xml:id="zone_bar-3589" type="measure" ulx="1140" uly="1838" lrx="1294" lry="2046"/>
+            <zone xml:id="zone_bar-3590" type="measure" ulx="1264" uly="1850" lrx="1538" lry="2052"/>
+            <zone xml:id="zone_bar-3591" type="measure" ulx="1472" uly="1840" lrx="1640" lry="2046"/>
+            <zone xml:id="zone_bar-3592" type="measure" ulx="1608" uly="1848" lrx="1836" lry="2056"/>
+            <zone xml:id="zone_bar-3593" type="measure" ulx="1812" uly="1836" lrx="2144" lry="2104"/>
+         </surface>
+         <surface xml:id="facsimile-37130" n="30" label="Viola – 2v" ulx="0" uly="0" lrx="3476" lry="3924">
+            <graphic xml:id="facsimile-37130_graphic" type="facsimile" target="https://klarinettenquintett.weber-gesamtausgabe.de/Scaler/IIIF/Erstdruck1%2F34_ED-st_I_030_Vla_2v" width="3476" height="3924"/>
+            <zone xml:id="zone_barGroup-4379" type="measure" ulx="1268" uly="420" lrx="1608" lry="680"/>
+            <zone xml:id="zone_bar-4380" type="measure" ulx="1582" uly="440" lrx="1890" lry="690"/>
+            <zone xml:id="zone_bar-4381" type="measure" ulx="1844" uly="422" lrx="2064" lry="700"/>
+            <zone xml:id="zone_bar-4382" type="measure" ulx="2026" uly="446" lrx="2220" lry="678"/>
+            <zone xml:id="zone_bar-4383" type="measure" ulx="2162" uly="454" lrx="2322" lry="668"/>
+            <zone xml:id="zone_bar-4384" type="measure" ulx="2272" uly="466" lrx="2430" lry="658"/>
+            <zone xml:id="zone_bar-4385" type="measure" ulx="2402" uly="446" lrx="2504" lry="642"/>
+            <zone xml:id="zone_bar-4386" type="measure" ulx="2474" uly="430" lrx="2620" lry="672"/>
+            <zone xml:id="zone_bar-4387" type="measure" ulx="2586" uly="438" lrx="2718" lry="692"/>
+            <zone xml:id="zone_bar-4388" type="measure" ulx="2672" uly="448" lrx="2818" lry="678"/>
+            <zone xml:id="zone_bar-4389" type="measure" ulx="2784" uly="450" lrx="2978" lry="664"/>
+            <zone xml:id="zone_bar-4390" type="measure" ulx="2920" uly="428" lrx="3258" lry="684"/>
+            <zone xml:id="zone_bar-4391" type="measure" ulx="822" uly="674" lrx="1192" lry="910"/>
+            <zone xml:id="zone_bar-4392" type="measure" ulx="1168" uly="670" lrx="1608" lry="920"/>
+            <zone xml:id="zone_bar-4393" type="measure" ulx="1568" uly="668" lrx="1782" lry="912"/>
+            <zone xml:id="zone_bar-4394" type="measure" ulx="1736" uly="680" lrx="1942" lry="902"/>
+            <zone xml:id="zone_bar-4395" type="measure" ulx="1906" uly="658" lrx="2160" lry="922"/>
+            <zone xml:id="zone_bar-4396" type="measure" ulx="2126" uly="644" lrx="2372" lry="914"/>
+            <zone xml:id="zone_bar-4397" type="measure" ulx="2342" uly="664" lrx="2794" lry="902"/>
+            <zone xml:id="zone_bar-4398" type="measure" ulx="2762" uly="674" lrx="2948" lry="882"/>
+            <zone xml:id="zone_bar-4399" type="measure" ulx="2896" uly="688" lrx="3256" lry="916"/>
+            <zone xml:id="zone_bar-4400" type="measure" ulx="818" uly="908" lrx="1284" lry="1132"/>
+            <zone xml:id="zone_bar-4401" type="measure" ulx="1238" uly="886" lrx="1382" lry="1116"/>
+            <zone xml:id="zone_bar-4402" type="measure" ulx="1348" uly="902" lrx="1512" lry="1104"/>
+            <zone xml:id="zone_bar-4403" type="measure" ulx="1480" uly="904" lrx="1780" lry="1146"/>
+            <zone xml:id="zone_bar-4404" type="measure" ulx="1748" uly="886" lrx="2088" lry="1110"/>
+            <zone xml:id="zone_bar-4405" type="measure" ulx="2052" uly="890" lrx="2470" lry="1130"/>
+            <zone xml:id="zone_bar-4406" type="measure" ulx="2426" uly="900" lrx="2588" lry="1126"/>
+            <zone xml:id="zone_bar-4407" type="measure" ulx="2562" uly="896" lrx="2726" lry="1150"/>
+            <zone xml:id="zone_bar-4408" type="measure" ulx="2692" uly="896" lrx="2860" lry="1118"/>
+            <zone xml:id="zone_bar-4409" type="measure" ulx="2820" uly="914" lrx="3262" lry="1118"/>
+            <zone xml:id="zone_bar-4410" type="measure" ulx="816" uly="1108" lrx="1268" lry="1352"/>
+            <zone xml:id="zone_bar-4411" type="measure" ulx="1212" uly="1104" lrx="1420" lry="1358"/>
+            <zone xml:id="zone_bar-4412" type="measure" ulx="1366" uly="1090" lrx="1820" lry="1340"/>
+            <zone xml:id="zone_bar-4413" type="measure" ulx="1776" uly="1112" lrx="1956" lry="1346"/>
+            <zone xml:id="zone_bar-4414" type="measure" ulx="1914" uly="1126" lrx="2042" lry="1342"/>
+            <zone xml:id="zone_bar-4415" type="measure" ulx="2006" uly="1114" lrx="2134" lry="1346"/>
+            <zone xml:id="zone_bar-4416" type="measure" ulx="2092" uly="1136" lrx="2578" lry="1356"/>
+            <zone xml:id="zone_bar-4417" type="measure" ulx="2546" uly="1110" lrx="2778" lry="1346"/>
+            <zone xml:id="zone_bar-4418" type="measure" ulx="2740" uly="1106" lrx="3004" lry="1342"/>
+            <zone xml:id="zone_bar-4419" type="measure" ulx="2966" uly="1110" lrx="3222" lry="1346"/>
+            <zone xml:id="zone_bar-4420" type="measure" ulx="806" uly="1304" lrx="1144" lry="1570"/>
+            <zone xml:id="zone_bar-4421" type="measure" ulx="1096" uly="1338" lrx="1268" lry="1538"/>
+            <zone xml:id="zone_bar-4422" type="measure" ulx="1224" uly="1332" lrx="1392" lry="1568"/>
+            <zone xml:id="zone_bar-4423" type="measure" ulx="1368" uly="1340" lrx="1616" lry="1566"/>
+            <zone xml:id="zone_bar-4424" type="measure" ulx="1592" uly="1342" lrx="1844" lry="1542"/>
+            <zone xml:id="zone_bar-4425" type="measure" ulx="1794" uly="1294" lrx="2360" lry="1550"/>
+            <zone xml:id="zone_bar-4426" type="measure" ulx="2324" uly="1334" lrx="2508" lry="1576"/>
+            <zone xml:id="zone_bar-4427" type="measure" ulx="2458" uly="1324" lrx="2710" lry="1594"/>
+            <zone xml:id="zone_bar-4428" type="measure" ulx="2656" uly="1340" lrx="2850" lry="1568"/>
+            <zone xml:id="zone_bar-4429" type="measure" ulx="2814" uly="1338" lrx="3042" lry="1576"/>
+            <zone xml:id="zone_bar-4430" type="measure" ulx="3004" uly="1338" lrx="3256" lry="1544"/>
+            <zone xml:id="zone_bar-4431" type="measure" ulx="824" uly="1568" lrx="1472" lry="1778"/>
+            <zone xml:id="zone_bar-4432" type="measure" ulx="1432" uly="1550" lrx="1938" lry="1776"/>
+            <zone xml:id="zone_bar-4433" type="measure" ulx="1900" uly="1536" lrx="2364" lry="1804"/>
+            <zone xml:id="zone_bar-4434" type="measure" ulx="2330" uly="1578" lrx="2860" lry="1778"/>
+            <zone xml:id="zone_bar-4435" type="measure" ulx="2806" uly="1518" lrx="3262" lry="1760"/>
+            <zone xml:id="zone_bar-4436" type="measure" ulx="834" uly="1744" lrx="1238" lry="1990"/>
+            <zone xml:id="zone_bar-4437" type="measure" ulx="1190" uly="1776" lrx="1402" lry="1988"/>
+            <zone xml:id="zone_bar-4438" type="measure" ulx="1378" uly="1782" lrx="1624" lry="1998"/>
+            <zone xml:id="zone_bar-4439" type="measure" ulx="1594" uly="1766" lrx="1772" lry="1986"/>
+            <zone xml:id="zone_bar-4440" type="measure" ulx="1732" uly="1782" lrx="1978" lry="1986"/>
+            <zone xml:id="zone_bar-4441" type="measure" ulx="1948" uly="1774" lrx="2118" lry="1978"/>
+            <zone xml:id="zone_bar-4442" type="measure" ulx="2076" uly="1788" lrx="2292" lry="1996"/>
+            <zone xml:id="zone_bar-4443" type="measure" ulx="2252" uly="1794" lrx="2486" lry="2006"/>
+         </surface>
+         <surface xml:id="facsimile-37138" n="38" label="Violoncello – 2v" ulx="0" uly="0" lrx="3376" lry="3855">
+            <graphic xml:id="facsimile-37138_graphic" type="facsimile" target="https://klarinettenquintett.weber-gesamtausgabe.de/Scaler/IIIF/Erstdruck1%2F34_ED-st_I_038_Vc_2v" width="3376" height="3855"/>
+            <zone xml:id="zone_bar-5207" type="measure" ulx="1054" uly="586" lrx="1644" lry="892"/>
+            <zone xml:id="zone_bar-5208" type="measure" ulx="1596" uly="596" lrx="1830" lry="914"/>
+            <zone xml:id="zone_bar-5209" type="measure" ulx="1776" uly="632" lrx="1982" lry="938"/>
+            <zone xml:id="zone_bar-5210" type="measure" ulx="1950" uly="626" lrx="2076" lry="896"/>
+            <zone xml:id="zone_bar-5211" type="measure" ulx="2042" uly="664" lrx="2230" lry="882"/>
+            <zone xml:id="zone_bar-5212" type="measure" ulx="2204" uly="644" lrx="2376" lry="906"/>
+            <zone xml:id="zone_bar-5213" type="measure" ulx="2334" uly="634" lrx="2478" lry="910"/>
+            <zone xml:id="zone_bar-5214" type="measure" ulx="2454" uly="660" lrx="2612" lry="924"/>
+            <zone xml:id="zone_bar-5215" type="measure" ulx="2578" uly="642" lrx="2738" lry="902"/>
+            <zone xml:id="zone_bar-5216" type="measure" ulx="2696" uly="664" lrx="2986" lry="888"/>
+            <zone xml:id="zone_bar-5217" type="measure" ulx="536" uly="872" lrx="866" lry="1146"/>
+            <zone xml:id="zone_bar-5218" type="measure" ulx="828" uly="904" lrx="1018" lry="1134"/>
+            <zone xml:id="zone_bar-5219" type="measure" ulx="978" uly="888" lrx="1116" lry="1120"/>
+            <zone xml:id="zone_bar-5220" type="measure" ulx="1078" uly="914" lrx="1436" lry="1160"/>
+            <zone xml:id="zone_bar-5221" type="measure" ulx="1398" uly="878" lrx="1534" lry="1166"/>
+            <zone xml:id="zone_bar-5222" type="measure" ulx="1506" uly="904" lrx="1616" lry="1158"/>
+            <zone xml:id="zone_bar-5223" type="measure" ulx="1596" uly="914" lrx="1886" lry="1150"/>
+            <zone xml:id="zone_bar-5224" type="measure" ulx="1848" uly="922" lrx="2076" lry="1178"/>
+            <zone xml:id="zone_bar-5225" type="measure" ulx="2030" uly="902" lrx="2292" lry="1140"/>
+            <zone xml:id="zone_bar-5226" type="measure" ulx="2260" uly="916" lrx="2400" lry="1154"/>
+            <zone xml:id="zone_bar-5227" type="measure" ulx="2352" uly="912" lrx="2532" lry="1164"/>
+            <zone xml:id="zone_bar-5228" type="measure" ulx="2488" uly="928" lrx="2688" lry="1170"/>
+            <zone xml:id="zone_bar-5229" type="measure" ulx="2626" uly="902" lrx="2984" lry="1166"/>
+            <zone xml:id="zone_bar-5230" type="measure" ulx="546" uly="1142" lrx="836" lry="1402"/>
+            <zone xml:id="zone_bar-5231" type="measure" ulx="802" uly="1134" lrx="1040" lry="1404"/>
+            <zone xml:id="zone_bar-5232" type="measure" ulx="1000" uly="1132" lrx="1162" lry="1368"/>
+            <zone xml:id="zone_bar-5233" type="measure" ulx="1098" uly="1138" lrx="1294" lry="1398"/>
+            <zone xml:id="zone_bar-5234" type="measure" ulx="1266" uly="1138" lrx="1460" lry="1376"/>
+            <zone xml:id="zone_bar-5235" type="measure" ulx="1430" uly="1152" lrx="1646" lry="1386"/>
+            <zone xml:id="zone_bar-5236" type="measure" ulx="1586" uly="1150" lrx="1786" lry="1348"/>
+            <zone xml:id="zone_bar-5237" type="measure" ulx="1752" uly="1162" lrx="1926" lry="1366"/>
+            <zone xml:id="zone_bar-5238" type="measure" ulx="1884" uly="1152" lrx="2058" lry="1358"/>
+            <zone xml:id="zone_bar-5239" type="measure" ulx="2028" uly="1170" lrx="2162" lry="1392"/>
+            <zone xml:id="zone_bar-5240" type="measure" ulx="2142" uly="1154" lrx="2276" lry="1368"/>
+            <zone xml:id="zone_barGroup-5241" type="measure" ulx="2246" uly="1126" lrx="2384" lry="1412"/>
+            <zone xml:id="zone_bar-5242" type="measure" ulx="2340" uly="1164" lrx="2658" lry="1418"/>
+            <zone xml:id="zone_bar-5243" type="measure" ulx="2606" uly="1158" lrx="2760" lry="1404"/>
+            <zone xml:id="zone_bar-5244" type="measure" ulx="2732" uly="1144" lrx="2982" lry="1398"/>
+            <zone xml:id="zone_bar-5245" type="measure" ulx="578" uly="1374" lrx="808" lry="1634"/>
+            <zone xml:id="zone_bar-5246" type="measure" ulx="780" uly="1388" lrx="944" lry="1654"/>
+            <zone xml:id="zone_bar-5247" type="measure" ulx="910" uly="1410" lrx="1058" lry="1618"/>
+            <zone xml:id="zone_bar-5248" type="measure" ulx="1024" uly="1412" lrx="1186" lry="1640"/>
+            <zone xml:id="zone_bar-5249" type="measure" ulx="1146" uly="1404" lrx="1324" lry="1646"/>
+            <zone xml:id="zone_bar-5250" type="measure" ulx="1260" uly="1368" lrx="1460" lry="1680"/>
+            <zone xml:id="zone_bar-5251" type="measure" ulx="1384" uly="1406" lrx="1606" lry="1642"/>
+            <zone xml:id="zone_bar-5252" type="measure" ulx="1566" uly="1390" lrx="1696" lry="1646"/>
+            <zone xml:id="zone_bar-5253" type="measure" ulx="1664" uly="1384" lrx="1910" lry="1634"/>
+            <zone xml:id="zone_bar-5254" type="measure" ulx="1868" uly="1404" lrx="2082" lry="1640"/>
+            <zone xml:id="zone_bar-5255" type="measure" ulx="2024" uly="1404" lrx="2200" lry="1684"/>
+            <zone xml:id="zone_bar-5256" type="measure" ulx="2146" uly="1410" lrx="2276" lry="1656"/>
+            <zone xml:id="zone_bar-5257" type="measure" ulx="2254" uly="1384" lrx="2412" lry="1660"/>
+            <zone xml:id="zone_bar-5258" type="measure" ulx="2374" uly="1426" lrx="2532" lry="1646"/>
+            <zone xml:id="zone_bar-5259" type="measure" ulx="2498" uly="1410" lrx="2736" lry="1646"/>
+            <zone xml:id="zone_bar-5260" type="measure" ulx="2712" uly="1420" lrx="3046" lry="1726"/>
+            <zone xml:id="zone_bar-5261" type="measure" ulx="554" uly="1642" lrx="1038" lry="1872"/>
+            <zone xml:id="zone_bar-5262" type="measure" ulx="996" uly="1676" lrx="1202" lry="1866"/>
+            <zone xml:id="zone_bar-5263" type="measure" ulx="1142" uly="1648" lrx="1388" lry="1856"/>
+            <zone xml:id="zone_bar-5264" type="measure" ulx="1350" uly="1638" lrx="1512" lry="1890"/>
+            <zone xml:id="zone_bar-5265" type="measure" ulx="1474" uly="1654" lrx="1722" lry="1874"/>
+            <zone xml:id="zone_bar-5266" type="measure" ulx="1664" uly="1640" lrx="1836" lry="1860"/>
+            <zone xml:id="zone_bar-5267" type="measure" ulx="1802" uly="1662" lrx="1942" lry="1870"/>
+            <zone xml:id="zone_bar-5268" type="measure" ulx="1902" uly="1646" lrx="2176" lry="1898"/>
+         </surface>
+      </facsimile>
+      <body>
+         <mdiv xml:id="x2aedfe17-6552-4ae2-aaf7-4181fbac4819" label="Fantasia. Adagio ma non troppo.">
+            <parts>
+               <part label="Klarinette">
+                  <staffDef n="1" decls="#perfRes-voice-1"/>
+                  <section>
+                     <measure n="1" xml:id="barGroup-1278" facs="#zone_barGroup-1278">
+                        <staff n="1"><layer><multiRest num="4"/></layer></staff>
+                     </measure>
+                     <measure n="5" xml:id="bar-1279" facs="#zone_bar-1279"/>
+                     <measure n="6" xml:id="bar-1280" facs="#zone_bar-1280"/>
+                     <measure n="7" xml:id="bar-1281" facs="#zone_bar-1281"/>
+                     <measure n="8" xml:id="bar-1282" facs="#zone_bar-1282"/>
+                     <measure n="9" xml:id="bar-1283" facs="#zone_bar-1283"/>
+                     <measure n="10" xml:id="bar-1284" facs="#zone_bar-1284"/>
+                     <measure n="11" xml:id="bar-1285" facs="#zone_bar-1285"/>
+                     <measure n="12" xml:id="bar-1286" facs="#zone_bar-1286"/>
+                     <measure n="13" xml:id="bar-1287" facs="#zone_bar-1287"/>
+                     <measure n="14" xml:id="bar-1288" facs="#zone_bar-1288"/>
+                     <measure n="15" xml:id="bar-1289" facs="#zone_bar-1289"/>
+                     <measure n="16" xml:id="bar-1290" facs="#zone_bar-1290"/>
+                     <measure n="17" xml:id="bar-1291" facs="#zone_bar-1291"/>
+                     <measure n="18" xml:id="bar-1292" facs="#zone_bar-1292"/>
+                     <measure n="19" xml:id="bar-1293" facs="#zone_bar-1293"/>
+                     <measure n="20" xml:id="bar-1294" facs="#zone_bar-1294"/>
+                     <measure n="21" xml:id="bar-1295" facs="#zone_bar-1295"/>
+                     <measure n="22" xml:id="bar-1296" facs="#zone_bar-1296"/>
+                     <measure n="23" xml:id="barGroup-1297" facs="#zone_barGroup-1297">
+                        <staff n="1"><layer><multiRest num="3"/></layer></staff>
+                     </measure>
+                     <measure n="26" xml:id="bar-1298" facs="#zone_bar-1298"/>
+                     <measure n="27" xml:id="bar-1299" facs="#zone_bar-1299"/>
+                     <measure n="28" xml:id="bar-1300" facs="#zone_bar-1300"/>
+                     <measure n="29" xml:id="bar-1301" facs="#zone_bar-1301"/>
+                     <measure n="30" xml:id="bar-1302" facs="#zone_bar-1302"/>
+                     <measure n="31" xml:id="bar-1303" facs="#zone_bar-1303"/>
+                     <measure n="32" xml:id="bar-1304" facs="#zone_bar-1304"/>
+                     <measure n="33" xml:id="bar-1305" facs="#zone_bar-1305"/>
+                     <measure n="34" xml:id="bar-1306" facs="#zone_bar-1306"/>
+                     <measure n="35" xml:id="bar-1307" facs="#zone_bar-1307"/>
+                     <measure n="36" xml:id="bar-1308" facs="#zone_bar-1308"/>
+                     <measure n="37" xml:id="bar-1309" facs="#zone_bar-1309"/>
+                     <measure n="38" xml:id="bar-1310" facs="#zone_bar-1310"/>
+                     <measure n="39" xml:id="bar-1311" facs="#zone_bar-1311"/>
+                     <measure n="40" xml:id="bar-1312" facs="#zone_bar-1312"/>
+                     <measure n="41" xml:id="bar-1313" facs="#zone_bar-1313"/>
+                     <measure n="42" xml:id="bar-1314" facs="#zone_bar-1314"/>
+                     <measure n="43" xml:id="bar-1315" facs="#zone_bar-1315"/>
+                     <measure n="44" xml:id="bar-1316" facs="#zone_bar-1316"/>
+                     <measure n="45" xml:id="bar-1317" facs="#zone_bar-1317"/>
+                     <measure n="46" xml:id="bar-1318" facs="#zone_bar-1318"/>
+                     <measure n="47" xml:id="bar-1319" facs="#zone_bar-1319"/>
+                     <measure n="48" xml:id="bar-1320" facs="#zone_bar-1320"/>
+                     <measure n="49" xml:id="barGroup-1321" facs="#zone_barGroup-1321">
+                        <staff n="1"><layer><multiRest num="3"/></layer></staff>
+                     </measure>
+                     <measure n="52" xml:id="bar-1325" facs="#zone_bar-1325"/>
+                     <measure n="53" xml:id="bar-1326" facs="#zone_bar-1326"/>
+                     <measure n="54" xml:id="bar-1327" facs="#zone_bar-1327"/>
+                     <measure n="55" xml:id="bar-1328" facs="#zone_bar-1328"/>
+                     <measure n="56" xml:id="bar-1329" facs="#zone_bar-1329"/>
+                     <measure n="57" xml:id="bar-1330" facs="#zone_bar-1330"/>
+                     <measure n="58" xml:id="bar-1331" facs="#zone_bar-1331"/>
+                     <measure n="59" xml:id="bar-1332" facs="#zone_bar-1332"/>
+                     <measure n="60" xml:id="bar-1333" facs="#zone_bar-1333"/>
+                     <measure n="61" xml:id="bar-1334" facs="#zone_bar-1334"/>
+                     <measure n="62" xml:id="bar-1335" facs="#zone_bar-1335"/>
+                     <measure n="63" xml:id="bar-1336" facs="#zone_bar-1336"/>
+                  </section>
+               </part>
+               <part label="Violine 1">
+                  <staffDef n="1" decls="#perfRes-voice-2"/>
+                  <section>
+                     <measure n="1" xml:id="bar-1780" facs="#zone_bar-1780"/>
+                     <measure n="2" xml:id="bar-1781" facs="#zone_bar-1781"/>
+                     <measure n="3" xml:id="bar-1782" facs="#zone_bar-1782"/>
+                     <measure n="4" xml:id="bar-1783" facs="#zone_bar-1783"/>
+                     <measure n="5" xml:id="bar-1784" facs="#zone_bar-1784"/>
+                     <measure n="6" xml:id="bar-1785" facs="#zone_bar-1785"/>
+                     <measure n="7" xml:id="bar-1786" facs="#zone_bar-1786"/>
+                     <measure n="8" xml:id="bar-1787" facs="#zone_bar-1787"/>
+                     <measure n="9" xml:id="bar-1788" facs="#zone_bar-1788"/>
+                     <measure n="10" xml:id="bar-1789" facs="#zone_bar-1789"/>
+                     <measure n="11" xml:id="bar-1790" facs="#zone_bar-1790"/>
+                     <measure n="12" xml:id="bar-1791" facs="#zone_bar-1791"/>
+                     <measure n="13" xml:id="bar-1792" facs="#zone_bar-1792"/>
+                     <measure n="14" xml:id="bar-1793" facs="#zone_bar-1793"/>
+                     <measure n="15" xml:id="bar-1794" facs="#zone_bar-1794"/>
+                     <measure n="16" xml:id="bar-1795" facs="#zone_bar-1795"/>
+                     <measure n="17" xml:id="bar-1796" facs="#zone_bar-1796"/>
+                     <measure n="18" xml:id="bar-1797" facs="#zone_bar-1797"/>
+                     <measure n="19" xml:id="bar-1798" facs="#zone_bar-1798"/>
+                     <measure n="20" xml:id="bar-1799" facs="#zone_bar-1799"/>
+                     <measure n="21" xml:id="bar-1800" facs="#zone_bar-1800"/>
+                     <measure n="22" xml:id="bar-1801" facs="#zone_bar-1801"/>
+                     <measure n="23" xml:id="bar-1802" facs="#zone_bar-1802"/>
+                     <measure n="24" xml:id="bar-1803" facs="#zone_bar-1803"/>
+                     <measure n="25" xml:id="bar-1804" facs="#zone_bar-1804"/>
+                     <measure n="26" xml:id="bar-1805" facs="#zone_bar-1805"/>
+                     <measure n="27" xml:id="bar-1806" facs="#zone_bar-1806"/>
+                     <measure n="28" xml:id="bar-1807" facs="#zone_bar-1807"/>
+                     <measure n="29" xml:id="bar-1808" facs="#zone_bar-1808"/>
+                     <measure n="30" xml:id="bar-1809" facs="#zone_bar-1809"/>
+                     <measure n="31" xml:id="bar-1810" facs="#zone_bar-1810"/>
+                     <measure n="32" xml:id="bar-1811" facs="#zone_bar-1811"/>
+                     <measure n="33" xml:id="bar-1812" facs="#zone_bar-1812"/>
+                     <measure n="34" xml:id="bar-1813" facs="#zone_bar-1813"/>
+                     <measure n="35" xml:id="bar-1814" facs="#zone_bar-1814"/>
+                     <measure n="36" xml:id="bar-1815" facs="#zone_bar-1815"/>
+                     <measure n="37" xml:id="bar-1816" facs="#zone_bar-1816"/>
+                     <measure n="38" xml:id="bar-1817" facs="#zone_bar-1817"/>
+                     <measure n="39" xml:id="bar-1818" facs="#zone_bar-1818"/>
+                     <measure n="40" xml:id="bar-1819" facs="#zone_bar-1819"/>
+                     <measure n="41" xml:id="bar-1820" facs="#zone_bar-1820"/>
+                     <measure n="42" xml:id="bar-1821" facs="#zone_bar-1821"/>
+                     <measure n="43" xml:id="bar-1822" facs="#zone_bar-1822"/>
+                     <measure n="44" xml:id="bar-1823" facs="#zone_bar-1823"/>
+                     <measure n="45" xml:id="bar-1824" facs="#zone_bar-1824"/>
+                     <measure n="46" xml:id="bar-1825" facs="#zone_bar-1825"/>
+                     <measure n="47" xml:id="bar-1826" facs="#zone_bar-1826"/>
+                     <measure n="48" xml:id="bar-1827" facs="#zone_bar-1827"/>
+                     <measure n="49" xml:id="bar-1828" facs="#zone_bar-1828"/>
+                     <measure n="50" xml:id="bar-1829" facs="#zone_bar-1829"/>
+                     <measure n="51" xml:id="bar-1830" facs="#zone_bar-1830"/>
+                     <measure n="52" xml:id="bar-1831" facs="#zone_bar-1831"/>
+                     <measure n="53" xml:id="bar-1832" facs="#zone_bar-1832"/>
+                     <measure n="54" xml:id="bar-1833" facs="#zone_bar-1833"/>
+                     <measure n="55" xml:id="bar-1834" facs="#zone_bar-1834"/>
+                     <measure n="56" xml:id="bar-1835" facs="#zone_bar-1835"/>
+                     <measure n="57" xml:id="bar-1836" facs="#zone_bar-1836"/>
+                     <measure n="58" xml:id="bar-1837" facs="#zone_bar-1837"/>
+                     <measure n="59" xml:id="bar-1838" facs="#zone_bar-1838"/>
+                     <measure n="60" xml:id="bar-1839" facs="#zone_bar-1839"/>
+                     <measure n="61" xml:id="barGroup-1843" facs="#zone_barGroup-1843">
+                        <staff n="1"><layer><multiRest num="2"/></layer></staff>
+                     </measure>
+                     <measure n="63" xml:id="bar-1844" facs="#zone_bar-1844"/>
+                  </section>
+               </part>
+               <part label="Violine 2">
+                  <staffDef n="1" decls="#perfRes-voice-3"/>
+                  <section>
+                     <measure n="1" xml:id="bar-3531" facs="#zone_bar-3531"/>
+                     <measure n="2" xml:id="bar-3532" facs="#zone_bar-3532"/>
+                     <measure n="3" xml:id="bar-3533" facs="#zone_bar-3533"/>
+                     <measure n="4" xml:id="bar-3534" facs="#zone_bar-3534"/>
+                     <measure n="5" xml:id="bar-3535" facs="#zone_bar-3535"/>
+                     <measure n="6" xml:id="bar-3536" facs="#zone_bar-3536"/>
+                     <measure n="7" xml:id="bar-3537" facs="#zone_bar-3537"/>
+                     <measure n="8" xml:id="bar-3538" facs="#zone_bar-3538"/>
+                     <measure n="9" xml:id="bar-3539" facs="#zone_bar-3539"/>
+                     <measure n="10" xml:id="bar-3540" facs="#zone_bar-3540"/>
+                     <measure n="11" xml:id="bar-3541" facs="#zone_bar-3541"/>
+                     <measure n="12" xml:id="bar-3542" facs="#zone_bar-3542"/>
+                     <measure n="13" xml:id="bar-3543" facs="#zone_bar-3543"/>
+                     <measure n="14" xml:id="bar-3544" facs="#zone_bar-3544"/>
+                     <measure n="15" xml:id="bar-3545" facs="#zone_bar-3545"/>
+                     <measure n="16" xml:id="bar-3546" facs="#zone_bar-3546"/>
+                     <measure n="17" xml:id="bar-3547" facs="#zone_bar-3547"/>
+                     <measure n="18" xml:id="bar-3548" facs="#zone_bar-3548"/>
+                     <measure n="19" xml:id="bar-3549" facs="#zone_bar-3549"/>
+                     <measure n="20" xml:id="bar-3550" facs="#zone_bar-3550"/>
+                     <measure n="21" xml:id="bar-3551" facs="#zone_bar-3551"/>
+                     <measure n="22" xml:id="bar-3552" facs="#zone_bar-3552"/>
+                     <measure n="23" xml:id="bar-3553" facs="#zone_bar-3553"/>
+                     <measure n="24" xml:id="bar-3554" facs="#zone_bar-3554"/>
+                     <measure n="25" xml:id="bar-3555" facs="#zone_bar-3555"/>
+                     <measure n="26" xml:id="bar-3556" facs="#zone_bar-3556"/>
+                     <measure n="27" xml:id="bar-3557" facs="#zone_bar-3557"/>
+                     <measure n="28" xml:id="bar-3558" facs="#zone_bar-3558"/>
+                     <measure n="29" xml:id="bar-3559" facs="#zone_bar-3559"/>
+                     <measure n="30" xml:id="bar-3560" facs="#zone_bar-3560"/>
+                     <measure n="31" xml:id="bar-3561" facs="#zone_bar-3561"/>
+                     <measure n="32" xml:id="bar-3562" facs="#zone_bar-3562"/>
+                     <measure n="33" xml:id="bar-3563" facs="#zone_bar-3563"/>
+                     <measure n="34" xml:id="bar-3564" facs="#zone_bar-3564"/>
+                     <measure n="35" xml:id="bar-3565" facs="#zone_bar-3565"/>
+                     <measure n="36" xml:id="bar-3566" facs="#zone_bar-3566"/>
+                     <measure n="37" xml:id="bar-3567" facs="#zone_bar-3567"/>
+                     <measure n="38" xml:id="bar-3568" facs="#zone_bar-3568"/>
+                     <measure n="39" xml:id="bar-3569" facs="#zone_bar-3569"/>
+                     <measure n="40" xml:id="bar-3570" facs="#zone_bar-3570"/>
+                     <measure n="41" xml:id="bar-3571" facs="#zone_bar-3571"/>
+                     <measure n="42" xml:id="bar-3572" facs="#zone_bar-3572"/>
+                     <measure n="43" xml:id="bar-3573" facs="#zone_bar-3573"/>
+                     <measure n="44" xml:id="bar-3574" facs="#zone_bar-3574"/>
+                     <measure n="45" xml:id="bar-3575" facs="#zone_bar-3575"/>
+                     <measure n="46" xml:id="bar-3576" facs="#zone_bar-3576"/>
+                     <measure n="47" xml:id="bar-3577" facs="#zone_bar-3577"/>
+                     <measure n="48" xml:id="bar-3578" facs="#zone_bar-3578"/>
+                     <measure n="49" xml:id="bar-3579" facs="#zone_bar-3579"/>
+                     <measure n="50" xml:id="bar-3580" facs="#zone_bar-3580"/>
+                     <measure n="51" xml:id="bar-3581" facs="#zone_bar-3581"/>
+                     <measure n="52" xml:id="bar-3582" facs="#zone_bar-3582"/>
+                     <measure n="53" xml:id="bar-3583" facs="#zone_bar-3583"/>
+                     <measure n="54" xml:id="bar-3584" facs="#zone_bar-3584"/>
+                     <measure n="55" xml:id="bar-3585" facs="#zone_bar-3585"/>
+                     <measure n="56" xml:id="bar-3586" facs="#zone_bar-3586"/>
+                     <measure n="57" xml:id="bar-3587" facs="#zone_bar-3587"/>
+                     <measure n="58" xml:id="bar-3588" facs="#zone_bar-3588"/>
+                     <measure n="59" xml:id="bar-3589" facs="#zone_bar-3589"/>
+                     <measure n="60" xml:id="bar-3590" facs="#zone_bar-3590"/>
+                     <measure n="61" xml:id="bar-3591" facs="#zone_bar-3591"/>
+                     <measure n="62" xml:id="bar-3592" facs="#zone_bar-3592"/>
+                     <measure n="63" xml:id="bar-3593" facs="#zone_bar-3593"/>
+                  </section>
+               </part>
+               <part label="Viola">
+                  <staffDef n="1" decls="#perfRes-voice-4"/>
+                  <section>
+                     <measure n="1" xml:id="barGroup-4379" facs="#zone_barGroup-4379">
+                        <staff n="1"><layer><multiRest num="2"/></layer></staff>
+                     </measure>
+                     <measure n="3" xml:id="bar-4380" facs="#zone_bar-4380"/>
+                     <measure n="4" xml:id="bar-4381" facs="#zone_bar-4381"/>
+                     <measure n="5" xml:id="bar-4382" facs="#zone_bar-4382"/>
+                     <measure n="6" xml:id="bar-4383" facs="#zone_bar-4383"/>
+                     <measure n="7" xml:id="bar-4384" facs="#zone_bar-4384"/>
+                     <measure n="8" xml:id="bar-4385" facs="#zone_bar-4385"/>
+                     <measure n="9" xml:id="bar-4386" facs="#zone_bar-4386"/>
+                     <measure n="10" xml:id="bar-4387" facs="#zone_bar-4387"/>
+                     <measure n="11" xml:id="bar-4388" facs="#zone_bar-4388"/>
+                     <measure n="12" xml:id="bar-4389" facs="#zone_bar-4389"/>
+                     <measure n="13" xml:id="bar-4390" facs="#zone_bar-4390"/>
+                     <measure n="13" xml:id="bar-4391" facs="#zone_bar-4391"/>
+                     <measure n="14" xml:id="bar-4392" facs="#zone_bar-4392"/>
+                     <measure n="15" xml:id="bar-4393" facs="#zone_bar-4393"/>
+                     <measure n="16" xml:id="bar-4394" facs="#zone_bar-4394"/>
+                     <measure n="17" xml:id="bar-4395" facs="#zone_bar-4395"/>
+                     <measure n="18" xml:id="bar-4396" facs="#zone_bar-4396"/>
+                     <measure n="19" xml:id="bar-4397" facs="#zone_bar-4397"/>
+                     <measure n="20" xml:id="bar-4398" facs="#zone_bar-4398"/>
+                     <measure n="21" xml:id="bar-4399" facs="#zone_bar-4399"/>
+                     <measure n="22" xml:id="bar-4400" facs="#zone_bar-4400"/>
+                     <measure n="23" xml:id="bar-4401" facs="#zone_bar-4401"/>
+                     <measure n="24" xml:id="bar-4402" facs="#zone_bar-4402"/>
+                     <measure n="25" xml:id="bar-4403" facs="#zone_bar-4403"/>
+                     <measure n="26" xml:id="bar-4404" facs="#zone_bar-4404"/>
+                     <measure n="27" xml:id="bar-4405" facs="#zone_bar-4405"/>
+                     <measure n="28" xml:id="bar-4406" facs="#zone_bar-4406"/>
+                     <measure n="29" xml:id="bar-4407" facs="#zone_bar-4407"/>
+                     <measure n="30" xml:id="bar-4408" facs="#zone_bar-4408"/>
+                     <measure n="31" xml:id="bar-4409" facs="#zone_bar-4409"/>
+                     <measure n="31" xml:id="bar-4410" facs="#zone_bar-4410"/>
+                     <measure n="32" xml:id="bar-4411" facs="#zone_bar-4411"/>
+                     <measure n="33" xml:id="bar-4412" facs="#zone_bar-4412"/>
+                     <measure n="34" xml:id="bar-4413" facs="#zone_bar-4413"/>
+                     <measure n="35" xml:id="bar-4414" facs="#zone_bar-4414"/>
+                     <measure n="36" xml:id="bar-4415" facs="#zone_bar-4415"/>
+                     <measure n="37" xml:id="bar-4416" facs="#zone_bar-4416"/>
+                     <measure n="38" xml:id="bar-4417" facs="#zone_bar-4417"/>
+                     <measure n="39" xml:id="bar-4418" facs="#zone_bar-4418"/>
+                     <measure n="40" xml:id="bar-4419" facs="#zone_bar-4419"/>
+                     <measure n="41" xml:id="bar-4420" facs="#zone_bar-4420"/>
+                     <measure n="42" xml:id="bar-4421" facs="#zone_bar-4421"/>
+                     <measure n="43" xml:id="bar-4422" facs="#zone_bar-4422"/>
+                     <measure n="44" xml:id="bar-4423" facs="#zone_bar-4423"/>
+                     <measure n="45" xml:id="bar-4424" facs="#zone_bar-4424"/>
+                     <measure n="46" xml:id="bar-4425" facs="#zone_bar-4425"/>
+                     <measure n="47" xml:id="bar-4426" facs="#zone_bar-4426"/>
+                     <measure n="48" xml:id="bar-4427" facs="#zone_bar-4427"/>
+                     <measure n="49" xml:id="bar-4428" facs="#zone_bar-4428"/>
+                     <measure n="50" xml:id="bar-4429" facs="#zone_bar-4429"/>
+                     <measure n="51" xml:id="bar-4430" facs="#zone_bar-4430"/>
+                     <measure n="52" xml:id="bar-4431" facs="#zone_bar-4431"/>
+                     <measure n="53" xml:id="bar-4432" facs="#zone_bar-4432"/>
+                     <measure n="54" xml:id="bar-4433" facs="#zone_bar-4433"/>
+                     <measure n="55" xml:id="bar-4434" facs="#zone_bar-4434"/>
+                     <measure n="56" xml:id="bar-4435" facs="#zone_bar-4435"/>
+                     <measure n="56" xml:id="bar-4436" facs="#zone_bar-4436"/>
+                     <measure n="57" xml:id="bar-4437" facs="#zone_bar-4437"/>
+                     <measure n="58" xml:id="bar-4438" facs="#zone_bar-4438"/>
+                     <measure n="59" xml:id="bar-4439" facs="#zone_bar-4439"/>
+                     <measure n="60" xml:id="bar-4440" facs="#zone_bar-4440"/>
+                     <measure n="61" xml:id="bar-4441" facs="#zone_bar-4441"/>
+                     <measure n="62" xml:id="bar-4442" facs="#zone_bar-4442"/>
+                     <measure n="63" xml:id="bar-4443" facs="#zone_bar-4443"/>
+                  </section>
+               </part>
+               <part label="Violoncello">
+                  <staffDef n="1" decls="#perfRes-voice-5"/>
+                  <section>
+                     <measure n="1" xml:id="bar-5207" facs="#zone_bar-5207"/>
+                     <measure n="2" xml:id="bar-5208" facs="#zone_bar-5208"/>
+                     <measure n="3" xml:id="bar-5209" facs="#zone_bar-5209"/>
+                     <measure n="4" xml:id="bar-5210" facs="#zone_bar-5210"/>
+                     <measure n="5" xml:id="bar-5211" facs="#zone_bar-5211"/>
+                     <measure n="6" xml:id="bar-5212" facs="#zone_bar-5212"/>
+                     <measure n="7" xml:id="bar-5213" facs="#zone_bar-5213"/>
+                     <measure n="8" xml:id="bar-5214" facs="#zone_bar-5214"/>
+                     <measure n="9" xml:id="bar-5215" facs="#zone_bar-5215"/>
+                     <measure n="10" xml:id="bar-5216" facs="#zone_bar-5216"/>
+                     <measure n="11" xml:id="bar-5217" facs="#zone_bar-5217"/>
+                     <measure n="12" xml:id="bar-5218" facs="#zone_bar-5218"/>
+                     <measure n="13" xml:id="bar-5219" facs="#zone_bar-5219"/>
+                     <measure n="14" xml:id="bar-5220" facs="#zone_bar-5220"/>
+                     <measure n="15" xml:id="bar-5221" facs="#zone_bar-5221"/>
+                     <measure n="16" xml:id="bar-5222" facs="#zone_bar-5222"/>
+                     <measure n="17" xml:id="bar-5223" facs="#zone_bar-5223"/>
+                     <measure n="18" xml:id="bar-5224" facs="#zone_bar-5224"/>
+                     <measure n="19" xml:id="bar-5225" facs="#zone_bar-5225"/>
+                     <measure n="20" xml:id="bar-5226" facs="#zone_bar-5226"/>
+                     <measure n="21" xml:id="bar-5227" facs="#zone_bar-5227"/>
+                     <measure n="22" xml:id="bar-5228" facs="#zone_bar-5228"/>
+                     <measure n="23" xml:id="bar-5229" facs="#zone_bar-5229"/>
+                     <measure n="24" xml:id="bar-5230" facs="#zone_bar-5230"/>
+                     <measure n="25" xml:id="bar-5231" facs="#zone_bar-5231"/>
+                     <measure n="26" xml:id="bar-5232" facs="#zone_bar-5232"/>
+                     <measure n="27" xml:id="bar-5233" facs="#zone_bar-5233"/>
+                     <measure n="28" xml:id="bar-5234" facs="#zone_bar-5234"/>
+                     <measure n="29" xml:id="bar-5235" facs="#zone_bar-5235"/>
+                     <measure n="30" xml:id="bar-5236" facs="#zone_bar-5236"/>
+                     <measure n="31" xml:id="bar-5237" facs="#zone_bar-5237"/>
+                     <measure n="32" xml:id="bar-5238" facs="#zone_bar-5238"/>
+                     <measure n="33" xml:id="bar-5239" facs="#zone_bar-5239"/>
+                     <measure n="34" xml:id="bar-5240" facs="#zone_bar-5240"/>
+                     <measure n="35" xml:id="barGroup-5241" facs="#zone_barGroup-5241">
+                        <staff n="1"><layer><multiRest num="2"/></layer></staff>
+                     </measure>
+                     <measure n="37" xml:id="bar-5242" facs="#zone_bar-5242"/>
+                     <measure n="38" xml:id="bar-5243" facs="#zone_bar-5243"/>
+                     <measure n="39" xml:id="bar-5244" facs="#zone_bar-5244"/>
+                     <measure n="40" xml:id="bar-5245" facs="#zone_bar-5245"/>
+                     <measure n="41" xml:id="bar-5246" facs="#zone_bar-5246"/>
+                     <measure n="42" xml:id="bar-5247" facs="#zone_bar-5247"/>
+                     <measure n="43" xml:id="bar-5248" facs="#zone_bar-5248"/>
+                     <measure n="44" xml:id="bar-5249" facs="#zone_bar-5249"/>
+                     <measure n="45" xml:id="bar-5250" facs="#zone_bar-5250"/>
+                     <measure n="46" xml:id="bar-5251" facs="#zone_bar-5251"/>
+                     <measure n="47" xml:id="bar-5252" facs="#zone_bar-5252"/>
+                     <measure n="48" xml:id="bar-5253" facs="#zone_bar-5253"/>
+                     <measure n="49" xml:id="bar-5254" facs="#zone_bar-5254"/>
+                     <measure n="50" xml:id="bar-5255" facs="#zone_bar-5255"/>
+                     <measure n="51" xml:id="bar-5256" facs="#zone_bar-5256"/>
+                     <measure n="52" xml:id="bar-5257" facs="#zone_bar-5257"/>
+                     <measure n="53" xml:id="bar-5258" facs="#zone_bar-5258"/>
+                     <measure n="54" xml:id="bar-5259" facs="#zone_bar-5259"/>
+                     <measure n="55" xml:id="bar-5260" facs="#zone_bar-5260"/>
+                     <measure n="56" xml:id="bar-5261" facs="#zone_bar-5261"/>
+                     <measure n="57" xml:id="bar-5262" facs="#zone_bar-5262"/>
+                     <measure n="58" xml:id="bar-5263" facs="#zone_bar-5263"/>
+                     <measure n="59" xml:id="bar-5264" facs="#zone_bar-5264"/>
+                     <measure n="60" xml:id="bar-5265" facs="#zone_bar-5265"/>
+                     <measure n="61" xml:id="bar-5266" facs="#zone_bar-5266"/>
+                     <measure n="62" xml:id="bar-5267" facs="#zone_bar-5267"/>
+                     <measure n="63" xml:id="bar-5268" facs="#zone_bar-5268"/>
+                  </section>
+               </part>
+            </parts>
+         </mdiv>
+      </body>
+   </music>
+</mei>

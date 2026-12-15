@@ -5,7 +5,7 @@ The Edition Example contains small, self-contained samples for the features of [
 **How to read the tables**
 
 - **File**: path in this repository (all data files are in [`content/`](content)).
-- **Open in Edirom**: path in the navigator on the right. Navigator entries are shown in English by default (`application_language` is `en`, see [Edition setup](#edition-setup)); add `&lang=de` to the URL for German. The edition has two works; switch between them with the work menu in the top bar.
+- **Open in Edirom**: path in the navigator on the right. Navigator entries are shown in English by default (`application_language` is `en`, see [Edition setup](#edition-setup)); add `&lang=de` to the URL for German. The edition has three works; switch between them with the work menu in the top bar.
 - **Key markup**: the elements and attributes that make the feature work in Edirom Online.
 
 Some samples contain changes made only for testing. These are marked in the files themselves (e.g. in the `teiHeader`).
@@ -25,7 +25,7 @@ Some samples contain changes made only for testing. These are marked in the file
 
 | Sample | File | Open in Edirom | Key markup |
 |---|---|---|---|
-| Edition file with two works | [`content/ediromEditions/edirom_edition_example.xml`](content/ediromEditions/edirom_edition_example.xml) | work menu in the top bar: "Trüber Abschied" and "Faust: No. 1 …" | one `edirom:work` per work, each with its own `navigatorDefinition` |
+| Edition file with three works | [`content/ediromEditions/edirom_edition_example.xml`](content/ediromEditions/edirom_edition_example.xml) | work menu in the top bar: "Trüber Abschied", "Faust: No. 1 …" and "Clarinet Quintet op. 34: 2. Fantasia" | one `edirom:work` per work, each with its own `navigatorDefinition` |
 | Navigator with categories and items | same file | navigator on the right | `navigatorCategory` / `navigatorItem/@targets`, names per language in `names/name[@xml:lang]`; a window size can be appended to a target, e.g. `…work.xml[width:900]` |
 | Concordance navigator | same file, `concordance name="concMain"` | button ⇄ "Open concordance navigator" in the bottom bar, or tab "Concordance" next to the navigator → "Main Concordance" | `concordance/groups/group/connections/connection/@plist` lists the corresponding measures of Neuedition, Autograph and Erstdruck |
 | Language-dependent concordance | same file, concordance "Bandkonkordanz / Book concordance" | concordance navigator → "Book concordance"; only the edition matching the UI language is shown (switch with `&lang=de` / `&lang=en`) | one `group[@xml:lang]` per language; `connection/@sameAs` gives a page the same ID in both languages; an empty `@plist` marks a page that does not exist in one language (page 4 in English); see the comment in the edition file |
@@ -39,7 +39,8 @@ Some samples contain changes made only for testing. These are marked in the file
 |---|---|---|---|
 | Manuscript with measure zones | [`content/sources/edirom_source_47dde5ab-….xml`](content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml) | Trüber Abschied → Sources → Autograph (Ms) | `facsimile/surface/graphic` with IIIF URL (BLB Karlsruhe) and `@width`/`@height`; `zone` per measure, `measure/@facs` points to the zone; upbeat as `measure[@type='upbeat']` |
 | SVG overlays (writing layers) | same file | Trüber Abschied → Sources → Autograph (Ms) → menu "Layers…": "Blue pencil additions" (page 1), "Red ink additions" (page 2) | `annot[@type='overlay']/@plist` points to an `svg:svg` inside the `surface`; the SVG needs the image size as `@width`/`@height` and a matching `@viewBox` (percentages are not displayed); one `mei:title` per overlay is the menu label; the paths were traced automatically by colour |
-| Print with score and parts | [`content/sources/edirom_source_2b2b26e5-….xml`](content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml) | Trüber Abschied → Sources → First edition (Pr) | measures of the score and of the parts "Singstimme" and "Klavier" (`parts/part`) on the same images – see [Known limitations](#known-limitations) |
+| Printed score | [`content/sources/edirom_source_2b2b26e5-….xml`](content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml) | Trüber Abschied → Sources → First edition (Pr) | `score` with `scoreDef/staffGrp`, each staff group linked to a `perfRes` ("Singstimme", "Klavier") via `@decls`; one zone per measure. For parts, see the next row |
+| Print with parts only (one page per part) | [`content/sources/edirom_source_b724dcbf-….xml`](content/sources/edirom_source_b724dcbf-ec60-46b5-a8cd-1f88dcc8d7f1.xml), work file [`content/works/edirom_work_e5a21a60-….xml`](content/works/edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d.xml) | Clarinet Quintet → Sources → First edition I, parts (ED₁); switch to the measure view with the second button at the bottom left of the source window | no `score`, only `mdiv/parts/part` with `staffDef/@decls` pointing to a `perfRes`; multi-measure rests as one `measure` with `multiRest/@num` (e.g. clarinet m. 1–4); images are full IIIF URLs on an external server (the `/` in the image ID is encoded as `%2F`). Excerpt from the [Weber Clarinet Quintet edition](https://git.uni-paderborn.de/wega/klarinettenquintett-edirom) (CC BY 4.0), images from the Weber-Gesamtausgabe server |
 | Source description from a TEI file | [`content/texts/quellenbeschreibung-autograph.xml`](content/texts/quellenbeschreibung-autograph.xml), [`content/texts/quellenbeschreibung-erstdruck.xml`](content/texts/quellenbeschreibung-erstdruck.xml) | in a source window: View → Source description (and its XML) | `mei:annot[@type='descLink']/@plist` in the source file points to the TEI file; the description is not part of the MEI file |
 | Overview of all sources | [`content/texts/quellenbeschreibung-in-tei.xml`](content/texts/quellenbeschreibung-in-tei.xml) | Trüber Abschied → Introduction → Overview of sources | TEI text with links (`ref/@target`) to the sources |
 
@@ -90,7 +91,7 @@ Some samples contain changes made only for testing. These are marked in the file
 ## Known limitations
 
 - Annotations stored in the work file are not shown in the Verovio rendering: https://github.com/Edirom/EditionExample/issues/28
-- In the First edition (Pr), score and parts are encoded on the same images, so each measure has several overlapping markers: https://github.com/Edirom/EditionExample/issues/25 (see also https://github.com/Edirom/Edirom-Online-Frontend/issues/305)
+- Measure view of the Clarinet Quintet parts: a measure inside a multi-measure rest (e.g. m. 2) is not shown for the parts that rest (clarinet, viola): https://github.com/Edirom/Edirom-Online-Frontend/issues/95, fix in progress in https://github.com/Edirom/Edirom-Online-Backend/pull/223
 
 ## Adding a sample
 
