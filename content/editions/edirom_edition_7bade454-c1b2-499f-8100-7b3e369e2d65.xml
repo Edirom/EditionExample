@@ -179,9 +179,7 @@
                             tstamp="1"
                             vo="-8.125mm"
                             xml:id="m-48">mf</dynam>
-                     <tempo xml:id="m-53">
-                        <anchoredText ho="0.3555mm" xml:id="m-54">Andante</anchoredText>
-                     </tempo>
+                     <tempo staff="1" tstamp="1" xml:id="m-53">Andante</tempo>
                      <anchoredText xml:id="m-55">
                         <title xml:id="m-56">Trüber Abschied</title>
                      </anchoredText>
@@ -2704,9 +2702,7 @@
                             tstamp="1"
                             vo="-8.125mm"
                             xml:id="m-740">p</dynam>
-                     <tempo xml:id="m-745">
-                        <anchoredText ho="1.4727mm" xml:id="m-746">Etwas langsamer</anchoredText>
-                     </tempo>
+                     <tempo staff="1" tstamp="1" xml:id="m-745">Etwas langsamer</tempo>
                   </measure>
                   <measure facs="#edirom_zone_57b0533c-c809-4f06-b961-dd1d8810f4f0"
                            label="20"
