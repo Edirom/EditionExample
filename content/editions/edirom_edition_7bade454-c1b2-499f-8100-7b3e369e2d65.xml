@@ -3328,11 +3328,12 @@
                            <mRest tstamp.ges="113.965" xml:id="m-896"/>
                         </layer>
                      </staff>
+                     <dir staff="1" tstamp="4" xml:id="m-883_1">sehr ruhig</dir>
                      <dynam ho="-0.9648mm"
                             staff="1"
                             tstamp="4"
                             vo="4.875mm"
-                            xml:id="m-883">sehr ruhig pp</dynam>
+                            xml:id="m-883">pp</dynam>
                   </measure>
                   <measure facs="#edirom_zone_40c5f11e-6180-4c73-85a5-e140f4ad7eb9"
                            label="24"
