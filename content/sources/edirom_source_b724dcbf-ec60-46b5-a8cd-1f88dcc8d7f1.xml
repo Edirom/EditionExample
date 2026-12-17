@@ -428,7 +428,7 @@
          <mdiv xml:id="x2aedfe17-6552-4ae2-aaf7-4181fbac4819" label="Fantasia. Adagio ma non troppo.">
             <parts>
                <part label="Klarinette">
-                  <staffDef n="1" decls="#perfRes-voice-1"/>
+                  <staffDef n="1" lines="5" decls="#perfRes-voice-1"/>
                   <section>
                      <measure n="1" xml:id="barGroup-1278" facs="#zone_barGroup-1278">
                         <staff n="1"><layer><multiRest num="4"/></layer></staff>
@@ -495,7 +495,7 @@
                   </section>
                </part>
                <part label="Violine 1">
-                  <staffDef n="1" decls="#perfRes-voice-2"/>
+                  <staffDef n="1" lines="5" decls="#perfRes-voice-2"/>
                   <section>
                      <measure n="1" xml:id="bar-1780" facs="#zone_bar-1780"/>
                      <measure n="2" xml:id="bar-1781" facs="#zone_bar-1781"/>
@@ -564,7 +564,7 @@
                   </section>
                </part>
                <part label="Violine 2">
-                  <staffDef n="1" decls="#perfRes-voice-3"/>
+                  <staffDef n="1" lines="5" decls="#perfRes-voice-3"/>
                   <section>
                      <measure n="1" xml:id="bar-3531" facs="#zone_bar-3531"/>
                      <measure n="2" xml:id="bar-3532" facs="#zone_bar-3532"/>
@@ -632,7 +632,7 @@
                   </section>
                </part>
                <part label="Viola">
-                  <staffDef n="1" decls="#perfRes-voice-4"/>
+                  <staffDef n="1" lines="5" decls="#perfRes-voice-4"/>
                   <section>
                      <measure n="1" xml:id="barGroup-4379" facs="#zone_barGroup-4379">
                         <staff n="1"><layer><multiRest num="2"/></layer></staff>
@@ -704,7 +704,7 @@
                   </section>
                </part>
                <part label="Violoncello">
-                  <staffDef n="1" decls="#perfRes-voice-5"/>
+                  <staffDef n="1" lines="5" decls="#perfRes-voice-5"/>
                   <section>
                      <measure n="1" xml:id="bar-5207" facs="#zone_bar-5207"/>
                      <measure n="2" xml:id="bar-5208" facs="#zone_bar-5208"/>
