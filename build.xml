@@ -22,6 +22,8 @@
         <zip destfile="${build.dir}/${project.name}-${project.version}.xar">
             <fileset dir=".">
                 <exclude name="${build.dir}/**"/>
+                <!-- GitHub configuration (workflows, validation) is not part of the edition -->
+                <exclude name=".github/**"/>
             </fileset>
         </zip>
     </target>
