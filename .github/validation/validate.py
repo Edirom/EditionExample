@@ -295,10 +295,8 @@ def main():
             if github:
                 line = f",line={finding.line}" if finding.line else ""
                 print(f"::error file={rel}{line}::{escape(finding.message + where)}")
-        for finding in warnings:
-            if github:
-                line = f",line={finding.line}" if finding.line else ""
-                print(f"::warning file={rel}{line}::{escape(finding.message)}")
+        # Warnings are only counted in the summary table: in Edirom data they are mostly
+        # cross-file references in @plist, which MEI's Schematron can't resolve.
         rows.append((rel, kind, len(unexpected), len(errors) - len(unexpected), len(warnings)))
 
     print()
