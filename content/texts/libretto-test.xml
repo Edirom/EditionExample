@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
@@ -9,7 +10,7 @@
                 <author role="composer">Peter Joseph von Lindpaintner</author>
             </titleStmt>
             <publicationStmt>
-                <p>Test file for libretto content in Edirom Online (acts and scenes, musical numbers, speakers, stage directions, verse lines, link to the score).</p>
+                <publisher>Virtueller Forschungsverbund Edirom (ViFE)</publisher>
                 <availability>
                     <licence target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
                 </availability>
@@ -19,15 +20,17 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
+            <p>Test file for libretto content in Edirom Online (acts and scenes, musical numbers, speakers, stage directions, verse lines, link to the score).</p>
             <p>The excerpt keeps the markup of the source.</p>
-            <p>Changes for testing purposes:</p>
-            <list>
-                <item>Scene 2 is complete; scene 3 is shortened (omissions marked by XML comments).</item>
-                <item>The links to the score of No. 1 (<gi>ref</gi>/<att>target</att> in the heading and <gi>milestone</gi>/<att>corresp</att>) point to <code>content/editions/open_faust_edition_score_no1.xml</code> of this edition (the second work) instead of the Open Faust edition.</item>
-                <item>Test: line numbering – <att>rend</att>="linenumber" added to the spoken part of scene 3.</item>
-                <item>Test: inline stage direction – <att>rend</att>="inline" added to the stage direction „allein.“ (scene 3), so that it is rendered next to the speaker.</item>
-                <item>Test: annotation in the libretto – the annotation <code>edirom_annotation_w2_00001</code> in the second work points to the empty <gi>note</gi> <code>note_l-320</code> after „Christ ist erstanden!“.</item>
-            </list>
+            <p>Changes for testing purposes:
+                <list>
+                    <item>Scene 2 is complete; scene 3 is shortened (omissions marked by XML comments).</item>
+                    <item>The links to the score of No. 1 (<gi>ref</gi>/<att>target</att> in the heading and <gi>milestone</gi>/<att>corresp</att>) point to <code>content/editions/open_faust_edition_score_no1.xml</code> of this edition (the second work) instead of the Open Faust edition.</item>
+                    <item>Test: line numbering – <att>rend</att>="linenumber" added to the spoken part of scene 3.</item>
+                    <item>Test: inline stage direction – <att>rend</att>="inline" added to the stage direction „allein.“ (scene 3), so that it is rendered next to the speaker.</item>
+                    <item>Test: annotation in the libretto – the annotation <code>edirom_annotation_w2_00001</code> in the second work points to the empty <gi>note</gi> <code>note_l-320</code> after „Christ ist erstanden!“.</item>
+                </list>
+            </p>
         </encodingDesc>
     </teiHeader>
     <text>

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
@@ -39,8 +40,8 @@
                     <titlePart type="desc">Lied für eine Singstimme &amp; Klavierbegleitung</titlePart>
                 </docTitle>
                 <byline>komponiert von <docAuthor>Ludwig Baumann</docAuthor></byline>
-                <p>Verlags No. 17229</p>
-                <p>Preis Mk. 1.–</p>
+                <docImprint>Verlags No. 17229</docImprint>
+                <docImprint>Preis Mk. 1.–</docImprint>
                 <docImprint>Verlag und Eigentum für alle Länder von <publisher>Johann André, Offenbach a. M.</publisher></docImprint>
             </titlePage>
         </front>
