@@ -89,6 +89,28 @@ Now you want to build an [EXPath Package](http://exist-db.org/exist/apps/doc/rep
 This will automatically generate a folder "dist" in the Repository containing `EditionExample-VERSION.xar` e.g. `EditionExample-0.1.xar`. This file can be uploaded to your _eXist-db_ instance.
 
 
+# Validation
+
+On every pull request and on every push to `develop`, a GitHub Action ([.github/workflows/validate.yml](.github/workflows/validate.yml)) validates all XML files. Each file is checked against the schema for its kind of data, independent of the `<?xml-model?>` instructions in the file:
+
+| data | checked against |
+|---|---|
+| MEI | `mei-all.rng` of the version in `@meiversion` (5.0, 5.1, …), incl. the Schematron rules embedded in it – the same as oXygen |
+| TEI | `tei_all.rng`, incl. the embedded Schematron rules |
+| edition file (`content/ediromEditions/`) | `edirom_edition.xsd` and `edirom.sch` from [edirom-edition-schema](https://github.com/Edirom/edirom-edition-schema) |
+| `prefs.xml` | `prefs.rng` from [edirom-edition-schema](https://github.com/Edirom/edirom-edition-schema) |
+| other XML files (SVG, X3D, locale files, …) | well-formedness |
+
+The result is shown in the pull request: a green check or a red cross, with the errors listed per file and line in the "Validate XML" job.
+
+**Known errors:** errors that are accepted for now are listed in [.github/validation/known-errors.tsv](.github/validation/known-errors.tsv), each with the issue or pull request that removes it. Only new errors make the check fail. When a known error is fixed, the check reports the entry as no longer needed – please remove it in the same pull request.
+
+**Run it locally** (needs Java 11+ and Python 3.8+; tools and schemas are downloaded to `~/.cache/edirom-validation`):
+```terminal
+python3 .github/validation/validate.py .
+```
+
+
 # License Information
 This project is generally licensed under the terms of [Creative Commons Attribution 4.0 International (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/) except for files stating otherwise.
 
