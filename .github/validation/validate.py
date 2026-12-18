@@ -27,6 +27,8 @@ import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -56,12 +58,29 @@ SKIP_DIRS = {".git", "build", "dist", "node_modules"}
 
 # ---------------------------------------------------------------- downloads
 
-def download(url, target):
-    if not target.exists():
-        target.parent.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(url) as response:
-            target.write_bytes(response.read())
-    return target
+USER_AGENT = "edirom-validation (+https://github.com/Edirom/EditionExample)"
+
+
+def download(url, target, attempts=5):
+    """Download a file once; retries with a growing pause if the server is busy (e.g. HTTP 429)."""
+    if target.exists():
+        return target
+    target.parent.mkdir(parents=True, exist_ok=True)
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                target.write_bytes(response.read())
+            return target
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as error:
+            code = getattr(error, "code", None)
+            retry = code is None or code == 429 or code >= 500
+            if not retry or attempt == attempts:
+                sys.exit(f"Could not download {url}: {error}")
+            retry_after = getattr(error, "headers", None) and error.headers.get("Retry-After")
+            pause = int(retry_after) if retry_after and retry_after.isdigit() else 5 * 2 ** (attempt - 1)
+            print(f"Download of {url} failed ({error}), retrying in {min(pause, 120)} s …", flush=True)
+            time.sleep(min(pause, 120))
 
 
 def slug(url):
