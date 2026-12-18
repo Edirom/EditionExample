@@ -34,44 +34,6 @@
             <notesStmt>
                   <annot type="keywords">music edition, recording</annot>
             </notesStmt>
-            <sourceDesc>
-                <source>
-                    <titleStmt>
-                        <title type="main" xml:lang="de">Beispiele von Akkorden</title>
-                        <title type="main" xml:lang="en">Samples of chords</title>
-                        <respStmt>
-                            <resp></resp>
-                            <persName role="artist">Wikimedia Commons</persName>
-                        </respStmt>
-                    </titleStmt>
-                </source>        
-            </sourceDesc>
-            <componentGrp>
-                <source n="1" xml:id="recording-1">
-                    <titleStmt>
-                        <title type="main" xml:lang="de">Chord 1</title>
-                        <title type="sub" xml:lang="de">G-Eb-G</title>
-                    </titleStmt>
-                </source>
-                <source n="2" xml:id="recording-2">
-                    <titleStmt>
-                        <title type="main" xml:lang="de">Chord 2</title>
-                        <title type="sub" xml:lang="de">D-G-D-G</title>
-                    </titleStmt>
-                </source>
-                <source n="3" xml:id="recording-3">
-                    <titleStmt>
-                        <title type="main" xml:lang="de">Chord 3</title>
-                        <title type="sub" xml:lang="de">Bb-D-G</title>
-                    </titleStmt>
-                </source>
-                <source n="4" xml:id="recording-4">
-                    <titleStmt>
-                        <title type="main" xml:lang="de">Chord 4</title>
-                        <title type="sub" xml:lang="de">Ab-C-D-G</title>
-                    </titleStmt>
-                </source>
-            </componentGrp>
         </fileDesc>
         <encodingDesc xmlns:xlink="http://www.w3.org/1999/xlink">
             <projectDesc xml:lang="de">
@@ -81,6 +43,44 @@
                 <p>Frei ausgewählte Samples</p>
             </samplingDecl>
         </encodingDesc>
+        <manifestationList>
+            <manifestation xml:id="recording-album">
+                <titleStmt>
+                    <title type="main" xml:lang="de">Beispiele von Akkorden</title>
+                    <title type="main" xml:lang="en">Samples of chords</title>
+                    <respStmt>
+                        <resp></resp>
+                        <persName role="artist">Wikimedia Commons</persName>
+                    </respStmt>
+                </titleStmt>
+                <componentList>
+                    <manifestation n="1" xml:id="recording-1">
+                        <titleStmt>
+                            <title type="main" xml:lang="de">Chord 1</title>
+                            <title type="sub" xml:lang="de">G-Eb-G</title>
+                        </titleStmt>
+                    </manifestation>
+                    <manifestation n="2" xml:id="recording-2">
+                        <titleStmt>
+                            <title type="main" xml:lang="de">Chord 2</title>
+                            <title type="sub" xml:lang="de">D-G-D-G</title>
+                        </titleStmt>
+                    </manifestation>
+                    <manifestation n="3" xml:id="recording-3">
+                        <titleStmt>
+                            <title type="main" xml:lang="de">Chord 3</title>
+                            <title type="sub" xml:lang="de">Bb-D-G</title>
+                        </titleStmt>
+                    </manifestation>
+                    <manifestation n="4" xml:id="recording-4">
+                        <titleStmt>
+                            <title type="main" xml:lang="de">Chord 4</title>
+                            <title type="sub" xml:lang="de">Ab-C-D-G</title>
+                        </titleStmt>
+                    </manifestation>
+                </componentList>
+            </manifestation>
+        </manifestationList>
     </meiHead>
     <music>
         <facsimile/>
