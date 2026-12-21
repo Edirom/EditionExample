@@ -1,0 +1,35 @@
+name: Validate XML
+
+# Validates all XML files of the edition (MEI, TEI, edition file, prefs.xml, others for
+# well-formedness) on every pull request and on pushes to develop.
+# See .github/validation/validate.py for what is checked and known-errors.tsv for accepted errors.
+
+on:
+  pull_request:
+  push:
+    branches:
+      - develop
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      # Keep the downloaded tools (jing, Saxon, SchXslt) between runs, so that Maven Central
+      # is not asked every time. The schemas are downloaded fresh in every run.
+      - name: Cache validation tools
+        uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}/edirom-validation/tools
+          key: edirom-validation-tools-${{ hashFiles('.github/validation/validate.py') }}
+
+      # Java and Python are preinstalled on the GitHub-hosted Ubuntu runners
+      - name: Validate XML files
+        run: python3 .github/validation/validate.py .
+        env:
+          EDIROM_VALIDATION_CACHE: ${{ runner.temp }}/edirom-validation

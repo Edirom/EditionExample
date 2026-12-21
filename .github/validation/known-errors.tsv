@@ -1,0 +1,22 @@
+# Known validation errors that are accepted for now.
+#
+# Format (separated by TAB): file <TAB> regular expression for the message <TAB> maximum number
+# Each entry should point to the issue or pull request that removes it. When an error is
+# fixed, the validation reports the entry as no longer needed – then remove it here.
+
+# Recording with source/titleStmt and componentGrp – fixed by https://github.com/Edirom/EditionExample/pull/86
+# (needs https://github.com/Edirom/Edirom-Online-Backend/issues/288)
+content/recordings/edirom_recording_1.xml	^element "titleStmt" not allowed here	9
+content/recordings/edirom_recording_1.xml	^element "componentGrp" not allowed anywhere	1
+
+# Language-dependent concordance not yet in the schema – fixed by https://github.com/Edirom/edirom-edition-schema/pull/12
+content/ediromEditions/edirom_edition_example.xml	Attribute 'xml:lang' is not allowed to appear in element 'group'	2
+content/ediromEditions/edirom_edition_example.xml	Attribute '(xml:id|sameAs)' is not allowed to appear in element 'connection'	8
+
+# additional_css_path required by prefs.rng – fixed by https://github.com/Edirom/edirom-edition-schema/pull/12
+prefs.xml	must be equal to "additional_css_path"	1
+
+# X3D samples with @alphaChannel on <Appearance>, which X3D 4.0 doesn't define – added in
+# https://github.com/Edirom/EditionExample/pull/64, to be fixed by https://github.com/Edirom/EditionExample/issues/91
+content/3d-files/p1-actors-all_opt.x3d	Attribute 'alphaChannel' is not allowed to appear in element 'Appearance'	11
+content/3d-files/ExportAnimationTest_opt.x3d	Attribute 'alphaChannel' is not allowed to appear in element 'Appearance'	6
