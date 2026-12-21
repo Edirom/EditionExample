@@ -11,11 +11,13 @@ import org.xml.sax.SAXParseException;
  * Validates an XML file against an XSD with the Xerces implementation of the JDK
  * (the same as oXygen uses) and prints every error as LEVEL TAB LINE TAB MESSAGE.
  *
- * Usage: java XsdValidate.java SCHEMA.xsd FILE.xml
+ * Usage: java XsdValidate.java SCHEMA.xsd|URL FILE.xml
  */
 public class XsdValidate {
     public static void main(String[] args) throws Exception {
-        Schema schema = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI).newSchema(new File(args[0]));
+        // a URL is read from there, so that the schemas it imports are found relative to it
+        StreamSource source = args[0].matches("^https?://.*") ? new StreamSource(args[0]) : new StreamSource(new File(args[0]));
+        Schema schema = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI).newSchema(source);
         Validator validator = schema.newValidator();
         validator.setErrorHandler(new ErrorHandler() {
             void print(String level, SAXParseException e) {

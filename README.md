@@ -91,7 +91,14 @@ This will automatically generate a folder "dist" in the Repository containing `E
 
 # Validation
 
-On every pull request and on every push to `develop`, a GitHub Action ([.github/workflows/validate.yml](.github/workflows/validate.yml)) validates all XML files. Each file is checked against the schema for its kind of data, independent of the `<?xml-model?>` instructions in the file:
+On every pull request and on every push to `develop`, a GitHub Action ([.github/workflows/validate.yml](.github/workflows/validate.yml)) validates all XML files.
+
+**Declared schemas first.** Each file is checked against the schemas it declares: `<?xml-model?>` (RELAX NG, also in compact syntax, Schematron, XSD) and `xsi:schemaLocation` / `xsi:noNamespaceSchemaLocation`. Schema paths can be URLs or paths relative to the file. If a declared RELAX NG schema contains Schematron rules, they are checked as well. These cases are reported as errors:
+- a declared schema can't be loaded (e.g. a wrong URL or a missing local file),
+- a declaration isn't supported (e.g. NVDL),
+- an MEI file declares a schema version that differs from its `@meiversion`.
+
+**Built-in rules as a fallback.** Files without a usable declaration are checked against the schema for their kind of data:
 
 | data | checked against |
 |---|---|
@@ -99,7 +106,9 @@ On every pull request and on every push to `develop`, a GitHub Action ([.github/
 | TEI | `tei_all.rng`, incl. the embedded Schematron rules |
 | edition file (`content/ediromEditions/`) | `edirom_edition.xsd` and `edirom.sch` from [edirom-edition-schema](https://github.com/Edirom/edirom-edition-schema) |
 | `prefs.xml` | `prefs.rng` from [edirom-edition-schema](https://github.com/Edirom/edirom-edition-schema) |
-| other XML files (SVG, X3D, locale files, …) | well-formedness |
+| other XML files (locale files, …) | well-formedness |
+
+The column "checked as" of the result shows which way was used (`declared` or `built-in`).
 
 The result is shown in the pull request: a green check or a red cross, with the errors listed per file and line in the "Validate XML" job.
 

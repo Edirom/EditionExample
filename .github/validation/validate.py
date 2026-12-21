@@ -2,12 +2,16 @@
 """
 Validate the XML files of an Edirom edition.
 
-Every file is checked against the schema for its kind of data – independent of
-the <?xml-model?> instructions in the file:
+Every file is checked against the schemas it declares (<?xml-model?> for RELAX NG,
+Schematron and XSD, xsi:schemaLocation and xsi:noNamespaceSchemaLocation). A declared
+RELAX NG schema with embedded Schematron rules is also checked against these rules.
+Declarations that can't be loaded or aren't supported are reported as errors, and an MEI
+file whose declared schema version differs from its @meiversion is an error, too.
+
+Files without a usable declaration are checked against the schema for their kind of data:
 
 - MEI:  mei-all.rng of the version in @meiversion, incl. the embedded Schematron rules
-- TEI:  tei_all.rng (the version from the file's xml-model, if it points to tei-c.org),
-        incl. the embedded Schematron rules
+- TEI:  tei_all.rng, incl. the embedded Schematron rules
 - Edirom edition file: edirom_edition.xsd and edirom.sch from edirom-edition-schema
 - prefs.xml: prefs.rng from edirom-edition-schema
 - all other XML files (SVG, X3D, locale files, …): well-formedness only
@@ -50,6 +54,13 @@ SCHEMA_REPO = "https://raw.githubusercontent.com/Edirom/edirom-edition-schema/de
 EDITION_FILES = ["edirom_edition.xsd", "xlink.xsd", "xhtml1-strict.xsd", "xml.xsd", "edirom.sch"]
 
 NS_MEI = "http://www.music-encoding.org/ns/mei"
+NS_XSI = "http://www.w3.org/2001/XMLSchema-instance"
+SCHEMA_TYPES = {
+    "http://relaxng.org/ns/structure/1.0": "rng",
+    "http://purl.oclc.org/dsdl/schematron": "sch",
+    "http://www.w3.org/2001/XMLSchema": "xsd",
+}
+EXTENSION_TYPES = {".rng": "rng", ".rnc": "rnc", ".sch": "sch", ".xsd": "xsd"}
 NS_TEI = "http://www.tei-c.org/ns/1.0"
 NS_EDIROM = "http://www.edirom.de/ns/1.3"
 EXTENSIONS = {".xml", ".svg", ".x3d", ".xconf"}
@@ -61,8 +72,15 @@ SKIP_DIRS = {".git", "build", "dist", "node_modules"}
 USER_AGENT = "edirom-validation (+https://github.com/Edirom/EditionExample)"
 
 
-def download(url, target, attempts=5):
-    """Download a file once; retries with a growing pause if the server is busy (e.g. HTTP 429)."""
+class DownloadError(Exception):
+    pass
+
+
+def download(url, target, attempts=5, fatal=True):
+    """Download a file once; retries with a growing pause if the server is busy (e.g. HTTP 429).
+
+    Without `fatal`, a failed download raises DownloadError instead of ending the script.
+    """
     if target.exists():
         return target
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -72,11 +90,13 @@ def download(url, target, attempts=5):
             with urllib.request.urlopen(request, timeout=60) as response:
                 target.write_bytes(response.read())
             return target
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as error:
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError) as error:
             code = getattr(error, "code", None)
             retry = code is None or code == 429 or code >= 500
             if not retry or attempt == attempts:
-                sys.exit(f"Could not download {url}: {error}")
+                if fatal:
+                    sys.exit(f"Could not download {url}: {error}")
+                raise DownloadError(str(error))
             retry_after = getattr(error, "headers", None) and error.headers.get("Retry-After")
             pause = int(retry_after) if retry_after and retry_after.isdigit() else 5 * 2 ** (attempt - 1)
             print(f"Download of {url} failed ({error}), retrying in {min(pause, 120)} s …", flush=True)
@@ -94,13 +114,14 @@ class Cache:
         unzip(self.tools["schxslt.jar"], self.path / "tools" / "schxslt")
         self.schxslt = self.path / "tools" / "schxslt" / "xslt" / "2.0" / "pipeline-for-svrl.xsl"
 
-    def schema(self, url):
-        return download(url, self.path / "schemas" / slug(url))
+    def schema(self, url, fatal=True):
+        return download(url, self.path / "schemas" / slug(url), fatal=fatal)
 
-    def edition_schema(self):
-        folder = self.path / "schemas" / "edirom-edition-v1.3.0"
+    def edition_schema(self, base=f"{SCHEMA_REPO}/edirom-edition/v1.3.0", fatal=True):
+        """The edition schema with the files it imports, from a folder of edirom-edition-schema."""
+        folder = self.path / "schemas" / slug(base)
         for name in EDITION_FILES:
-            download(f"{SCHEMA_REPO}/edirom-edition/v1.3.0/{name}", folder / name)
+            download(f"{base}/{name}", folder / name, fatal=fatal)
         # use the local copy of xml.xsd instead of fetching it from w3.org
         xsd = folder / "edirom_edition.xsd"
         text = xsd.read_text(encoding="utf-8")
@@ -131,13 +152,16 @@ class Finding:
 
 
 def run_java(args):
-    result = subprocess.run(["java", *args], capture_output=True, text=True)
+    # English messages everywhere, so that known-errors.tsv matches on every computer
+    result = subprocess.run(["java", "-Duser.language=en", "-Duser.country=US", *args],
+                            capture_output=True, text=True)
     return result.stdout + result.stderr
 
 
-def jing(cache, rng, path, rel):
+def jing(cache, rng, path, rel, compact=False):
     findings = []
-    for line in run_java(["-jar", str(cache.tools["jing.jar"]), str(rng), str(path)]).splitlines():
+    options = ["-c"] if compact else []
+    for line in run_java(["-jar", str(cache.tools["jing.jar"]), *options, str(rng), str(path)]).splitlines():
         match = re.match(r"^.*?:(\d+):\d+: (error|fatal|warning): (.*)$", line)
         if match:
             level = "warning" if match.group(2) == "warning" else "error"
@@ -147,9 +171,12 @@ def jing(cache, rng, path, rel):
     return findings
 
 
-def xsd(cache, folder, path, rel):
+def xsd(cache, schema, path, rel):
+    """`schema` is a local file or a URL (then the schemas it imports are resolved from there)."""
     findings = []
-    output = run_java([str(HERE / "XsdValidate.java"), str(folder / "edirom_edition.xsd"), str(path)])
+    # some schemas (e.g. X3D) and their DTDs use more entities than Java allows by default
+    output = run_java(["-Djdk.xml.entityExpansionLimit=0", "-Djdk.xml.totalEntitySizeLimit=0",
+                       str(HERE / "XsdValidate.java"), str(schema), str(path)])
     for line in output.splitlines():
         parts = line.split("\t", 2)
         if len(parts) == 3 and parts[0] in ("ERROR", "FATAL"):
@@ -168,12 +195,13 @@ def saxon(cache, source, stylesheet, output):
 
 def compiled_schematron(cache, schema, from_rng):
     """Compile a Schematron file (or the Schematron embedded in an RNG schema) once."""
-    target = cache.path / "compiled" / (schema.name + ".xsl")
+    name = slug(str(schema.relative_to(cache.path)) if cache.path in schema.parents else str(schema))
+    target = cache.path / "compiled" / (name + ".xsl")
     if not target.exists():
         target.parent.mkdir(parents=True, exist_ok=True)
         sch = schema
         if from_rng:
-            sch = cache.path / "compiled" / (schema.name + ".sch")
+            sch = cache.path / "compiled" / (name + ".sch")
             saxon(cache, schema, HERE / "extract-schematron.xsl", sch)
         saxon(cache, sch, cache.schxslt, target)
     return target
@@ -183,6 +211,8 @@ def schematron(cache, schema, from_rng, path, rel):
     stylesheet = compiled_schematron(cache, schema, from_rng)
     report = cache.path / "reports" / (slug(rel) + ".svrl")
     report.parent.mkdir(parents=True, exist_ok=True)
+    if report.exists():
+        report.unlink()
     output = saxon(cache, path, stylesheet, report)
     if not report.exists():
         return [Finding(rel, "Schematron could not be run: " + output.strip()[:300])]
@@ -198,18 +228,56 @@ def schematron(cache, schema, from_rng, path, rel):
     return findings
 
 
-def tei_schema_url(path):
-    head = path.read_text(encoding="utf-8", errors="replace")[:2000]
-    match = re.search(r'<\?xml-model[^>]*href="(https?://www\.tei-c\.org/[^"]*tei_all\.rng)"', head)
-    return match.group(1) if match else TEI_RNG
+def has_embedded_schematron(rng):
+    return "http://purl.oclc.org/dsdl/schematron" in rng.read_text(encoding="utf-8", errors="replace")
 
 
-def validate_file(cache, path, rel):
-    try:
-        root = ET.parse(path).getroot()
-    except ET.ParseError as error:
-        return "well-formedness", [Finding(rel, f"not well-formed: {error}", error.position[0])]
+def declarations(path, root):
+    """The schemas a file declares: a list of (type, href, origin)."""
+    text = re.sub(r"<!--.*?-->", "", path.read_text(encoding="utf-8", errors="replace"), flags=re.S)
+    prolog = text[:re.search(r"<(?![?!])", text).start()]
+    found = []
+    for pi in re.findall(r"<\?xml-model\s(.*?)\?>", prolog, re.S):
+        attributes = dict((m[0], m[1] or m[2]) for m in re.findall(r'(\w+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', pi))
+        href = attributes.get("href", "")
+        kind = SCHEMA_TYPES.get(attributes.get("schematypens", "")) \
+            or EXTENSION_TYPES.get(os.path.splitext(href.split("#")[0])[1].lower(), "unsupported")
+        if attributes.get("schematypens") and attributes["schematypens"] not in SCHEMA_TYPES:
+            kind = "unsupported"
+        found.append((kind, href, "xml-model"))
+    locations = root.get(f"{{{NS_XSI}}}schemaLocation", "").split()
+    namespace = root.tag[1:].split("}")[0] if root.tag.startswith("{") else ""
+    pairs = dict(zip(locations[::2], locations[1::2]))
+    if namespace in pairs:
+        found.append(("xsd", pairs[namespace], "xsi:schemaLocation"))
+    if root.get(f"{{{NS_XSI}}}noNamespaceSchemaLocation"):
+        found.append(("xsd", root.get(f"{{{NS_XSI}}}noNamespaceSchemaLocation"), "xsi:noNamespaceSchemaLocation"))
+    return found
 
+
+def load_declared(cache, kind, href, path):
+    """A declared schema as a local file, or a URL for XSD. Raises DownloadError if it can't be loaded."""
+    if re.match(r"^https?://", href):
+        if kind == "xsd":
+            match = re.match(r"^(https://raw\.githubusercontent\.com/Edirom/edirom-edition-schema/.*)/edirom_edition\.xsd$", href)
+            if match:
+                return cache.edition_schema(match.group(1), fatal=False) / "edirom_edition.xsd"
+            download(href, cache.path / "schemas" / slug(href), fatal=False)  # checks that it exists
+            return href
+        return cache.schema(href, fatal=False)
+    local = Path(urllib.request.url2pathname(href[5:])) if href.startswith("file:") else path.parent / href
+    if not href or not local.is_file():
+        raise DownloadError("file not found")
+    return local
+
+
+def declared_mei_versions(found):
+    return {m.group(1) for _, href, _ in found
+            for m in [re.search(r"music-encoding\.org/schema/([^/]+)/", href)] if m}
+
+
+def builtin(cache, root, path, rel):
+    """Validation by kind of data, for files without a usable declaration."""
     if root.tag == f"{{{NS_MEI}}}mei":
         version = root.get("meiversion")
         if not version:
@@ -218,18 +286,76 @@ def validate_file(cache, path, rel):
         return f"MEI {version}", jing(cache, rng, path, rel) + schematron(cache, rng, True, path, rel)
 
     if root.tag == f"{{{NS_TEI}}}TEI":
-        rng = cache.schema(tei_schema_url(path))
+        rng = cache.schema(TEI_RNG)
         return "TEI", jing(cache, rng, path, rel) + schematron(cache, rng, True, path, rel)
 
     if root.tag == f"{{{NS_EDIROM}}}edition":
         folder = cache.edition_schema()
-        return ("Edirom edition 1.3.0",
-                xsd(cache, folder, path, rel) + schematron(cache, folder / "edirom.sch", False, path, rel))
+        return ("Edirom edition 1.3.0", xsd(cache, folder / "edirom_edition.xsd", path, rel)
+                + schematron(cache, folder / "edirom.sch", False, path, rel))
 
     if root.tag == "prefs":
         return "Edirom prefs 1.0", jing(cache, cache.prefs_schema(), path, rel)
 
-    return "well-formedness", []
+    return None, []
+
+
+def label(root):
+    if root.tag == f"{{{NS_MEI}}}mei":
+        return f"MEI {root.get('meiversion', '')}".strip()
+    return {f"{{{NS_TEI}}}TEI": "TEI", f"{{{NS_EDIROM}}}edition": "Edirom edition",
+            "prefs": "Edirom prefs"}.get(root.tag, root.tag.split("}")[-1])
+
+
+def validate_file(cache, path, rel):
+    try:
+        root = ET.parse(path).getroot()
+    except ET.ParseError as error:
+        return "well-formedness", [Finding(rel, f"not well-formed: {error}", error.position[0])]
+
+    findings, applied, schematron_done, rngs = [], 0, set(), []
+    found = declarations(path, root)
+    for kind, href, origin in found:
+        if kind == "unsupported":
+            findings.append(Finding(rel, f"unsupported schema declaration in {origin}: {href}"))
+            continue
+        try:
+            schema = load_declared(cache, kind, href, path)
+        except DownloadError as error:
+            findings.append(Finding(rel, f"declared schema could not be loaded ({origin}): {href} ({error})"))
+            continue
+        applied += 1
+        if kind in ("rng", "rnc"):
+            findings += jing(cache, schema, path, rel, compact=(kind == "rnc"))
+            if kind == "rng":
+                rngs.append(schema)
+        elif kind == "xsd":
+            findings += xsd(cache, schema, path, rel)
+        elif kind == "sch" and schema not in schematron_done:
+            # Schematron declared with a RELAX NG schema means the rules embedded in it
+            from_rng = schema.suffix == ".rng"
+            if not from_rng or has_embedded_schematron(schema):
+                findings += schematron(cache, schema, from_rng, path, rel)
+            schematron_done.add(schema)
+    # the Schematron rules embedded in a declared RELAX NG schema always apply
+    for rng in rngs:
+        if rng not in schematron_done and has_embedded_schematron(rng):
+            findings += schematron(cache, rng, True, path, rel)
+            schematron_done.add(rng)
+
+    if root.tag == f"{{{NS_MEI}}}mei" and root.get("meiversion"):
+        for version in sorted(declared_mei_versions(found) - {root.get("meiversion")}):
+            findings.append(Finding(rel, f"the declared MEI schema is version {version}, "
+                                         f"but @meiversion is {root.get('meiversion')}"))
+
+    if applied:
+        return f"{label(root)} (declared)", findings
+
+    # no usable declaration: validate by kind of data (and keep the errors about broken declarations)
+    kind, more = builtin(cache, root, path, rel)
+    if kind is None:
+        return "well-formedness", findings
+    return f"{kind} (built-in)", findings + more
 
 
 # ---------------------------------------------------------------- known errors
@@ -300,9 +426,9 @@ def main():
         rows.append((rel, kind, len(unexpected), len(errors) - len(unexpected), len(warnings)))
 
     print()
-    print(f"{'file':78} {'checked as':22} new  known  warnings")
+    print(f"{'file':78} {'checked as':28} new  known  warnings")
     for rel, kind, new, known, warns in rows:
-        print(f"{rel:78} {kind:22} {new:3}  {known:5}  {warns:8}")
+        print(f"{rel:78} {kind:28} {new:3}  {known:5}  {warns:8}")
 
     unused = [e for e in allowed if e["used"] < e["count"]]
     for entry in unused:

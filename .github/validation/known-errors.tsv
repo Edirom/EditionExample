@@ -4,21 +4,10 @@
 # Each entry should point to the issue or pull request that removes it. When an error is
 # fixed, the validation reports the entry as no longer needed – then remove it here.
 
-# Annotations with <title> + <p> – fixed by https://github.com/Edirom/EditionExample/pull/85
-# (needs https://github.com/Edirom/Edirom-Online-Backend/pull/287)
-content/works/edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9.xml	^element "p" not allowed here	12
-content/works/edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d.xml	^element "p" not allowed here	2
-
 # Recording with source/titleStmt and componentGrp – fixed by https://github.com/Edirom/EditionExample/pull/86
 # (needs https://github.com/Edirom/Edirom-Online-Backend/issues/288)
 content/recordings/edirom_recording_1.xml	^element "titleStmt" not allowed here	9
 content/recordings/edirom_recording_1.xml	^element "componentGrp" not allowed anywhere	1
-
-# Old concordance attributes, missing names, empty concordances – fixed by https://github.com/Edirom/EditionExample/pull/84
-content/ediromEditions/edirom_edition_example.xml	Attribute 'name' is not allowed to appear in element 'concordance'	1
-content/ediromEditions/edirom_edition_example.xml	Attribute 'label' is not allowed to appear in element '(groups|connections)'	2
-content/ediromEditions/edirom_edition_example.xml	Invalid content was found starting with element '\{"http://www\.edirom\.de/ns/1\.3":connection\}'	1
-content/ediromEditions/edirom_edition_example.xml	The content of element 'concordances' is not complete	1
 
 # Language-dependent concordance not yet in the schema – fixed by https://github.com/Edirom/edirom-edition-schema/pull/12
 content/ediromEditions/edirom_edition_example.xml	Attribute 'xml:lang' is not allowed to appear in element 'group'	2
@@ -26,3 +15,8 @@ content/ediromEditions/edirom_edition_example.xml	Attribute '(xml:id|sameAs)' is
 
 # additional_css_path required by prefs.rng – fixed by https://github.com/Edirom/edirom-edition-schema/pull/12
 prefs.xml	must be equal to "additional_css_path"	1
+
+# X3D samples with @alphaChannel on <Appearance>, which X3D 4.0 doesn't define – added in
+# https://github.com/Edirom/EditionExample/pull/64, to be fixed by https://github.com/Edirom/EditionExample/issues/91
+content/3d-files/p1-actors-all_opt.x3d	Attribute 'alphaChannel' is not allowed to appear in element 'Appearance'	11
+content/3d-files/ExportAnimationTest_opt.x3d	Attribute 'alphaChannel' is not allowed to appear in element 'Appearance'	6
