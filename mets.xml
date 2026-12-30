@@ -146,12 +146,12 @@
                <mets:fptr FILEID="FILE_quellenbeschreibung_in_tei"/>
             </mets:div>
             <mets:div ID="LOG_WORK_1_5" ORDER="5" TYPE="source" LABEL="Autograph (Ms)">
-               <mets:mptr LOCTYPE="URL" xlink:href="mets-mods/mets_edirom_source_47dde5ab.xml"/>
+               <mets:mptr LOCTYPE="URL" xlink:href="https://raw.githubusercontent.com/Edirom/EditionExample/develop/mets-mods/mets_edirom_source_47dde5ab.xml"/>
                <mets:fptr FILEID="FILE_edirom_source_47dde5ab_b8ff_4004_bfde_b65ea5a9a15e"/>
                <mets:fptr FILEID="FILE_quellenbeschreibung_autograph"/>
             </mets:div>
             <mets:div ID="LOG_WORK_1_6" ORDER="6" TYPE="source" LABEL="First edition (Pr)">
-               <mets:mptr LOCTYPE="URL" xlink:href="mets-mods/mets_edirom_source_2b2b26e5.xml"/>
+               <mets:mptr LOCTYPE="URL" xlink:href="https://raw.githubusercontent.com/Edirom/EditionExample/develop/mets-mods/mets_edirom_source_2b2b26e5.xml"/>
                <mets:fptr FILEID="FILE_edirom_source_2b2b26e5_c85d_4edd_8806_fe126ce390a2"/>
                <mets:fptr FILEID="FILE_quellenbeschreibung_erstdruck"/>
             </mets:div>
