@@ -5,9 +5,9 @@
            xmlns:xlink="http://www.w3.org/1999/xlink"
            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
            xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/mods.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd">
-   <mets:metsHdr CREATEDATE="2026-09-07T11:30:35.501247+02:00">
+   <mets:metsHdr CREATEDATE="2026-12-30T12:16:24.155137+01:00">
       <mets:agent OTHERTYPE="SOFTWARE" ROLE="CREATOR" TYPE="OTHER">
-         <mets:name>Edirom ediromMei2metsmods.xsl</mets:name>
+         <mets:name>Edirom edirom.mei2metsmods.xsl</mets:name>
       </mets:agent>
    </mets:metsHdr>
    <mets:dmdSec ID="DMDLOG_0000">
