@@ -4,7 +4,7 @@
     <author>Benjamin W. Bohl</author>
     <website>http://www.edirom.de/apps/EditionExample</website>
     <status>alpha</status>
-    <license>GNU-LGPL</license>
+    <license>CC-BY-4.0</license>
     <copyright>true</copyright>
     <type>library</type>
     <target>/edirom/edition-example</target>
