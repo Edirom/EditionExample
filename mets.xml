@@ -21,48 +21,56 @@
                <mods:name type="personal">
                   <mods:namePart type="family">Bohl</mods:namePart>
                   <mods:namePart type="given">Benjamin W.</mods:namePart>
+                  <mods:displayForm>Bohl, Benjamin W.</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-7217-9167</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Jettka</mods:namePart>
                   <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Jettka, Daniel</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2375-2227</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Röwenstrunk</mods:namePart>
                   <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Röwenstrunk, Daniel</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-6271-2095</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Herold</mods:namePart>
                   <mods:namePart type="given">Kristin</mods:namePart>
+                  <mods:displayForm>Herold, Kristin</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-2915-353X</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Bachmann</mods:namePart>
                   <mods:namePart type="given">Tobias</mods:namePart>
+                  <mods:displayForm>Bachmann, Tobias</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0009-0003-9952-7899</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Stadler</mods:namePart>
                   <mods:namePart type="given">Peter</mods:namePart>
+                  <mods:displayForm>Stadler, Peter</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2544-1481</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Ried</mods:namePart>
                   <mods:namePart type="given">Dennis</mods:namePart>
+                  <mods:displayForm>Ried, Dennis</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-5545-2088</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
                <mods:name type="personal">
                   <mods:namePart type="family">Capelle</mods:namePart>
                   <mods:namePart type="given">Irmlind</mods:namePart>
+                  <mods:displayForm>Capelle, Irmlind</mods:displayForm>
                   <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-8897-2880</mods:nameIdentifier>
                   <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
                </mods:name>
