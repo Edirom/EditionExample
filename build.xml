@@ -8,22 +8,92 @@
     <property name="project.version" value="${package(version)}"/>
     <property name="project.name" value="${package(abbrev)}"/>
     <property name="build.dir" value="dist"/>
-    
+
+    <!-- tools for the METS/MODS export: only needed for "ant mets", downloaded on its first use
+         into build-tools/ (not part of the repository). "ant" / "ant xar" does not use them. -->
+    <property name="tools.dir" value="build-tools"/>
+    <property name="saxon.version" value="12.5"/>
+    <property name="xmlresolver.version" value="5.2.2"/>
+    <property name="maven.url" value="https://repo1.maven.org/maven2"/>
+    <!-- stylesheet from https://github.com/Edirom/data-configuration, pinned to a commit -->
+    <property name="mets.xsl.commit" value="8f3446a955a2232e5b8f1a8536bd19ee801f5a19"/>
+    <property name="mets.xsl" value="${tools.dir}/edirom.mei2metsmods-${mets.xsl.commit}.xsl"/>
+    <property name="mets.dir" value="mets-mods"/>
+    <property name="mets.score-base" value="https://github.com/Edirom/EditionExample/raw/develop/content/sources/"/>
+
     <!-- define tasks -->
     <target name="all" depends="xar"/>
-    
+
     <!-- create build directory -->
     <target name="init">
         <mkdir dir="${build.dir}"/>
     </target>
-    
+
     <!-- create xar file in build directory -->
-    <target name="xar" depends="init">
+    <target name="xar" depends="init" description="Build the xar package in dist/ (default)">
         <zip destfile="${build.dir}/${project.name}-${project.version}.xar">
             <fileset dir=".">
                 <exclude name="${build.dir}/**"/>
+                <exclude name="${tools.dir}/**"/>
             </fileset>
         </zip>
     </target>
-    
+
+    <!-- download Saxon and the METS/MODS stylesheet (once) -->
+    <target name="mets-tools">
+        <mkdir dir="${tools.dir}"/>
+        <get src="${maven.url}/net/sf/saxon/Saxon-HE/${saxon.version}/Saxon-HE-${saxon.version}.jar"
+             dest="${tools.dir}" skipexisting="true"/>
+        <get src="${maven.url}/org/xmlresolver/xmlresolver/${xmlresolver.version}/xmlresolver-${xmlresolver.version}.jar"
+             dest="${tools.dir}" skipexisting="true"/>
+        <get src="${maven.url}/org/xmlresolver/xmlresolver/${xmlresolver.version}/xmlresolver-${xmlresolver.version}-data.jar"
+             dest="${tools.dir}" skipexisting="true"/>
+        <get src="https://raw.githubusercontent.com/Edirom/data-configuration/${mets.xsl.commit}/scripts/edirom.mei2metsmods.xsl"
+             dest="${mets.xsl}" skipexisting="true"/>
+    </target>
+
+    <!-- converts one source MEI file to METS/MODS, see the header of the stylesheet -->
+    <macrodef name="mets-source">
+        <attribute name="source" description="file name in content/sources, without .xml"/>
+        <attribute name="output" description="file name in mets-mods, without .xml"/>
+        <attribute name="work" description="file name in content/works, without .xml"/>
+        <attribute name="owner"/>
+        <attribute name="owner-site-url"/>
+        <attribute name="rights"/>
+        <attribute name="rights-url"/>
+        <sequential>
+            <java classname="net.sf.saxon.Transform" fork="true" failonerror="true">
+                <classpath>
+                    <fileset dir="${tools.dir}" includes="*.jar"/>
+                </classpath>
+                <arg value="-s:content/sources/@{source}.xml"/>
+                <arg value="-xsl:${mets.xsl}"/>
+                <arg value="-o:${mets.dir}/@{output}.xml"/>
+                <arg value="work-file=../works/@{work}.xml"/>
+                <arg value="score-file-url=${mets.score-base}@{source}.xml"/>
+                <arg value="owner-name=@{owner}"/>
+                <arg value="owner-site-url=@{owner-site-url}"/>
+                <arg value="rights-statement=@{rights}"/>
+                <arg value="rights-url=@{rights-url}"/>
+            </java>
+        </sequential>
+    </macrodef>
+
+    <!-- create the METS/MODS files in mets-mods/ (e.g. for the DFG-Viewer).
+         Only needed to update these files after changing one of the sources; commit the result.
+         Not needed for building the xar. -->
+    <target name="mets" depends="mets-tools"
+        description="Update the METS/MODS files in mets-mods/ (only needed after changing a source; not needed for the xar)">
+        <mets-source source="edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e"
+            output="mets_edirom_source_47dde5ab"
+            work="edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9"
+            owner="Badische Landesbibliothek Karlsruhe" owner-site-url="https://www.blb-karlsruhe.de/"
+            rights="Public Domain Mark 1.0" rights-url="http://creativecommons.org/publicdomain/mark/1.0/"/>
+        <mets-source source="edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2"
+            output="mets_edirom_source_2b2b26e5"
+            work="edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9"
+            owner="Badische Landesbibliothek Karlsruhe" owner-site-url="https://www.blb-karlsruhe.de/"
+            rights="Public Domain Mark 1.0" rights-url="http://creativecommons.org/publicdomain/mark/1.0/"/>
+    </target>
+
 </project>

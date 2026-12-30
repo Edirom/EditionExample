@@ -1,5 +1,6 @@
 *.xpr
 build/
+build-tools/
 
 *.DS_Store
 .existdb.json
