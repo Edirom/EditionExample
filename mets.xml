@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  METS/MODS description of the Edition Example as a whole (draft, profile v0.1).
+  Edition-wide metadata (title, editors, licence, version) is kept here; works and sources
+  are described in their own MEI/TEI files and only referenced. Navigator, concordances and
+  preferences stay in the Edirom edition file (fileGrp EDIROM-CONFIG).
+  See https://github.com/Edirom/Edirom-Online/issues/685.
+-->
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:mods="http://www.loc.gov/mods/v3"
+   xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/mods.xsd"
+   TYPE="edirom-edition" LABEL="Edirom Edition Example">
+   <mets:metsHdr CREATEDATE="2026-12-30T00:00:00">
+      <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION"><mets:name>Virtueller Forschungsverbund Edirom (ViFE)</mets:name></mets:agent>
+   </mets:metsHdr>
+   <mets:dmdSec ID="DMD_EDITION">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo><mods:title>Edirom Edition Example</mods:title></mods:titleInfo>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Bohl</mods:namePart>
+                  <mods:namePart type="given">Benjamin W.</mods:namePart>
+                  <mods:displayForm>Bohl, Benjamin W.</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-7217-9167</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Jettka</mods:namePart>
+                  <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Jettka, Daniel</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2375-2227</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Röwenstrunk</mods:namePart>
+                  <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Röwenstrunk, Daniel</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-6271-2095</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Herold</mods:namePart>
+                  <mods:namePart type="given">Kristin</mods:namePart>
+                  <mods:displayForm>Herold, Kristin</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-2915-353X</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Bachmann</mods:namePart>
+                  <mods:namePart type="given">Tobias</mods:namePart>
+                  <mods:displayForm>Bachmann, Tobias</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0009-0003-9952-7899</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Stadler</mods:namePart>
+                  <mods:namePart type="given">Peter</mods:namePart>
+                  <mods:displayForm>Stadler, Peter</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2544-1481</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Ried</mods:namePart>
+                  <mods:namePart type="given">Dennis</mods:namePart>
+                  <mods:displayForm>Ried, Dennis</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-5545-2088</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Capelle</mods:namePart>
+                  <mods:namePart type="given">Irmlind</mods:namePart>
+                  <mods:displayForm>Capelle, Irmlind</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-8897-2880</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:typeOfResource>mixed material</mods:typeOfResource>
+               <mods:originInfo>
+                  <mods:dateIssued encoding="w3cdtf">2026-01-21</mods:dateIssued>
+                  <mods:edition>v0.2</mods:edition>
+               </mods:originInfo>
+               <mods:abstract>An example edition for Edirom Online with small, self-contained samples for its features.</mods:abstract>
+               <mods:accessCondition type="use and reproduction" xlink:href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</mods:accessCondition>
+               <mods:location><mods:url usage="primary">https://github.com/Edirom/EditionExample</mods:url></mods:location>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:fileSec>
+      <mets:fileGrp USE="EDIROM-CONFIG">
+         <mets:file ID="FILE_edirom_edition_example" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/ediromEditions/edirom_edition_example.xml"/></mets:file>
+         <mets:file ID="FILE_prefs" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="prefs.xml"/></mets:file>
+         <mets:file ID="FILE_edition_lang_de" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/locale/edition-lang-de.xml"/></mets:file>
+         <mets:file ID="FILE_edition_lang_en" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/locale/edition-lang-en.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="WORK">
+         <mets:file ID="FILE_edirom_work_291f7ad8_9bb8_45eb_9186_801dec2f80d9" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/works/edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9.xml"/></mets:file>
+         <mets:file ID="FILE_edirom_work_c98b4b55_827e_413b_8572_4bd39dc6711d" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/works/edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d.xml"/></mets:file>
+         <mets:file ID="FILE_edirom_work_e5a21a60_5cce_43db_976d_33bc0c35f17d" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/works/edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="SOURCE">
+         <mets:file ID="FILE_edirom_source_47dde5ab_b8ff_4004_bfde_b65ea5a9a15e" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml"/></mets:file>
+         <mets:file ID="FILE_edirom_source_2b2b26e5_c85d_4edd_8806_fe126ce390a2" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml"/></mets:file>
+         <mets:file ID="FILE_edirom_source_b724dcbf_ec60_46b5_a8cd_1f88dcc8d7f1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/sources/edirom_source_b724dcbf-ec60-46b5-a8cd-1f88dcc8d7f1.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="EDITION">
+         <mets:file ID="FILE_edirom_edition_7bade454_c1b2_499f_8100_7b3e369e2d65" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml"/></mets:file>
+         <mets:file ID="FILE_open_faust_edition_score_no1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/editions/open_faust_edition_score_no1.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="TEXT">
+         <mets:file ID="FILE_startwindow" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/startwindow.xml"/></mets:file>
+         <mets:file ID="FILE_vorwort" MIMETYPE="text/html"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/vorwort.html"/></mets:file>
+         <mets:file ID="FILE_tei_test" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/tei-test.xml"/></mets:file>
+         <mets:file ID="FILE_quellenbeschreibung_in_tei" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/quellenbeschreibung-in-tei.xml"/></mets:file>
+         <mets:file ID="FILE_text_facsimile_test" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/text-facsimile-test.xml"/></mets:file>
+         <mets:file ID="FILE_libretto_test" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/libretto-test.xml"/></mets:file>
+         <mets:file ID="FILE_quellenbeschreibung_autograph" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/quellenbeschreibung-autograph.xml"/></mets:file>
+         <mets:file ID="FILE_quellenbeschreibung_erstdruck" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/texts/quellenbeschreibung-erstdruck.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="RECORDING">
+         <mets:file ID="FILE_edirom_recording_1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/recordings/edirom_recording_1.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="3D">
+         <mets:file ID="FILE_p1_actors_all_opt" MIMETYPE="model/x3d+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/3d-files/p1-actors-all_opt.x3d"/></mets:file>
+         <mets:file ID="FILE_ExportAnimationTest_opt" MIMETYPE="model/x3d+xml"><mets:FLocat LOCTYPE="URL" xlink:href="content/3d-files/ExportAnimationTest_opt.x3d"/></mets:file>
+      </mets:fileGrp>
+   </mets:fileSec>
+   <mets:structMap TYPE="LOGICAL">
+      <mets:div ID="LOG_EDITION" TYPE="edition" DMDID="DMD_EDITION" LABEL="Edirom Edition Example">
+         <mets:fptr FILEID="FILE_edirom_edition_example"/>
+         <mets:fptr FILEID="FILE_prefs"/>
+         <mets:fptr FILEID="FILE_edition_lang_de"/>
+         <mets:fptr FILEID="FILE_edition_lang_en"/>
+         <mets:div ID="LOG_WORK_1" ORDER="1" TYPE="work" LABEL="Trüber Abschied (für Singstimme und Klavier)">
+            <mets:fptr FILEID="FILE_edirom_work_291f7ad8_9bb8_45eb_9186_801dec2f80d9"/>
+            <mets:div ID="LOG_WORK_1_1" ORDER="1" TYPE="text" LABEL="Read me!">
+               <mets:fptr FILEID="FILE_startwindow"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_2" ORDER="2" TYPE="text" LABEL="preface">
+               <mets:fptr FILEID="FILE_vorwort"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_3" ORDER="3" TYPE="text" LABEL="TEI test file">
+               <mets:fptr FILEID="FILE_tei_test"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_4" ORDER="4" TYPE="text" LABEL="Overview of sources">
+               <mets:fptr FILEID="FILE_quellenbeschreibung_in_tei"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_5" ORDER="5" TYPE="source" LABEL="Autograph (Ms)">
+               <mets:mptr LOCTYPE="URL" xlink:href="https://raw.githubusercontent.com/Edirom/EditionExample/develop/mets-mods/mets_edirom_source_47dde5ab.xml"/>
+               <mets:fptr FILEID="FILE_edirom_source_47dde5ab_b8ff_4004_bfde_b65ea5a9a15e"/>
+               <mets:fptr FILEID="FILE_quellenbeschreibung_autograph"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_6" ORDER="6" TYPE="source" LABEL="First edition (Pr)">
+               <mets:mptr LOCTYPE="URL" xlink:href="https://raw.githubusercontent.com/Edirom/EditionExample/develop/mets-mods/mets_edirom_source_2b2b26e5.xml"/>
+               <mets:fptr FILEID="FILE_edirom_source_2b2b26e5_c85d_4edd_8806_fe126ce390a2"/>
+               <mets:fptr FILEID="FILE_quellenbeschreibung_erstdruck"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_7" ORDER="7" TYPE="edition" LABEL="New edition (Ed)">
+               <mets:fptr FILEID="FILE_edirom_edition_7bade454_c1b2_499f_8100_7b3e369e2d65"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_8" ORDER="8" TYPE="edition" LABEL="Libretto edition (TEI with facsimile)">
+               <mets:fptr FILEID="FILE_text_facsimile_test"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_9" ORDER="9" TYPE="recording" LABEL="Chord Samples">
+               <mets:fptr FILEID="FILE_edirom_recording_1"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_10" ORDER="10" TYPE="3d" LABEL="p1-actors-all_opt">
+               <mets:fptr FILEID="FILE_p1_actors_all_opt"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_1_11" ORDER="11" TYPE="3d" LABEL="ExportAnimationTest_opt">
+               <mets:fptr FILEID="FILE_ExportAnimationTest_opt"/>
+            </mets:div>
+         </mets:div>
+         <mets:div ID="LOG_WORK_2" ORDER="2" TYPE="work" LABEL="Faust: No. 1 Chor der Engel, Chor der Weiber und Chor der Jünger [Melodram]">
+            <mets:fptr FILEID="FILE_edirom_work_c98b4b55_827e_413b_8572_4bd39dc6711d"/>
+            <mets:div ID="LOG_WORK_2_1" ORDER="1" TYPE="edition" LABEL="Score (No. 1)">
+               <mets:fptr FILEID="FILE_open_faust_edition_score_no1"/>
+            </mets:div>
+            <mets:div ID="LOG_WORK_2_2" ORDER="2" TYPE="edition" LABEL="Libretto (excerpt)">
+               <mets:fptr FILEID="FILE_libretto_test"/>
+            </mets:div>
+         </mets:div>
+         <mets:div ID="LOG_WORK_3" ORDER="3" TYPE="work" LABEL="Klarinettenquintett op. 34: 2. Fantasia">
+            <mets:fptr FILEID="FILE_edirom_work_e5a21a60_5cce_43db_976d_33bc0c35f17d"/>
+            <mets:div ID="LOG_WORK_3_1" ORDER="1" TYPE="source" LABEL="First edition I, parts (ED₁)">
+               <mets:fptr FILEID="FILE_edirom_source_b724dcbf_ec60_46b5_a8cd_1f88dcc8d7f1"/>
+            </mets:div>
+         </mets:div>
+      </mets:div>
+   </mets:structMap>
+</mets:mets>
