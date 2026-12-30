@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xml:id="edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d"
+    meiversion="5.0">
+    <meiHead>
+        <fileDesc>
+            <titleStmt>
+                <title>Werkdatei zu Klarinettenquintett op. 34</title>
+            </titleStmt>
+            <editionStmt>
+                <edition>Test-Edition mit Edirom</edition>
+            </editionStmt>
+            <pubStmt>
+                <unpub/>
+            </pubStmt>
+        </fileDesc>
+        <workList>
+            <work>
+                <title type="uniform" xml:lang="de">Klarinettenquintett op. 34: 2. Fantasia</title>
+                <title type="uniform" xml:lang="en">Clarinet Quintet op. 34: 2. Fantasia</title>
+                <composer>
+                    <persName auth="gnd" auth.uri="https://d-nb.info/gnd/" codedval="118629662">Carl Maria von Weber</persName>
+                </composer>
+                <tempo>Adagio ma non troppo</tempo>
+                <perfMedium>
+                    <perfResList>
+                        <perfRes count="1">Klarinette</perfRes>
+                        <perfRes count="2">Violine</perfRes>
+                        <perfRes count="1">Viola</perfRes>
+                        <perfRes count="1">Violoncello</perfRes>
+                    </perfResList>
+                </perfMedium>
+                <expressionList>
+                    <expression label="Klarinettenquintett op. 34" xml:id="edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d_exp1"><title/></expression>
+                </expressionList>
+            </work>
+        </workList>
+        <manifestationList>
+            <manifestation>
+                <titleStmt>
+                    <title>Werkdatei zu Klarinettenquintett op. 34</title>
+                </titleStmt>
+                <pubStmt/>
+            </manifestation>
+        </manifestationList>
+    </meiHead>
+    <music/>
+</mei>

@@ -1,13 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="../../schemata/rng/freidi-schema-musicSource.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="../../schemata/rng/freidi-schema-musicSource.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="recording-1">
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0" xml:id="edirom_recording_1">
     <meiHead>
         <fileDesc>
             <titleStmt>
                 <title xml:lang="en">Collection of Chord Samples</title>
                 <title xml:lang="de">Sammlung von Akkordbeispielen</title>
-            </titleStmt>
-            <pubStmt/>
+            </titleStmt>          
+            <editionStmt>
+                <edition>
+                    <title>Edition Example</title>
+                    <repository>https://github.com/Edirom/EditionExample</repository>
+                    <editor>
+                        <persName>Benjamin W. Bohl</persName>
+                        <persName>Daniel Jettka</persName>
+                        <persName>Daniel Röwenstrunk</persName>
+                        <persName>Kristin Herold</persName>
+                        <persName>Peter Stadler</persName>
+                        <persName>Tobias Bachmann</persName>
+                    </editor>
+                </edition>
+            </editionStmt>
+            <pubStmt>
+                <publisher>
+                    <name>Virtueller Forschungsverbund Edirom (ViFE)</name>
+                </publisher>
+                <date>2026-04-22</date>
+                <availability>
+                    <identifier>CC-BY-4.0</identifier>
+                </availability>
+            </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, recording</annot>
+            </notesStmt>
             <sourceDesc>
                 <source>
                     <titleStmt>
@@ -55,7 +81,6 @@
                 <p>Frei ausgewählte Samples</p>
             </samplingDecl>
         </encodingDesc>
-        <revisionDesc/>
     </meiHead>
     <music>
         <facsimile/>
@@ -73,6 +98,5 @@
                 <avFile target="https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fd/Chord7_%28Ab-C-D-G%29.mp3/Chord7_%28Ab-C-D-G%29.mp3.ogg" mimetype="audio/ogg"/>
             </recording>
         </performance>
-        <body/>
     </music>
 </mei>

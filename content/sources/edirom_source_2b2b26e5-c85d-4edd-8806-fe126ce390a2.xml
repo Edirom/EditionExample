@@ -2,7 +2,6 @@
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei"
-     xmlns:svg="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
      meiversion="5.0"
      xml:id="edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2">
@@ -10,8 +9,33 @@
       <fileDesc>
          <titleStmt>
             <title type="uniform" xml:lang="de">Trüber Abschied (Erstdruck)</title>
-         </titleStmt>
-         <pubStmt/>
+         </titleStmt>          
+         <editionStmt>
+            <edition>
+               <title>Edition Example</title>
+                    <repository>https://github.com/Edirom/EditionExample</repository>
+               <editor>
+                   <persName>Benjamin W. Bohl</persName>
+                   <persName>Daniel Jettka</persName>
+                   <persName>Daniel Röwenstrunk</persName>
+                   <persName>Kristin Herold</persName>
+                   <persName>Peter Stadler</persName>
+                   <persName>Tobias Bachmann</persName>
+               </editor>
+            </edition>
+         </editionStmt>
+         <pubStmt>
+            <publisher>
+               <name>Virtueller Forschungsverbund Edirom (ViFE)</name>
+            </publisher>
+            <date>2026-04-22</date>
+            <availability>
+               <identifier>CC-BY-4.0</identifier>
+            </availability>
+          </pubStmt>
+            <notesStmt>
+                  <annot type="keywords">music edition, manuscript</annot>
+            </notesStmt>
       </fileDesc>
       <encodingDesc>
          <appInfo>
@@ -42,9 +66,7 @@
             </titleStmt>
                <pubStmt/>
                <notesStmt>
-                  <annot plist="#overlay_1_1" type="overlay" xml:id="overlay_1">
-                  <title>sample SVG overlay</title>
-               </annot>
+                  <annot type="descLink" plist="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-erstdruck.xml"/>
             </notesStmt>
             <relationList>
                <relation label="edirom"
@@ -96,50 +118,30 @@
                   ulx="478"
                   uly="596"
                   xml:id="edirom_zone_ede27fd1-4107-4f24-8bbe-ed623955f7f3"/>
-            <zone xml:id="edirom_zone_ede27fd1-4107-4f24-8bbe-ed623955f7f3_singstimme"
-                    type="measure" ulx="478" uly="596" lrx="1074" lry="976"/>
-                <zone xml:id="edirom_zone_ede27fd1-4107-4f24-8bbe-ed623955f7f3_klavier"
-                    type="measure" ulx="478" uly="764" lrx="1074" lry="1391"/>
                 <zone lrx="1452"
                   lry="1258"
                   type="measure"
                   ulx="1064"
                   uly="596"
                   xml:id="edirom_zone_2d46a01c-f1bc-4bcc-ac3e-518ddd6f0d31"/>
-            <zone xml:id="edirom_zone_2d46a01c-f1bc-4bcc-ac3e-518ddd6f0d31_singstimme"
-                    type="measure" ulx="1064" uly="596" lrx="1452" lry="976"/>
-                <zone xml:id="edirom_zone_2d46a01c-f1bc-4bcc-ac3e-518ddd6f0d31_klavier"
-                    type="measure" ulx="1064" uly="764" lrx="1452" lry="1391"/>
                 <zone lrx="1762"
                   lry="1258"
                   type="measure"
                   ulx="1440"
                   uly="596"
                   xml:id="edirom_zone_9edce475-aa59-4f0b-8d2d-af0c0f8a7b3d"/>
-            <zone xml:id="edirom_zone_9edce475-aa59-4f0b-8d2d-af0c0f8a7b3d_singstimme"
-                    type="measure" ulx="1440" uly="596" lrx="1762" lry="976"/>
-                <zone xml:id="edirom_zone_9edce475-aa59-4f0b-8d2d-af0c0f8a7b3d_klavier"
-                    type="measure" ulx="1440" uly="764" lrx="1762" lry="1391"/>
                 <zone lrx="2118"
                   lry="1258"
                   type="measure"
                   ulx="1756"
                   uly="596"
                   xml:id="edirom_zone_f834b9e7-c345-42eb-a2a0-3040d2fff28b"/>
-            <zone xml:id="edirom_zone_f834b9e7-c345-42eb-a2a0-3040d2fff28b_singstimme"
-                    type="measure" ulx="1756" uly="596" lrx="2118" lry="976"/>
-                <zone xml:id="edirom_zone_f834b9e7-c345-42eb-a2a0-3040d2fff28b_klavier"
-                    type="measure" ulx="1756" uly="764" lrx="2118" lry="1391"/>
                 <zone lrx="2754"
                   lry="1258"
                   type="measure"
                   ulx="2110"
                   uly="596"
                   xml:id="edirom_zone_b2b2c2dd-74fe-4dca-8ca9-a79b2d3dad89"/>
-            <zone xml:id="edirom_zone_b2b2c2dd-74fe-4dca-8ca9-a79b2d3dad89_singstimme"
-                    type="measure" ulx="2110" uly="596" lrx="2754" lry="976"/>
-                <zone xml:id="edirom_zone_b2b2c2dd-74fe-4dca-8ca9-a79b2d3dad89_klavier"
-                    type="measure" ulx="2110" uly="764" lrx="2754" lry="1391"/>
                 <zone lrx="1146"
                   lry="2026"
                   type="measure"
@@ -230,18 +232,6 @@
                   ulx="2506"
                   uly="2892"
                   xml:id="edirom_zone_835664c5-77b5-4cb7-adea-fb8c918c99e1"/>
-            <svg:svg height="100%" id="overlay_1_1" width="100%">
-               <svg:desc>sample svg rect</svg:desc>
-               <svg:g alignment-baseline="baseline">
-                  <svg:rect fill="none"
-                            height="100"
-                            stroke="red"
-                            stroke-width="3px"
-                            width="100"
-                            x="100"
-                            y="100"/>
-               </svg:g>
-            </svg:svg>
          </surface>
          <surface label="3"
                   lrx="3266"
@@ -593,50 +583,6 @@
                   </lg>
                </div>
             </score>
-         <parts>
-                    <part label="Singstimme">
-                        <staffDef decls="#singstimme"/>
-                        <section>
-                            <measure label="0" n="1" type="upbeat"
-                                xml:id="edirom_measure_6b8c96f1-e88a-4a85-a724-d20e1ef7bba3_singstimme"
-                                facs="#edirom_zone_ede27fd1-4107-4f24-8bbe-ed623955f7f3_singstimme"/>
-                            <measure label="1" n="2"
-                                xml:id="edirom_measure_1a33a36a-906a-4e45-9545-aa8d465bfe8b_singstimme"
-                                facs="#edirom_zone_2d46a01c-f1bc-4bcc-ac3e-518ddd6f0d31_singstimme"/>
-                            <measure label="2" n="3"
-                                xml:id="edirom_measure_747caf9a-f0e5-431f-8209-d94642e75a5c_singstimme"
-                                facs="#edirom_zone_9edce475-aa59-4f0b-8d2d-af0c0f8a7b3d_singstimme"/>
-                            <measure label="3" n="4"
-                                xml:id="edirom_measure_21956586-c822-4bdb-b19e-00ca0ccbe9d1_singstimme"
-                                facs="#edirom_zone_f834b9e7-c345-42eb-a2a0-3040d2fff28b_singstimme"/>
-                            <measure label="4" n="5"
-                                xml:id="edirom_measure_4248d364-fd7a-4090-8adc-ea8ccd8afb46_singstimme"
-                                facs="#edirom_zone_b2b2c2dd-74fe-4dca-8ca9-a79b2d3dad89_singstimme"/>
-                            <sb/>
-                        </section>
-                    </part>
-                    <part label="Klavier">
-                        <staffDef decls="#klavier"/>
-                        <section>
-                            <measure label="0" n="1" type="upbeat"
-                                xml:id="edirom_measure_6b8c96f1-e88a-4a85-a724-d20e1ef7bba3_klavier"
-                                facs="#edirom_zone_ede27fd1-4107-4f24-8bbe-ed623955f7f3_klavier"/>
-                            <measure label="1" n="2"
-                                xml:id="edirom_measure_1a33a36a-906a-4e45-9545-aa8d465bfe8b_klavier"
-                                facs="#edirom_zone_2d46a01c-f1bc-4bcc-ac3e-518ddd6f0d31_klavier"/>
-                            <measure label="2" n="3"
-                                xml:id="edirom_measure_747caf9a-f0e5-431f-8209-d94642e75a5c_klavier"
-                                facs="#edirom_zone_9edce475-aa59-4f0b-8d2d-af0c0f8a7b3d_klavier"/>
-                            <measure label="3" n="4"
-                                xml:id="edirom_measure_21956586-c822-4bdb-b19e-00ca0ccbe9d1_klavier"
-                                facs="#edirom_zone_f834b9e7-c345-42eb-a2a0-3040d2fff28b_klavier"/>
-                            <measure label="4" n="5"
-                                xml:id="edirom_measure_4248d364-fd7a-4090-8adc-ea8ccd8afb46_klavier"
-                                facs="#edirom_zone_b2b2c2dd-74fe-4dca-8ca9-a79b2d3dad89_klavier"/>
-                            <sb/>
-                        </section>
-                    </part>
-                </parts>
             </mdiv>
       </body>
    </music>

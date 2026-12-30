@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Quellenbeschreibung: Erstdruck (Pr)</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>Edirom Online Beispieledition</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Beschreibung der Quelle Pr. Wird über <code>mei:annot[@type='descLink']</code> in
+                    content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml verknüpft und
+                    erscheint im Quellenfenster unter Ansicht → Quellenbeschreibung.</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <head>Erstdruck (Pr)</head>
+            <p>Diese Beschreibung ist ein Beispiel für den Aufbau einer Quellenbeschreibung. Angaben in eckigen
+                Klammern sind Platzhalter und beschreiben nicht die tatsächliche Quelle.</p>
+            <div>
+                <head>Signatur</head>
+                <p>Badische Landesbibliothek Karlsruhe (D-KA), M 313. Digitalisat: <ref
+                        target="https://digital.blb-karlsruhe.de/blbihd/i3f/v20/6295250">BLB</ref></p>
+            </div>
+            <div>
+                <head>Titel</head>
+                <p>Ludwig Baumann: Trüber Abschied. Lied für eine Singstimme und Klavierbegleitung</p>
+            </div>
+            <div>
+                <head>Verlag</head>
+                <p>Offenbach a. M.: Johann André, [um 1915], Verlags-Nr. 17229</p>
+            </div>
+            <div>
+                <head>Umfang und Format</head>
+                <p>[Platzhalter: Anzahl der Seiten, Format, Druckverfahren]</p>
+            </div>
+            <div>
+                <head>Besonderheiten</head>
+                <p>[Platzhalter: Titelblatt, Preisangabe, handschriftliche Eintragungen, Stempel, Provenienz]</p>
+            </div>
+            <div>
+                <head>Bewertung</head>
+                <p>[Platzhalter: Stellung der Quelle in der Überlieferung und Verhältnis zum Autograph]</p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,9 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://raw.githubusercontent.com/Edirom/edirom-edition-schema/develop/edirom-edition/v1.3.0/edirom.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <edition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://www.edirom.de/ns/1.3 https://raw.githubusercontent.com/Edirom/edirom-edition-schema/develop/edirom-edition/v1.3.0/edirom_edition.xsd" xmlns="http://www.edirom.de/ns/1.3" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="edirom_edition_example">
     <editionName>Edirom Edition Example</editionName>
     <languages>
-        <language xml:lang="de" complete="true"/>
+        <language xml:lang="de" complete="true" xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/locale/edition-lang-de.xml"/>
+        <language xml:lang="en" complete="true" xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/locale/edition-lang-en.xml"/>
     </languages>
     <preferences xlink:href="xmldb:exist:///db/apps/edirom/edition-example/prefs.xml"/>
     <works>
@@ -11,7 +13,6 @@
             sortNo="1"
             xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_291f7ad8-9bb8-45eb-9186-801dec2f80d9.xml">
             <navigatorDefinition>
-                <!-- Kommentar blablabla -->
                 <navigatorCategory xml:id="navCategory-0" sortNo="1">
                     <names>
                         <name xml:lang="de">Einführung</name>
@@ -33,6 +34,12 @@
                         <names>
                             <name xml:lang="de">TEI Testdatei</name>
                             <name xml:lang="en">TEI test file</name>
+                        </names>
+                    </navigatorItem>
+                    <navigatorItem xml:id="navItem-0-4" sortNo="4" targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/quellenbeschreibung-in-tei.xml">
+                        <names>
+                            <name xml:lang="de">Quellenübersicht</name>
+                            <name xml:lang="en">Overview of sources</name>
                         </names>
                     </navigatorItem>
                 </navigatorCategory>
@@ -85,6 +92,12 @@
                             <name xml:lang="en">New edition (Ed)</name>
                         </names>
                     </navigatorItem>
+                    <navigatorItem xml:id="navItem-3-2" sortNo="2" targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/text-facsimile-test.xml">
+                        <names>
+                            <name xml:lang="de">Libretto-Edition (TEI mit Faksimile)</name>
+                            <name xml:lang="en">Libretto edition (TEI with facsimile)</name>
+                        </names>
+                    </navigatorItem>
                 </navigatorCategory>
                 <navigatorCategory xml:id="navCategory-4" sortNo="3">
                     <names>
@@ -100,15 +113,37 @@
                         </names>
                     </navigatorItem>
                 </navigatorCategory>
+                <navigatorCategory xml:id="navCategory-5" sortNo="6">
+                    <names>
+                        <name xml:lang="de">3D Dateien</name>
+                        <name xml:lang="en">3D Files</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-5-1"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/3d-files/p1-actors-all_opt.x3d">
+                        <names>
+                            <name xml:lang="de">p1-actors-all_opt</name>
+                            <name xml:lang="en">p1-actors-all_opt</name>
+                        </names>
+                    </navigatorItem>
+                    <navigatorItem xml:id="navItem-5-2"
+                              sortNo="2"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/3d-files/ExportAnimationTest_opt.x3d">
+                        <names>
+                            <name xml:lang="de">ExportAnimationTest_opt</name>
+                            <name xml:lang="en">ExportAnimationTest_opt</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
             </navigatorDefinition>
             <searchWindowConfig/>
             <concordances>
-                <concordance name="concMain">
+                <concordance>
                     <names>
                         <name xml:lang="de">Haupt-Konkordanz</name>
                         <name xml:lang="en">Main Concordance</name>
                     </names>
-                    <groups label="Song">
+                    <groups>
                         <names>
                             <name xml:lang="de">Lied</name>
                             <name xml:lang="en">Song</name>
@@ -118,7 +153,11 @@
                                 <name xml:lang="de">Trüber Abschied</name>
                                 <name xml:lang="en">Trüber Abschied</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
+                                <names>
+                                    <name xml:lang="de">Takt</name>
+                                    <name xml:lang="en">Bar</name>
+                                </names>
                                 <connection name="0" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_fa0d68e6-2a1f-41a3-9178-c86d1db3e6af xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_6314cf44-469e-4307-b0aa-4cf0ab84afd5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_6b8c96f1-e88a-4a85-a724-d20e1ef7bba3"/>
                                 <connection name="1" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_1c90e1bf-9991-4ce5-937d-b0b0fbade7be xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_e3530909-145e-466e-939e-b6c7e4015842 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_1a33a36a-906a-4e45-9545-aa8d465bfe8b"/>
                                 <connection name="2" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_9d146d07-9fc5-42da-927a-58ac4e9f36b0 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_b1981cb9-3a44-439c-9c5b-b05e822d553e xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_747caf9a-f0e5-431f-8209-d94642e75a5c"/>
@@ -162,7 +201,124 @@
                         </group>
                     </groups>
                 </concordance>
+                <!-- Language-dependent concordance (EditionExample #69): a fictitious printed song book
+                     with QR codes. The German and the English edition break the pages at different
+                     measures, so each language has its own group; xml:lang filters by the language of
+                     Edirom Online, and sameAs gives a page the same ID in both languages. Page 4 exists
+                     only in the German edition and is modelled with an empty plist in English.
+                     See docs/data-creation-workflow.md in Edirom-Online ("Language-dependent concordances"). -->
+                <concordance>
+                    <names>
+                        <name xml:lang="de">Bandkonkordanz</name>
+                        <name xml:lang="en">Book concordance</name>
+                    </names>
+                    <groups>
+                        <names>
+                            <name xml:lang="de">Ausgabe</name>
+                            <name xml:lang="en">Edition</name>
+                        </names>
+                        <group xml:lang="de">
+                            <names>
+                                <name xml:lang="de">Deutsche Ausgabe</name>
+                                <name xml:lang="en">German edition</name>
+                            </names>
+                            <connections>
+                                <names>
+                                    <name xml:lang="de">Seite</name>
+                                    <name xml:lang="en">Page</name>
+                                </names>
+                                <connection xml:id="edirom_book_page_1" name="1" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_fa0d68e6-2a1f-41a3-9178-c86d1db3e6af xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_6314cf44-469e-4307-b0aa-4cf0ab84afd5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_6b8c96f1-e88a-4a85-a724-d20e1ef7bba3"/>
+                                <connection xml:id="edirom_book_page_2" name="2" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_4b136713-d304-44bc-895f-37ed6c0184ef xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_0b7c65b9-b17e-41da-84fc-1d7cf4521a7e xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_02b9b83a-f2bc-4fe6-ade9-390e0c53ae90"/>
+                                <connection xml:id="edirom_book_page_3" name="3" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_882cf379-a7bc-456f-be01-63678ac45941 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_eeba3976-5e63-4fda-9676-eb46228c13f4 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_f0a0539e-e0c0-4b80-aa98-7d2a7bec9ed4"/>
+                                <connection xml:id="edirom_book_page_4" name="4" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_000cbdd9-25cb-4699-9d5a-26585e05f57a xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_ca09bcda-57c8-4752-acf4-f69722a8b6b5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_d212c65d-3817-4153-9984-5c4c1e7e3874"/>
+                            </connections>
+                        </group>
+                        <group xml:lang="en">
+                            <names>
+                                <name xml:lang="de">Englische Ausgabe</name>
+                                <name xml:lang="en">English edition</name>
+                            </names>
+                            <connections>
+                                <names>
+                                    <name xml:lang="de">Seite</name>
+                                    <name xml:lang="en">Page</name>
+                                </names>
+                                <connection sameAs="#edirom_book_page_1" name="1" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_fa0d68e6-2a1f-41a3-9178-c86d1db3e6af xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_6314cf44-469e-4307-b0aa-4cf0ab84afd5 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_6b8c96f1-e88a-4a85-a724-d20e1ef7bba3"/>
+                                <connection sameAs="#edirom_book_page_2" name="2" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_4b0af564-915b-449b-adab-74e59227a662 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_9b9b3b42-3ab6-4e20-8248-39331a0b5fa0 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_b9cc8d5d-a0c2-41da-966c-f1651193bf60"/>
+                                <connection sameAs="#edirom_book_page_3" name="3" plist="xmldb:exist:///db/apps/edirom/edition-example/content/editions/edirom_edition_7bade454-c1b2-499f-8100-7b3e369e2d65.xml#edirom_measure_d2b64709-5e5a-4432-92bb-91a54a9e173b xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_47dde5ab-b8ff-4004-bfde-b65ea5a9a15e.xml#edirom_measure_07e65504-616c-4fb9-a763-f58976905785 xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_2b2b26e5-c85d-4edd-8806-fe126ce390a2.xml#edirom_measure_53b9bbb4-1d3c-4e19-ac06-868a1abf6d9d"/>
+                                <connection sameAs="#edirom_book_page_4" name="4" plist=""/>
+                            </connections>
+                        </group>
+                    </groups>
+                </concordance>
             </concordances>
+        </work>
+        <work xml:id="edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d"
+            sortNo="2"
+            xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d.xml">
+            <navigatorDefinition>
+                <navigatorCategory xml:id="navCategory-sample-2" sortNo="1">
+                    <names>
+                        <name xml:lang="de">Werk</name>
+                        <name xml:lang="en">Work</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-sample-2-3"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_c98b4b55-827e-413b-8572-4bd39dc6711d.xml">
+                        <names>
+                            <name xml:lang="de">Kritischer Bericht</name>
+                            <name xml:lang="en">Critical remarks</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
+                <navigatorCategory xml:id="navCategory-sample-2-edition" sortNo="2">
+                    <names>
+                        <name xml:lang="de">Edition</name>
+                        <name xml:lang="en">Edition</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-sample-2-1"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/editions/open_faust_edition_score_no1.xml">
+                        <names>
+                            <name xml:lang="de">Partitur (No. 1)</name>
+                            <name xml:lang="en">Score (No. 1)</name>
+                        </names>
+                    </navigatorItem>
+                    <navigatorItem xml:id="navItem-sample-2-2"
+                              sortNo="2"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/texts/libretto-test.xml">
+                        <names>
+                            <name xml:lang="de">Libretto (Auszug)</name>
+                            <name xml:lang="en">Libretto (excerpt)</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
+            </navigatorDefinition>
+            <searchWindowConfig/>
+        </work>
+        <!-- Third work (EditionExample #25): a source consisting of parts only, taken from the digital
+             edition of Weber's Clarinet Quintet op. 34 (data CC BY 4.0). The facsimiles are loaded via IIIF
+             from the image server of the Weber-Gesamtausgabe and are not part of this repository. -->
+        <work xml:id="edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d"
+            sortNo="3"
+            xlink:href="xmldb:exist:///db/apps/edirom/edition-example/content/works/edirom_work_e5a21a60-5cce-43db-976d-33bc0c35f17d.xml">
+            <navigatorDefinition>
+                <navigatorCategory xml:id="navCategory-sample-3-sources" sortNo="1">
+                    <names>
+                        <name xml:lang="de">Quellen</name>
+                        <name xml:lang="en">Sources</name>
+                    </names>
+                    <navigatorItem xml:id="navItem-sample-3-1"
+                              sortNo="1"
+                              targets="xmldb:exist:///db/apps/edirom/edition-example/content/sources/edirom_source_b724dcbf-ec60-46b5-a8cd-1f88dcc8d7f1.xml">
+                        <names>
+                            <name xml:lang="de">Erstdruck I, Stimmen (ED₁)</name>
+                            <name xml:lang="en">First edition I, parts (ED₁)</name>
+                        </names>
+                    </navigatorItem>
+                </navigatorCategory>
+            </navigatorDefinition>
+            <searchWindowConfig/>
         </work>
     </works>
 </edition>
