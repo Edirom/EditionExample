@@ -16,7 +16,7 @@
     <property name="xmlresolver.version" value="5.2.2"/>
     <property name="maven.url" value="https://repo1.maven.org/maven2"/>
     <!-- stylesheet from https://github.com/Edirom/data-configuration, pinned to a commit -->
-    <property name="mets.xsl.commit" value="2ab8c5bf7caa00e143f632c6772d35b6d12912b4"/>
+    <property name="mets.xsl.commit" value="8f3446a955a2232e5b8f1a8536bd19ee801f5a19"/>
     <property name="mets.xsl" value="${tools.dir}/edirom.mei2metsmods-${mets.xsl.commit}.xsl"/>
     <property name="mets.dir" value="mets-mods"/>
     <property name="mets.score-base" value="https://github.com/Edirom/EditionExample/raw/develop/content/sources/"/>
